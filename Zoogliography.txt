@@ -272,6 +272,7 @@ fugerate
 garignature
 ggeggchebun
 Gilbert care Washington
+gilburgequent Day
 gilburgmate
 gist
 glopedian Joe
@@ -537,6 +538,7 @@ zoogemiclor/kemiklor
 a Coniuannicle
 a deater
 a der thee trifiendyste
+a La Kathe in'
 ad friotterst Thung
 aeoprowat call Retitup
 affeggche
@@ -981,6 +983,7 @@ borge | worge
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
+bus Quall | Norahmbus Qualldrilateral
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
@@ -1001,6 +1004,7 @@ chusettaphilosophe | philosophe
 cifer | polief occifer
 cilk | calk
 clexicon the land | exicon
+clore | cloce
 cluzzle | clossword cluzzle
 co by
 cobble | cobblerstone
@@ -1043,6 +1047,7 @@ duximateur | duximate
 dwich | McKnuckleSandwich
 e Alaskewnce | askewnce
 e certangle Conner
+e early angry bush | ry bush
 e horse never civcop | horse never
 e Qually penappapppen | penappapppen
 e Spweemster | Spweemster
@@ -1060,6 +1065,8 @@ eese | feese
 ega-golf | mega-golf
 eggchecroissancer | eggchecrois
 eggcheeburgchevated | eggchesauseggchevated
+eine | egne
+eishun | Comp & Seishun
 Elpharice | alpharice
 emportchântea | portchânteau
 en fries
@@ -1112,6 +1119,7 @@ hemuff | chemuff
 hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
 hingle | chchingles
+hoo-out | shoo-out
 horse never | a watched dead horse never lives
 hris | tris
 hsque | Bethsque
@@ -1202,6 +1210,7 @@ oilale | pourtnoilale
 oking | food-looking
 ologist | aeologist
 ombus | dian Borbrhombus
+ombyo | Combyo
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
@@ -1238,6 +1247,7 @@ phoria | disphoria
 pistandary alcolade | alcolade
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
+poocy spoompah | oompa
 Poughba | D. P'Doughba
 pourtfolm | Shourtfolm
 pressenge | messenge
@@ -1381,4 +1391,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1533|fungarian", "netive twixt", "debox", ["ani==bingo"]] ---
+--- Seed: ["1534|antivitarian", "gilburgequent Day", "a La Kathe in'", ["bus Quall", "hoo-out", "poocy spoompah", "e early angry bush", "ombyo", "eine", "clore", "eishun"]] ---

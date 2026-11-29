@@ -375,6 +375,7 @@ orner sore shoes
 orus Banorg
 out of a kaboosific
 over twyxt
+ow and Seeing in ones
 pal cunnelism
 pear
 pent
@@ -660,6 +661,7 @@ erperscresquoter
 es chloper
 esourge
 estichievertaling
+euvre onioniall
 eximedis
 exoocobee
 eyes
@@ -954,6 +956,7 @@ aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
 ashingle | hingle
+atched | stched
 atic | aic
 atio | atic
 atle | arle
@@ -1201,6 +1204,7 @@ ooking | oking
 oompa | kaboompa
 oople | Goople
 oozles | anywhoozles
+opedia | clopediacre
 opoly | zeldopoly
 or lives
 ordieding theetricegg | trice
@@ -1369,4 +1373,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1530|porschen", "die on theory", "Gron", []] ---
+--- Seed: ["1531|recipritude", "ow and Seeing in ones", "euvre onioniall", ["atched", "opedia"]] ---

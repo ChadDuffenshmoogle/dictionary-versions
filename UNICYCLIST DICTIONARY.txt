@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1531 - November 28, 2026 08:11 AM CDT
+UNICYCLIST DICTIONARY v1532 - November 28, 2026 07:49 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2594,6 +2594,8 @@ rasty (adj.) - describes something rusty and nasty
 rat! (inter.) - when something is bad or frustrating, but only a little bit.
 
 reasonably purple (n.) - a shade of purple that is sensible in every way
+
+recipritude (n.) - an attitude of polite acceptance in response to gratitude; epitomized by the phrase "You're welcome."
 
 recursive income (n.) - passive income that comes from selling a course about how to make passive income, telling people to sell a passive income course about selling a passive income course as a passive income source
 

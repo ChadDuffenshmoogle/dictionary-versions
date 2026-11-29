@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1532 - November 28, 2026 07:49 PM CDT
+UNICYCLIST DICTIONARY v1533 - November 29, 2026 01:49 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1507,6 +1507,12 @@ glig (acr.) - good luck i guess
 glizzbert (n.) - a gilbert cafe hot dog
 
 gloveband (n.) - a hairband made out of a lab glove
+
+---------------------------------------------
+goated (adj.) - having or containing goats
+- Example: "That rural field is goated."
+- Example: "That McDonald's is goated."
+---------------------------------------------
 
 going-of-age (adj.) - describing a story where a character becomes immature and forgets life lessons
 

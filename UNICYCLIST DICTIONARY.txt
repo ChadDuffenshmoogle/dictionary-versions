@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1535 - November 29, 2026 02:20 PM CDT
+UNICYCLIST DICTIONARY v1536 - November 29, 2026 05:01 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1873,6 +1873,11 @@ kicha (expr.) - see you later
 kill a fly with a gun (expr.) - (emphatically: "kill a fly with a gun, no scope") to do something quite impressive, but completely unnecessarily
 
 kimchee (n.) - kimchi but, wait for it, with a chee.
+
+---------------------------------------------
+kine-siology (n.) - the study of the movement of fish and sea creatures
+Etymology: from kai, a Japanese word for sea, from which is derived Kine, the name of the fish friend from Kirby's Dream Land 2
+---------------------------------------------
 
 Kirby and the Forgotten World (p.n.) - alternate title for Kirby and the World Beyond
 

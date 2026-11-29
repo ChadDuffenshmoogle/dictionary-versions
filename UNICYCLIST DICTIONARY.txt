@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1534 - November 29, 2026 02:15 PM CDT
+UNICYCLIST DICTIONARY v1535 - November 29, 2026 02:20 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -151,6 +151,8 @@ antifound (adj.) - trivial or shallow
 Antijoeotics (n.) - Injected medication administered quickly to treat the sudden onset of Joe
 
 antitode (n.) - a substance that counteracts the effects of health supplements
+
+antivitarian (n.) - one who only eats food that has never been alive or derived from anything alive. Mmmm, water and salt!
 
 any press is bad press (expr.) - being mentioned in the media, even with praise, is to be avoided. Often used by spies and other secret operatives, very insecure introverts, and hate commenters on hydraulic press videos
 

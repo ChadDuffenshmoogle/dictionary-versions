@@ -525,6 +525,7 @@ wreaking
 y bird gets the weating
 y proce
 yclexico Minner
+ymaffle & Tring
 you can from the light
 you can't bread
 your angry bus
@@ -690,6 +691,7 @@ Gabi
 gactis
 gambion
 gamuflallowde
+gchouy
 Gente
 Geped
 gerinkrse
@@ -1055,6 +1057,7 @@ e-pers
 eace | eice
 easonablesquirk | squirk
 eball | Rorctangle Coneball
+eband | mebander
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 eckleSandwich | dwich
@@ -1202,6 +1205,7 @@ o Hong Shoo! | Xiao Hong Shoo!
 oach | coach
 obiography | biographe
 ocessor | word processor
+ocycle | Cycle
 of tens | tens of tens
 of-age | going-of-age
 ogdra effectic
@@ -1391,4 +1395,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1534|antivitarian", "gilburgequent Day", "a La Kathe in'", ["bus Quall", "hoo-out", "poocy spoompah", "e early angry bush", "ombyo", "eine", "clore", "eishun"]] ---
+--- Seed: ["1535|kine-siology", "ymaffle & Tring", "gchouy", ["eband", "ocycle"]] ---

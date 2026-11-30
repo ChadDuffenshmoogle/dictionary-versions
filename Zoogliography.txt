@@ -269,6 +269,7 @@ Frencheecrois
 frobblersationary
 from the Three-ender
 fugerate
+g appraiser
 garignature
 ggeggchebun
 Gilbert care Washington
@@ -718,6 +719,7 @@ homy
 hoobirdn'dog
 hoobort's
 hoott
+hript
 hroklor cate
 hunce
 hundes
@@ -981,12 +983,14 @@ befungerswärme | hungerswärme
 blaskeawnce | askeawnce
 Boing | Boingby
 bomba | Boomba
+boomparine | oompa
 borge | worge
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
 bus Quall | Norahmbus Qualldrilateral
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
+C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
 calism | cyclexicalism
@@ -1005,6 +1009,7 @@ Chrishting | inchrishting
 chusettaphilosophe | philosophe
 cifer | polief occifer
 cilk | calk
+clexical Joe | xical Joe
 clexicon the land | exicon
 clore | cloce
 cluzzle | clossword cluzzle
@@ -1175,6 +1180,7 @@ ma Massalted | assalted
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
 Massalted | assalted
+mcrois | carnamcrois
 Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
@@ -1223,6 +1229,7 @@ onsign | monsign
 ontraductor | contraductor
 ooking | oking
 oompa | kaboompa
+oompault years | compault year
 oople | Goople
 oozles | anywhoozles
 opedia | clopediacre
@@ -1395,4 +1402,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1535|kine-siology", "ymaffle & Tring", "gchouy", ["eband", "ocycle"]] ---
+--- Seed: ["1536|orderly joe", "g appraiser", "hript", ["clexical Joe", "mcrois", "C. L.A B.A.R.B.E.R.A", "oompault years", "boomparine"]] ---

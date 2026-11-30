@@ -358,6 +358,7 @@ na Louisian rythmia
 napervice
 naperview
 ncriminal boss
+ncrustaint
 nd teeth
 ndre
 nepping artia
@@ -595,6 +596,7 @@ bra-mitasted
 brehortzeemic
 Brendrid
 Brent
+brict
 buck-ont
 Burg
 caby
@@ -961,6 +963,7 @@ aerquinultimater are of | quinultimate
 alcoholism | secondary alcoholism
 alcolant | alcolade
 amatchee
+amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
 anes | ones
@@ -1036,6 +1039,7 @@ d chee | chee
 d Cyclexicalism | cyclexicalism
 d horse dead horse
 d knife | anti beard knife
+d Montalarm | rbontalarm
 d procrastinating | procrast-inator
 d-sounding | sound-sounding
 D. Pough | C. D. Pough
@@ -1168,6 +1172,7 @@ Katter | Kit Katter
 king
 labama Northy
 land Rhode Islands | Island
+laudecapote | ecapote
 layer | sixty-seven-layer dip
 leering | spleering
 leeringle Conner
@@ -1410,4 +1415,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1538|argument from stupidity", "standache", "hecayerchel", ["edale"]] ---
+--- Seed: ["1539|intrudive thought", "ncrustaint", "brict", ["amborg", "d Montalarm", "laudecapote"]] ---

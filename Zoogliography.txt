@@ -225,6 +225,7 @@ drizza
 drizzal
 dying Grave's
 dys trainer
+e a righting
 e bag
 e bed
 e never criminal boss
@@ -723,6 +724,7 @@ heshilinaze
 Hihites
 hion
 hird hoom for
+hogo
 homy
 hoobirdn'dog
 hoobort's
@@ -1285,6 +1287,7 @@ purello | spurello
 q'de | de
 qchikchecrois | bacturqchikchecrois
 quarius | Engiquarius
+quarter | quarter & quarter
 queusilla | queusillanimous
 quill a funeral | I will a funeral
 quiri | fdakquiri
@@ -1419,4 +1422,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1540|pot calling the kettle a kettle", "ions", "asopppareptor", ["body Explosenge", "larm"]] ---
+--- Seed: ["1542|autalete", "e a righting", "hogo", ["quarter"]] ---

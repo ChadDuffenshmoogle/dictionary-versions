@@ -456,6 +456,7 @@ spurello / keep Talking
 squarius
 squipedanticling
 ssissississitude
+standache
 stched
 Stevo-Speciation
 Sticky Illing
@@ -712,6 +713,7 @@ H. byoe
 hamedee
 hatry pedderse st
 he La thesausessein'
+hecayerchel
 heemetisiontound hor
 heshilinaze
 Hihites
@@ -1071,6 +1073,7 @@ echeese | "The mouse who chooses the trap has no right to complain of the cheese
 eckleSandwich | dwich
 ecorous | Indecorous
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
+edale | skedale
 edIndecorous | Indecorous
 eese | feese
 ega-golf | mega-golf
@@ -1407,4 +1410,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1537|Kiln Joe", "rick", "irgilight", ["ilburg", "luncercohsmolio"]] ---
+--- Seed: ["1538|argument from stupidity", "standache", "hecayerchel", ["edale"]] ---

@@ -422,6 +422,7 @@ r my decapitatizatio
 raine Alabama Northy
 Raisingles
 rbontalarm
+re's Estative
 rick
 rink, or liver
 rkegches
@@ -920,6 +921,7 @@ und Mong cing
 unde
 unioce
 upmefuzza
+urifilk
 ut te
 ve traverig
 vigmalt
@@ -1060,6 +1062,7 @@ ding
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
 dobowl | Qdobowl
 dophypad kid | edophypad kid
+dopoly | opoly
 doura | Qdoura
 drink | you can lead a dead horse to water, but you can't make it drink, or live
 dugger | skulldugger
@@ -1134,6 +1137,7 @@ hardcore | hardcore Frisbee
 he DuS' | the DuS'
 he Forgort | forgort
 heart | from the top of my heart
+hebag | e bag
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
 heedy | heedy howdy heimlich manoeuvre!
@@ -1146,6 +1150,7 @@ hoo-out | shoo-out
 horse never | a watched dead horse never lives
 hris | tris
 hsque | Bethsque
+ible | able
 icha | iche
 ie juice | movie juice
 ific | itic
@@ -1211,6 +1216,7 @@ n one | zone
 nal apprecessor
 nappapen out onestic | onest
 nauschecroismore | croismore
+nces at Fredder | ter at Fredder
 neball | Rorctangle Coneball
 New Mexicontuer
 nforch | forch
@@ -1344,6 +1350,7 @@ spose-it-tion | dispose-it-tion
 sproinks | croinks
 Spweem SheckleSandwich | Spweem Sheckles
 squares | Cristian Bordabesquares
+staint | ncrustaint
 stein | to be Frankenstein
 stic | stice
 stinator | crastinator
@@ -1422,4 +1429,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1542|autalete", "e a righting", "hogo", ["quarter"]] ---
+--- Seed: ["1543|Joe Seph", "re's Estative", "urifilk", ["nces at Fredder", "staint", "ible", "hebag", "dopoly"]] ---

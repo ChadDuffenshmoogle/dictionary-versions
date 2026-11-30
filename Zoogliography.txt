@@ -305,6 +305,7 @@ in of which manoeuvre!
 in the pot car
 indiction
 ioke
+ions
 iPhone dead horse
 Island balangerswärme
 It's pop the bed
@@ -569,6 +570,7 @@ arric
 arteigity
 as Qual
 ask?
+asopppareptor
 astaperpook
 at yes
 atherawget
@@ -989,6 +991,7 @@ bacontuer | racontuer
 bbler | gibbler
 befungerswärme | hungerswärme
 blaskeawnce | askeawnce
+body Explosenge | explose
 Boing | Boingby
 bomba | Boomba
 boomparine | oompa
@@ -1172,6 +1175,7 @@ Katter | Kit Katter
 king
 labama Northy
 land Rhode Islands | Island
+larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
 leering | spleering
@@ -1415,4 +1419,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1539|intrudive thought", "ncrustaint", "brict", ["amborg", "d Montalarm", "laudecapote"]] ---
+--- Seed: ["1540|pot calling the kettle a kettle", "ions", "asopppareptor", ["body Explosenge", "larm"]] ---

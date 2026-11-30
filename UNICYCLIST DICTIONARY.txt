@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1541 - November 30, 2026 11:40 AM CDT
+UNICYCLIST DICTIONARY v1542 - November 30, 2026 03:48 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -220,6 +220,11 @@ augery (n.) - drilling
 auraculture shock (expr.) - the feeling of cringe when an aura-farming person finds themselves in a group of normies 😨
 
 auragriculture / auraculture (n.) - aurafarming
+
+---------------------------------------------
+autalesy (n.) - the trait of unassumingly but mistakenly attributing a trait oneself has onto someone else
+- Example: "When Louis called Rory 'Louis,' displayed autalesy."
+---------------------------------------------
 
 auto-zoog (n.) - one of the dictionary website's predicted zoogs
 

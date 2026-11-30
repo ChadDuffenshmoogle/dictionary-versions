@@ -418,6 +418,7 @@ r my decapitatizatio
 raine Alabama Northy
 Raisingles
 rbontalarm
+rick
 rink, or liver
 rkegches
 rorcadian a dead horse
@@ -736,6 +737,7 @@ inglinsm
 inin
 Ins mand knourg
 ioner
+irgilight
 kewo cho cage
 khjkhjkhjkhjkast
 king api
@@ -1135,6 +1137,7 @@ icha | iche
 ie juice | movie juice
 ific | itic
 ightenment | brainlightenment
+ilburg | gilburger
 ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
 illowonion | Hallowonion
@@ -1174,6 +1177,7 @@ longworm | longwormism
 loose | waterloose
 lopedianchor | medianchor
 ltimate | heptultimate
+luncercohsmolio | uncer
 luncharade | rancharade
 ly with a gooberism | gooberism
 ma Massalted | assalted
@@ -1402,4 +1406,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1536|orderly joe", "g appraiser", "hript", ["clexical Joe", "mcrois", "C. L.A B.A.R.B.E.R.A", "oompault years", "boomparine"]] ---
+--- Seed: ["1537|Kiln Joe", "rick", "irgilight", ["ilburg", "luncercohsmolio"]] ---

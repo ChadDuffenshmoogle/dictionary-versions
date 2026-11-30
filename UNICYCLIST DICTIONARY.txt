@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1543 - November 30, 2026 03:49 PM CDT
+UNICYCLIST DICTIONARY v1544 - November 30, 2026 04:07 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1847,6 +1847,8 @@ jep (inter.) - alt. of "yep"
 Joe and Joe (n.) - Attorneys specializing in the Law of Averages
 
 Joe in Retrograde (expr.) - An optical illusion in which Joe appears to be walking backwards.
+
+Joe Seph (p.n) - nickname short for Joseph Sephiroth
 
 Jostin / Josten (p.n.) - Masculine first name
 

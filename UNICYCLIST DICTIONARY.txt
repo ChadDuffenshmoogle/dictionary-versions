@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1542 - November 30, 2026 03:48 PM CDT
+UNICYCLIST DICTIONARY v1543 - November 30, 2026 03:49 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -225,6 +225,8 @@ auragriculture / auraculture (n.) - aurafarming
 autalesy (n.) - the trait of unassumingly but mistakenly attributing a trait oneself has onto someone else
 - Example: "When Louis called Rory 'Louis,' he displayed autalesy."
 ---------------------------------------------
+
+autalete (n.) - one who displays autalesy
 
 auto-zoog (n.) - one of the dictionary website's predicted zoogs
 

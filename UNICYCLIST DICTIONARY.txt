@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1554 - December 01, 2026 03:47 PM CDT
+UNICYCLIST DICTIONARY v1555 - December 01, 2026 03:49 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -440,6 +440,8 @@ bordovering (v.) - travelling internationally
 born Pacific (adj.) - Neptune rhyming-slang of "more specific"
 
 borpp (n.) - orange bell pepper
+
+boxing taco (n.) - a walking taco made of kangaroo
 
 brain beats prawn (expr.) - a sharp mind can outwit almost any shrimp
 

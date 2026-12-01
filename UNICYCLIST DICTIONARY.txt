@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1545 - November 30, 2026 07:06 PM CDT
+UNICYCLIST DICTIONARY v1545 - November 30, 2026 07:17 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -222,7 +222,7 @@ auraculture shock (expr.) - the feeling of cringe when an aura-farming person fi
 auragriculture / auraculture (n.) - aurafarming
 
 ---------------------------------------------
-autalesy (n.) - the trait of unassumingly but mistakenly attributing a trait oneself has onto someone else
+autalesy (n.) - the tendency to mistakenly attribute one's own trait onto someone else
 - Example: "When Louis called Rory 'Louis,' he displayed autalesy."
 Etymology: auto (self) + aleth (truth)
 ---------------------------------------------

@@ -201,6 +201,7 @@ cut Tennesser
 cycsmith a gun
 cyndrica Again
 Cyriling
+ddle
 dead horse is aliverspi
 Declism
 deliveringitos
@@ -806,6 +807,7 @@ oemat billogle
 of hoiceg
 of morshilluntent mos
 Ohing aphebi
+okPT
 om Millnes
 omensaitund
 One C. quott
@@ -1050,6 +1052,7 @@ cobble | cobblerstone
 concrasty | crasty
 contasesquipedanti | sesquip
 copious | copiously hoosted
+cover civcop | over civcop
 cranger | crangent
 croiseggchecrois | croiseggchesaus
 ctarmoon | nectarmoon
@@ -1103,8 +1106,10 @@ eckleSandwich | dwich
 ecorous | Indecorous
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 edale | skedale
+edia | adia
 edIndecorous | Indecorous
 eese | feese
+efrentguments | arentgument
 ega-golf | mega-golf
 eggchecroissancer | eggchecrois
 eggcheeburgchevated | eggchesauseggchevated
@@ -1128,6 +1133,7 @@ esn't brealism | breal
 essis | any press is bad press
 essuous | distressuous
 etriment | detrimental
+euter | deuter
 ewa Lipa | Spewa Lipa
 ewnce | askewnce
 exicon | xicon
@@ -1200,6 +1206,7 @@ k, or live | rink, or liver
 kaboompault year | kaboompa
 Katter | Kit Katter
 king
+Kingitos | pringitos
 labama Northy
 land Rhode Islands | Island
 larm | flarm
@@ -1210,6 +1217,7 @@ leeringle Conner
 legster | legsterity
 libernum | hibernum
 lism | lim
+list | gist
 lives | a watched dead horse never lives
 lize | rlize
 lomobile | allomobile
@@ -1229,6 +1237,7 @@ Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
 Monopolyjamorous | polyjamorous
+morous | polyjamorous
 mpkincorns-on-the-cord | ecord
 mula yawn | formula yawn
 my decapote | ecapote
@@ -1452,4 +1461,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1551|throwing taco", "of which marks", "s Vigde", []] ---
+--- Seed: ["1552|lifting taco", "ddle", "okPT", ["efrentguments", "edia", "list", "morous", "cover civcop", "euter", "Kingitos"]] ---

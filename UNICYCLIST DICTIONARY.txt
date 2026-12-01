@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1552 - December 01, 2026 03:45 PM CDT
+UNICYCLIST DICTIONARY v1553 - December 01, 2026 03:47 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1956,6 +1956,8 @@ lexplosion (n.) - an unyielding bombardment of new entries being coined in the U
 lexshot (v.) - to send someone a picture of screen shot of a dictionary entry (dic pic) or definition of a word, in order to clarify it's meaning
 
 L + golden ratio (expr.) - when a reply has approximately 1.618 times more likes than the original post 
+
+lifting taco (n.) - a dish made up of very heavy tacos skewered onto both ends of a metal bar,
 
 lilypoid (n.) - a stylized depiction of a lilypad, especially in two dimensions.
 

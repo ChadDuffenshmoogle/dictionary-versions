@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1548 - December 01, 2026 01:39 PM CDT
+UNICYCLIST DICTIONARY v1549 - December 01, 2026 03:38 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3146,6 +3146,8 @@ swellnions (n.) - sweet yellow onions
 Swen Person (n.) - someone who frequents Swen Parson Hall; a law student
 
 swiff (v.) - to dry-mop
+
+swimming taco (n.) - a walking fish taco
 
 swineshredder (n.) - a pulled pork sandwich
 

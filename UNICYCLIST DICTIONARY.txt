@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1556 - December 01, 2026 03:49 PM CDT
+UNICYCLIST DICTIONARY v1557 - December 01, 2026 03:52 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3275,6 +3275,8 @@ to put the cart before the dead horse (expr.) - to do something in the wrong ord
 torrible (adj) - requiring raised voices in order to have even basic conversation, like a loud dance floor or an indoor stadium
 
 torror (adj.) - dryness
+
+tortictionanary (n.) - a collection of recipes for tacos
 
 Torus Banet (p.n.) - the geometric version of Louis
 

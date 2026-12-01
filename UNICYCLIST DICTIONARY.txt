@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1544 - November 30, 2026 04:07 PM CDT
+UNICYCLIST DICTIONARY v1545 - November 30, 2026 07:05 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2469,6 +2469,8 @@ posttoled / postwarned (adj.) - told at an inconveniently late time, or even aft
 the pot calling the horse dead (expr.) - criticizing someone for a fault that is painfully obvious already
 
 pot calling the kettle a kettle (expr.) - indicating sincerety and truthfulness
+
+pot calling the kettle a pot (expr.) - used to point out autalesy
 
 potatmaxxing (v.) - carb-loading
 

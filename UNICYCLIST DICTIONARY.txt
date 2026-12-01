@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1546 - November 30, 2026 07:22 PM CDT
+UNICYCLIST DICTIONARY v1547 - November 30, 2026 07:38 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -76,6 +76,8 @@ alcolade (adj.) - fond of spirits, crapulous
 all-dayer (n.) - staying asleep during all daylight hours
 
 allomobile (n.) - a remote-control car
+
+alma pater (n.) - the part-time job you had during college
 
 alphabroth (n.) - the liquid in alphabet soup
 

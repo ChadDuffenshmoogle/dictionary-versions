@@ -265,6 +265,7 @@ esquivaldessert
 ex-expatriangus burg
 eyeangle Coneball
 f gab
+f my hears
 falacticut that
 fiction Joe
 filibernum
@@ -949,6 +950,7 @@ vwas sculo
 Wajuible
 Walas ofly
 wassaud
+way thebunce
 wo cung
 worcher
 wraica Boodobonty
@@ -1036,6 +1038,7 @@ ch of sand
 checrois | eggchecrois
 ched | chee
 cheeburger | cheeburber
+cheem | chee
 chemuff | dubchemuff
 china | deus ex wachina
 choost of the royal Wii | the royal Wii
@@ -1461,4 +1464,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1552|lifting taco", "ddle", "okPT", ["efrentguments", "edia", "list", "morous", "cover civcop", "euter", "Kingitos"]] ---
+--- Seed: ["1553|skating taco", "f my hears", "way thebunce", ["cheem"]] ---

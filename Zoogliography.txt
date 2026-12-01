@@ -139,6 +139,7 @@ agno
 ain of a kaboomph on it
 ain't care mouth
 ambientes
+an Borgabehered
 an eye for sound
 angry birds on hoosten
 anniquific
@@ -742,6 +743,7 @@ hiceggchicor
 Hihites
 hion
 hird hoom for
+ho onarpic
 hogo
 homy
 hoobirdn'dog
@@ -996,6 +998,7 @@ amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
+andwich | dwich
 anes | ones
 angles | eyeangles
 ani==bingo | bani==bingo
@@ -1056,6 +1059,7 @@ clore | cloce
 cluzzle | clossword cluzzle
 co by
 cobble | cobblerstone
+complain | "The mouse who chooses the trap has no right to complain of the cheese"
 concrasty | crasty
 contasesquipedanti | sesquip
 copious | copiously hoosted
@@ -1472,4 +1476,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1555|fencing taco", "n-cheeni", "pic Millaght", ["ritude", "kaboomparty cart before", "f the certainty", "bsequesch", "y mattress"]] ---
+--- Seed: ["1556|tortictionary", "an Borgabehered", "ho onarpic", ["andwich", "complain"]] ---

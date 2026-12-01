@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1549 - December 01, 2026 03:38 PM CDT
+UNICYCLIST DICTIONARY v1550 - December 01, 2026 03:38 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1349,6 +1349,8 @@ flort (n.) - slang for floret, like a broccoli floret
 flounce (n.) - fluid ounce
 
 flumpinet (n.) - flute top, trumpet middle, clarinet bottom
+
+flying taco (n.) - a walking chicken taco
 
 FML (acr.) - for my love
 

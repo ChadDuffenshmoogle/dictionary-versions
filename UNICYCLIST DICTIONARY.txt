@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1545 - November 30, 2026 07:17 PM CDT
+UNICYCLIST DICTIONARY v1546 - November 30, 2026 07:22 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3640,3 +3640,5 @@ zooly (adv.) - in a raucous or wild manner
 zorf (n.) - a definition without a word
 
 'zza (alt.) - alt. of za or 'za
+
+złot machine (n.) - a Polish gambling machine 🎰

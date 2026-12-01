@@ -366,6 +366,7 @@ mouth Dakota Pennsylvan
 Mozartriangulario
 Mozartriate
 mpkincomedia
+n-cheeni
 na Louisian rythmia
 napervice
 naperview
@@ -828,6 +829,7 @@ penti
 pery Fah
 pewortfoomby
 phortic
+pic Millaght
 picanie
 pinlimnachette
 pionash
@@ -1025,6 +1027,7 @@ borge | worge
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
+bsequesch | squesch
 bus Quall | Norahmbus Qualldrilateral
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
 C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
@@ -1144,6 +1147,7 @@ exicon | xicon
 f laughte | daughte
 f on | fo
 f tens of nones | tens of ones
+f the certainty | er the certainty
 fang | bang
 ffective | effective annelism
 fiction | fictionalism
@@ -1207,6 +1211,7 @@ J. C. D. P'Dough | C. D. Pough
 J. C. D. Pough | C. D. Pough
 JCmander | mander
 k, or live | rink, or liver
+kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
 Katter | Kit Katter
 king
@@ -1346,6 +1351,7 @@ rexologist | aeologist
 rgborg | orgborg
 riery | dairiery
 rip'n'dip | prescrip'n'dip
+ritude | recipritude
 rity | -ity
 rkwee | urkwee
 rlize | marlize
@@ -1456,6 +1462,7 @@ x wachinoup | chinoup
 xical Joe
 xicon | Cyclexicon
 xplose | explose
+y mattress | Northern Illinois University mattress cake
 Y.O.S. | C.Y.O.S.
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 yorick | poor yorick
@@ -1465,4 +1472,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1553|skating taco", "f my hears", "way thebunce", ["cheem"]] ---
+--- Seed: ["1555|fencing taco", "n-cheeni", "pic Millaght", ["ritude", "kaboomparty cart before", "f the certainty", "bsequesch", "y mattress"]] ---

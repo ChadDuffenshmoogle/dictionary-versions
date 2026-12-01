@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1547 - November 30, 2026 07:38 PM CDT
+UNICYCLIST DICTIONARY v1548 - December 01, 2026 01:39 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -406,6 +406,8 @@ blomp (v.) - to flop onto a surface in exhaustion
 blong (n.) -  round arrangement of people
 "in the ruckus i found myself drawn into the blong"
 ---------------------------------------------
+
+blorgs (n.) - organic blueberries
 
 blump (v.) - to inflate a blimp
 

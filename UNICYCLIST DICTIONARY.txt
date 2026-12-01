@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1551 - December 01, 2026 03:42 PM CDT
+UNICYCLIST DICTIONARY v1552 - December 01, 2026 03:45 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3228,6 +3228,8 @@ thropen (adj.) - with mouth agape
 throwing bangs (adj.) - in an angry and copralic frenzy
 
 the 'thsma (n.) - athsma
+
+throwing taco (n.) - a ball-shaped taco, with a spherical shell
 
 Thudley's Law (expr.) - A phenomenon when every time one tries to play Super Paper Mario, anything that could potentially get in the way will get in the way
 

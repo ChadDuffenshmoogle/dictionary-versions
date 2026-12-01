@@ -164,6 +164,7 @@ break thingo
 break thington
 burgchemuff
 but your an eye for a b
+butter & Cefrod
 C. D'Poba'Denuckles
 cambient restra
 canoeuvre!
@@ -893,6 +894,7 @@ Swel
 swer stitual rovs
 swixt
 t befy
+talistibilia Gre
 TAMAKEAMAGA
 tarpluzzle
 tato of torserig
@@ -1094,6 +1096,7 @@ eggcheeburgchevated | eggchesauseggchevated
 eine | egne
 eishun | Comp & Seishun
 Elpharice | alpharice
+employee | undercover employee
 emportchântea | portchânteau
 en fries
 enness | cut Tennesser
@@ -1122,6 +1125,7 @@ fiction | fictionalism
 final | the final boss
 foobrepploozonioccior | brepp
 fort | dort
+forth-of-age | of-age
 frame-advances | frame-advancer
 garignatured servitude
 geese" | feese
@@ -1168,6 +1172,7 @@ is bad procrasty | crasty
 is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
 Island | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
+ispose | spose
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itic
@@ -1265,6 +1270,7 @@ ordle! | Clordle
 orgbera | orgberg
 oring | ering
 ormula yawn | formula yawn
+orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
@@ -1316,9 +1322,11 @@ rity | -ity
 rkwee | urkwee
 rlize | marlize
 rollinow cawyatt | cullinow cawyatt
+rom the dead horse | the dead
 rorg | forg
 rrible | torrible
 rschbeased | perschbeased
+rswärme | hungerswärme
 rtile | artile
 rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
@@ -1429,4 +1437,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1543|Joe Seph", "re's Estative", "urifilk", ["nces at Fredder", "staint", "ible", "hebag", "dopoly"]] ---
+--- Seed: ["1544|pot calling the kettle a pot", "butter & Cefrod", "talistibilia Gre", ["rom the dead horse", "orta-Pianto", "ispose", "forth-of-age", "rswärme", "employee"]] ---

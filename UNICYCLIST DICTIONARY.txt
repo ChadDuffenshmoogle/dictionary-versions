@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1562 - December 01, 2026 08:23 PM CDT
+UNICYCLIST DICTIONARY v1563 - December 01, 2026 08:26 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1817,6 +1817,8 @@ intershoob / interdoob (n.) - an interjection inserted into a song for emphasis,
 interstatial (n.) - across/between states
 - Example: "The barbed-wire superfans planned and interstatial road trip to DeKalb."
 ---------------------------------------------
+
+intranation (n.) - a country surrounded by another, such as Lesotho or San Marino
 
 intrudive thought (n.) - a sudden desire to trespass
 

@@ -388,6 +388,7 @@ of tennis elbow
 of which marks
 oirchee
 ol recursive in one way
+oneggandario
 ones
 ones of the light
 onions
@@ -920,6 +921,7 @@ talistibilia Gre
 TAMAKEAMAGA
 tarpluzzle
 tato of torserig
+ted haira
 th Dakirdn't Agacent
 theer
 themifific
@@ -1020,6 +1022,7 @@ baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bbler | gibbler
 befungerswärme | hungerswärme
+bertian | Gilbertian
 blaskeawnce | askeawnce
 body Explosenge | explose
 Boing | Boingby
@@ -1159,6 +1162,8 @@ foobrepploozonioccior | brepp
 fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
+g Shoo! | o Hong Shoo!
+gaji | Gabi
 garignatured servitude
 geese" | feese
 gglegum | bugglegum
@@ -1191,6 +1196,7 @@ icha | iche
 ie juice | movie juice
 ific | itic
 ightenment | brainlightenment
+iGrokPT | ClauminiGrokPT
 ilburg | gilburger
 ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
@@ -1290,6 +1296,7 @@ ombyo | Combyo
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
+ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
 onsign | monsign
 ontraductor | contraductor
@@ -1404,6 +1411,7 @@ string | string chee
 stumous | perschlostumous
 stund | stchewstund
 stunt double | publicity stunt double
+sturgequere | burgequere
 sure | sue
 t grillswitch | krillswitch
 tabon | mastabon
@@ -1465,6 +1473,7 @@ x wachinoup | chinoup
 xical Joe
 xicon | Cyclexicon
 xplose | explose
+y bush | ry bush
 y mattress | Northern Illinois University mattress cake
 Y.O.S. | C.Y.O.S.
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
@@ -1475,4 +1484,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1556|tortictionary", "an Borgabehered", "ho onarpic", ["andwich", "complain"]] ---
+--- Seed: ["1557|running taco", "oneggandario", "ted haira", ["bertian", "gaji", "sturgequere", "g Shoo!", "ones of laughte", "y bush", "iGrokPT"]] ---

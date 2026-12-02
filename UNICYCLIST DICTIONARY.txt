@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1570 - December 01, 2026 11:06 PM CDT
+UNICYCLIST DICTIONARY v1571 - December 02, 2026 11:42 AM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3583,6 +3583,8 @@ worge (n.) - /wrd3/ a small, awkward movement
 Worple (p.n.) - a Pokémon
 
 wreak peace (expr.) - to chaotically bring about placidity and glad tidings 🙂
+
+wresch (v.) - to fish with one's bare hands
 
 WTF (acr.) - With The Family
 

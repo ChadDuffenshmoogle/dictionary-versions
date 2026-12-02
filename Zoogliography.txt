@@ -320,6 +320,7 @@ iche
 illswitchen
 impreside
 in of which manoeuvre!
+in the kettle
 in the pot car
 indiction
 ioke
@@ -822,6 +823,7 @@ ne Flane
 nelpple
 nomprect
 Noom
+nt Patong ther
 ntoventud
 odoogrologesne-hate
 oemat billogle
@@ -1028,6 +1030,7 @@ anes | ones
 angles | eyeangles
 ani==bingo | bani==bingo
 anolineus | anoline
+anuflect | manuflect
 aquavacheggle | aquavache
 ard knife | anti beard knife
 arignak | garignak
@@ -1218,6 +1221,7 @@ hesauseggchebisc | sauseggchebisc
 hesis | esthesis
 hingle | chchingles
 hoo-out | shoo-out
+hoot | hoott
 horse never | a watched dead horse never lives
 hreego bunder cake | er cake
 hris | tris
@@ -1247,6 +1251,7 @@ It's pop the Cunicular | cunicular
 itic
 itudinal apprecessor | the final apprecessor
 ivieve | Genievivieve
+izzle | mizzle
 J. C. D. P'Dough | C. D. Pough
 J. C. D. Pough | C. D. Pough
 JCmander | mander
@@ -1408,6 +1413,7 @@ rom the dead horse | the dead
 rorg | forg
 rrible | torrible
 rschbeased | perschbeased
+rschbeast | rschbeased
 rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtile | artile
@@ -1530,4 +1536,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1568|PhD HD", "stative diseased", "oied te", ["re slung tacoyakish", "hemed-lor"]] ---
+--- Seed: ["1569|hilosophy", "in the kettle", "nt Patong ther", ["hoot", "rschbeast", "anuflect", "izzle"]] ---

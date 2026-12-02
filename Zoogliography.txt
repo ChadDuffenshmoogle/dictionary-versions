@@ -399,6 +399,7 @@ nississississience
 nlight Spending
 Norahmbus Quarto
 nostumous
+o whom of which manoem
 of tennis elbow
 of which marks
 oirchee
@@ -805,6 +806,7 @@ liong
 liquopot
 lit Alal
 logreh-wrowderslesity
+losegina
 Lounulvet
 lturgbeadebacertake
 MAGABOUTGREAMAO
@@ -1045,6 +1047,7 @@ aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
 ashingle | hingle
+atblatt | tblatt
 atched | stched
 atic | aic
 atio | atic
@@ -1096,6 +1099,7 @@ clore | cloce
 cluzzle | clossword cluzzle
 co by
 cobble | cobblerstone
+Colorado Oklahoma Maine | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 complain | "The mouse who chooses the trap has no right to complain of the cheese"
 concrasty | crasty
 contasesquipedanti | sesquip
@@ -1268,6 +1272,7 @@ kaboompault year | kaboompa
 Katter | Kit Katter
 king
 Kingitos | pringitos
+klahoma Massalted | ma Massalted
 labama Northy
 land Rhode Islands | Island
 larm | flarm
@@ -1306,6 +1311,7 @@ mpkincorns-on-the-cord | ecord
 mula yawn | formula yawn
 my decapote | ecapote
 n one | zone
+n twixt | chicken twixt
 nal apprecessor
 nappapen out onestic | onest
 nauschecroismore | croismore
@@ -1348,6 +1354,7 @@ ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
 onsign | monsign
 ontraductor | contraductor
+oochie | boochie
 ooking | oking
 oompa | kaboompa
 oompault years | compault year
@@ -1383,6 +1390,7 @@ pistandary alcolade | alcolade
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
 poocy spoompah | oompa
+Pop Demon Hunte | Cake-Pop Demon Hunters
 Poughba | D. P'Doughba
 pourtfolm | Shourtfolm
 pressenge | messenge
@@ -1395,6 +1403,7 @@ quarius | Engiquarius
 quarter | quarter & quarter
 queusilla | queusillanimous
 quill a funeral | I will a funeral
+quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r the La Borbrhombus | J. C. La Borbrhombus
 ra's shippi | shippi
@@ -1429,6 +1438,7 @@ rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
 s inter | fifth-round McDonald's interview
 s ous | ROUS
+s Quarter | quarter
 s Univer | Northern Illinois University mattress cake
 sault year | sault years
 sBorgborg | orgborg
@@ -1472,6 +1482,7 @@ sturgequere | burgequere
 sure | sue
 t grillswitch | krillswitch
 tabon | mastabon
+taponymous | ponymous
 tblatt | echatblatt
 teef | seef
 ter at Fredder
@@ -1545,4 +1556,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1570|wresch", "early joe", "all Wyonesdon", ["ad horse away", "todeautogooz", "peety"]] ---
+--- Seed: ["1571|Studio Glibli", "o whom of which manoem", "losegina", ["atblatt", "klahoma Massalted", "quipedonta", "n twixt", "Pop Demon Hunte", "s Quarter", "taponymous", "Colorado Oklahoma Maine", "oochie"]] ---

@@ -298,6 +298,7 @@ griculous
 gton South Dakotaki
 guavachemuff
 heggler
+hendercover the pound
 henistates
 heptultimississience
 here's mous
@@ -727,6 +728,7 @@ gambion
 gamuflallowde
 gchouy
 Gente
+Geoupheen a yousuen
 Geped
 gerinkrse
 git Amenoism
@@ -1256,6 +1258,7 @@ lomobile | allomobile
 longworm | longwormism
 loose | waterloose
 lopedianchor | medianchor
+loyee | employee
 ltimate | heptultimate
 luncercohsmolio | uncer
 luncharade | rancharade
@@ -1312,6 +1315,7 @@ ombyo | Combyo
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
+oner | ioner
 ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
 onsign | monsign
@@ -1502,4 +1506,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1563|pot calling the kettle Joe", "bontalarmsday", "chancheeff", []] ---
+--- Seed: ["1564|Flour Patch Kids", "hendercover the pound", "Geoupheen a yousuen", ["oner", "loyee"]] ---

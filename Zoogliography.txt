@@ -250,6 +250,7 @@ eggcheebun
 eggchesauseggchevated
 eing and a dead
 elevellum
+eley
 Elphaphiliptic
 Elphaphilopoiesis
 empossitude
@@ -768,6 +769,7 @@ inglinsm
 inin
 Ins mand knourg
 ioner
+ionicy
 irgilight
 kewo cho cage
 khjkhjkhjkhjkast
@@ -1128,6 +1130,7 @@ efrentguments | arentgument
 ega-golf | mega-golf
 eggchecroissancer | eggchecrois
 eggcheeburgchevated | eggchesauseggchevated
+ehee | chee
 eine | egne
 eishun | Comp & Seishun
 Elpharice | alpharice
@@ -1251,11 +1254,13 @@ ly with a gooberism | gooberism
 ma Massalted | assalted
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+manner | mander
 Massalted | assalted
 mcrois | carnamcrois
 Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
+mming taco | swimming taco
 Monopolyjamorous | polyjamorous
 morous | polyjamorous
 mpkincorns-on-the-cord | ecord
@@ -1373,6 +1378,7 @@ rorg | forg
 rrible | torrible
 rschbeased | perschbeased
 rswärme | hungerswärme
+rtatheebuschectices | ectic
 rtile | artile
 rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
@@ -1384,6 +1390,7 @@ scfila | tsscfila
 scravenge | scravenger
 se bush | dead horse bush
 seggchebisc | baceggchebisc
+seggchecrois | eggchecrois
 shippi | Pandora's shipping container
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
@@ -1486,4 +1493,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1558|tortisionary", "rgument octuple", "rmead hot", []] ---
+--- Seed: ["1559|tortision", "eley", "ionicy", ["seggchecrois", "mming taco", "rtatheebuschectices", "manner", "ehee"]] ---

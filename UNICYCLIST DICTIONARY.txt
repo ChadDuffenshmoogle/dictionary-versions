@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1561 - December 01, 2026 08:09 PM CDT
+UNICYCLIST DICTIONARY v1562 - December 01, 2026 08:19 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1808,6 +1808,8 @@ innuend (v.) - to use innuendo; (transitive) to suggest by means of innuendo
 Inshur & Cefrod (p.n.) - law firm that helps people with unjustly denied insurance claims
 
 insubbable (adj.) - incapable of being worse than
+
+internation (n.) - a road passing through more than one country
 
 intershoob / interdoob (n.) - an interjection inserted into a song for emphasis, such as aahhh, bah bah, or shoobie doobie
 

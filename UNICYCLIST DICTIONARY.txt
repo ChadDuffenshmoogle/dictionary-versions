@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1560 - December 01, 2026 06:46 PM CDT
+UNICYCLIST DICTIONARY v1561 - December 01, 2026 08:09 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1810,6 +1810,11 @@ Inshur & Cefrod (p.n.) - law firm that helps people with unjustly denied insuran
 insubbable (adj.) - incapable of being worse than
 
 intershoob / interdoob (n.) - an interjection inserted into a song for emphasis, such as aahhh, bah bah, or shoobie doobie
+
+---------------------------------------------
+interstatial (n.) - across/between states
+- Example: "They planned and interstatial road trip to DeKalb."
+---------------------------------------------
 
 intrudive thought (n.) - a sudden desire to trespass
 

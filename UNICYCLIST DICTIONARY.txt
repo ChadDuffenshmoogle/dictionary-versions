@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1566 - December 01, 2026 10:26 PM CDT
+UNICYCLIST DICTIONARY v1567 - December 01, 2026 10:28 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -468,6 +468,8 @@ breaking and delivering (expr.) - when someone delivers a package by breaking in
 breal (adj.) - thick, slimy, and opaque
 - or, having a sleazy, languid character
 ---------------------------------------------
+
+breathgiving (adj.) - greatly lacking in awe; yawn-inducing
 
 brepp (n.) - red bell pepper
 

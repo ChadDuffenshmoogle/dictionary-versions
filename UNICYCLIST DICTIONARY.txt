@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1568 - December 01, 2026 10:29 PM CDT
+UNICYCLIST DICTIONARY v1569 - December 01, 2026 10:59 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2411,6 +2411,8 @@ pershleased (adj.) - pershlaps deceased
 perslappage (n.) - a bombardment of Cyrilisms, collective noun for Cyrilisms
 
 pertangle (adv.) - synonym of pershlaps
+
+PhD HD (n.) - a person's second doctoral degree. It stands for Doctor of Philosophy, Hilosophy Doctor (referring to two doctorates, such as one in philosophy and another in hilosophy)
 
 philopoieses (n.) - The intense delight, fascination, or love directed toward the creation of new words or phrases
 

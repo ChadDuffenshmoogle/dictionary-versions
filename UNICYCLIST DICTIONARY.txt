@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1558 - December 01, 2026 06:39 PM CDT
+UNICYCLIST DICTIONARY v1559 - December 01, 2026 06:40 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3279,6 +3279,8 @@ torrible (adj) - requiring raised voices in order to have even basic conversatio
 torror (adj.) - dryness
 
 tortictionary (n.) - a collection of recipes for tacos
+
+tortisionary (n.) - a reference book of turtles and tortoises 🐢
 
 Torus Banet (p.n.) - the geometric version of Louis
 

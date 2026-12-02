@@ -242,6 +242,7 @@ e bag
 e bed
 e never criminal boss
 e pot callify
+early joe
 ears
 earsomethington
 easonably properater
@@ -587,6 +588,7 @@ ainalich
 aing
 aitoo
 all maxxis
+all Wyonesdon
 alligiquing-off gund
 alquesqueurse
 an Peradia
@@ -1013,6 +1015,7 @@ able | arle
 aboompa | kaboompa
 acity | elevenacity
 acontue | racontue
+ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
 aerkeley | aerkey
@@ -1369,6 +1372,7 @@ parcheeburg | cheeburg
 pardy | triple jeopardy
 patic | patiche
 peace | wreak peace
+peety | Jeepeety
 penappapppen | penpinappapppen
 Perpoundem fordle
 phabrothe | brothe
@@ -1483,6 +1487,7 @@ tion
 titodezoog | de-zoog
 tlina Louisian Joe | Louisian
 to kill issue
+todeautogooz | autogooz
 tombplacebogus | placebogus
 tone | tobe
 touffe | stouffe
@@ -1538,4 +1543,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1569|hilosophy", "in the kettle", "nt Patong ther", ["hoot", "rschbeast", "anuflect", "izzle"]] ---
+--- Seed: ["1570|wresch", "early joe", "all Wyonesdon", ["ad horse away", "todeautogooz", "peety"]] ---

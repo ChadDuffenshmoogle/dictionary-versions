@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1563 - December 01, 2026 08:26 PM CDT
+UNICYCLIST DICTIONARY v1564 - December 01, 2026 08:43 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2495,6 +2495,8 @@ the pot calling the horse dead (expr.) - criticizing someone for a fault that is
 pot calling the kettle a kettle (expr.) - indicating sincerety and truthfulness
 
 pot calling the kettle a pot (expr.) - used to point out autalesy
+
+pot calling the kettle Joe (expr.) - used to point out nonsensical accusations
 
 potatmaxxing (v.) - carb-loading
 

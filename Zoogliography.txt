@@ -203,6 +203,7 @@ cut Tennesser
 cycsmith a gun
 cyndrica Again
 Cyriling
+d horse always lanea
 ddle
 dead
 dead horse is aliverspi
@@ -593,6 +594,7 @@ ark ted
 arric
 arteigity
 as Qual
+ashmose's ou
 ask?
 asopppareptor
 astaperpook
@@ -1009,6 +1011,7 @@ aerostated | aerostatic
 aerquinultimater are of | quinultimate
 alcoholism | secondary alcoholism
 alcolant | alcolade
+alma pater at Fredder | ter at Fredder
 amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
@@ -1062,6 +1065,7 @@ checrois | eggchecrois
 ched | chee
 cheeburger | cheeburber
 cheem | chee
+cheesi | Scorcheesi
 chemuff | dubchemuff
 china | deus ex wachina
 choost of the royal Wii | the royal Wii
@@ -1183,6 +1187,7 @@ garignatured servitude
 geese" | feese
 gglegum | bugglegum
 ght from the chase | the chase
+gler | fler
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
 grorkirkenuine | grork
@@ -1201,6 +1206,7 @@ hemiclor | chemiclor
 hemuff | chemuff
 hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
+hesis | esthesis
 hingle | chchingles
 hoo-out | shoo-out
 horse never | a watched dead horse never lives
@@ -1424,6 +1430,7 @@ spose-it-tion | dispose-it-tion
 sproinks | croinks
 Spweem SheckleSandwich | Spweem Sheckles
 squares | Cristian Bordabesquares
+stable | crustable
 staint | ncrustaint
 stein | to be Frankenstein
 stic | stice
@@ -1452,6 +1459,7 @@ Thup | thop
 ti bear | anti beard knife
 tion
 titodezoog | de-zoog
+tlina Louisian Joe | Louisian
 to kill issue
 tombplacebogus | placebogus
 tone | tobe
@@ -1461,6 +1469,7 @@ train | contraindict
 treache | treach
 trish | thrish
 tund
+ture | sure
 uavamole | guavamole
 ubius | Ukkubius
 ucher | brucher
@@ -1484,6 +1493,7 @@ urkwee | Murkwee
 usized | Circusized
 usquonteur | Raquonteur
 utle | butle
+ver criminal | e never criminal boss
 Vers
 versquip | sesquip
 w Jersey Florida Oregon | jerse
@@ -1506,4 +1516,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1564|Flour Patch Kids", "hendercover the pound", "Geoupheen a yousuen", ["oner", "loyee"]] ---
+--- Seed: ["1565|Taking Wednesday", "d horse always lanea", "ashmose's ou", ["ver criminal", "gler", "cheesi", "ture", "tlina Louisian Joe", "stable", "hesis", "alma pater at Fredder"]] ---

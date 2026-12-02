@@ -485,6 +485,7 @@ squarius
 squipedanticling
 ssissississitude
 standache
+stative diseased
 stched
 Stevo-Speciation
 Sticky Illing
@@ -827,6 +828,7 @@ oemat billogle
 of hoiceg
 of morshilluntent mos
 Ohing aphebi
+oied te
 okPT
 om Millnes
 omensaitund
@@ -1208,6 +1210,7 @@ hebag | e bag
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
 heedy | heedy howdy heimlich manoeuvre!
+hemed-lor | hemiclor
 hemiclor | chemiclor
 hemuff | chemuff
 hern Illinoying | illinoying
@@ -1387,6 +1390,7 @@ rating | choperating
 rby angry bush | ry bush
 rcovergize | overgize
 rdastinator | crastinator
+re slung tacoyakish | tacoyaki
 reache | treache
 reak peace | wreak peace
 reakfast-for-dinner | breakfast-for-dinner
@@ -1526,4 +1530,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1567|Regretsgiving", "easonably properater", "temorn thee", ["sionaire", "optoner", "aisingle Coneball", "s Univer", "ego bundle", "nuinely"]] ---
+--- Seed: ["1568|PhD HD", "stative diseased", "oied te", ["re slung tacoyakish", "hemed-lor"]] ---

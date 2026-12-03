@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1575 - December 02, 2026 06:43 PM CDT
+UNICYCLIST DICTIONARY v1576 - December 02, 2026 06:51 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1177,6 +1177,8 @@ egnuol renroc / scorner scrounge (n.) - the corner lounge on the odds side of th
 eice (adv.) - /əɪs:/ eight times 
 
 eir guitar (n.) - an air electric guitar
+
+eisenhowe (v.) - to be like Ike
 
 ekstatization (n.) - the process by which a second-person pronoun can be transformed into a fourth-person pronoun through disassociation with a material referent.
 

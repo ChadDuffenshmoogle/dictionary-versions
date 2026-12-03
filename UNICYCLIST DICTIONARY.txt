@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1580 - December 03, 2026 11:31 AM CDT
+UNICYCLIST DICTIONARY v1581 - December 03, 2026 02:10 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3684,6 +3684,8 @@ zeldopoly (n.) - when one vendor has a monopoly on lamp oil, ropes, and bonbs, a
 zemail / z-mail / zmail (n.) - one's assigned Z-id email 
 
 Zilo! (inter.) - a goodbye for someone you don't like
+
+zize (v.) - to measure an object's depth
 
 zoin (v.) - to coin a zoog
 

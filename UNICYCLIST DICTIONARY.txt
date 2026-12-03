@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1573 - December 02, 2026 06:32 PM CDT
+UNICYCLIST DICTIONARY v1574 - December 02, 2026 06:40 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2798,6 +2798,8 @@ Scorcheesi (p.n.) - Martin Scorsese's nickname after he makes the Parcheesi movi
 scorg (v.) - when you randomly remember something cringy you did in the past and now regret
 
 scravenger (n.) - A resourceful explorer who scavenges for hidden treasures or knowledge, often blending curiosity with cleverness to uncover secrets others overlook.
+
+Scroogle (p.n) - an internet search engine that will respond to queries with grumpy often unhelpful answers
 
 ---------------------------------------------
 'scush (n.) - a cool way to say "discussion"

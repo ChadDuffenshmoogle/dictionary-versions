@@ -467,6 +467,7 @@ rorcadian a dead horse
 Rorctangentiality bias
 Rorctanglez
 rse is alive diseased
+rtem
 ry bush
 s of sand
 s to compah
@@ -843,6 +844,7 @@ nomprect
 Noom
 nt Patong ther
 ntoventud
+o by gunterantima
 odoogrologesne-hate
 oemat billogle
 of hoiceg
@@ -1194,6 +1196,7 @@ employee | undercover employee
 emportchântea | portchânteau
 en fries
 enness | cut Tennesser
+enter | enters
 eous | ROUS
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
 er cake | comforter cake
@@ -1269,12 +1272,14 @@ ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
 illowonion | Hallowonion
 imate | duximate
+inator | stinator
 incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 iogyundwasposeyeeptunde | spose
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
+ircusized | Circusized
 is bad procrasty | crasty
 is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
@@ -1315,6 +1320,7 @@ loose | waterloose
 lopedianchor | medianchor
 loyee | employee
 ltimate | heptultimate
+ltra-mod | ultramod
 luncercohsmolio | uncer
 luncharade | rancharade
 ly with a gooberism | gooberism
@@ -1348,6 +1354,7 @@ nillain | dillain
 ning of tens of tens | tens of tens of tens
 nivened | enknivened
 nkspilk | inkspill
+nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
 ntasesquess | sesque
 nteur | neur
@@ -1519,6 +1526,7 @@ the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
 the room | the dead horse in the room
+the-cord | ecord
 thiever cake | thiever
 Threego Threego and bal | Threego
 thrishting | inchrishting
@@ -1554,6 +1562,7 @@ uncharcaner | charcane
 unchartmonger | chartmonger
 unforcine | forcine
 unge
+uniculary | cuniculary
 Unlunchine | lunchin'
 unt of a kaboombafy | Boomba
 uorrel | quorrel
@@ -1586,4 +1595,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1576|triplicitous", "f occurench billness", "F.B.E.R.B.A", ["incubator", "olantea", "erthe", "rudence"]] ---
+--- Seed: ["1577|unicitous", "rtem", "o by gunterantima", ["uniculary", "nnelism", "enter", "inator", "the-cord", "ltra-mod", "ircusized"]] ---

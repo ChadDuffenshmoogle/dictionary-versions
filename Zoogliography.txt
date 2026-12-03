@@ -469,6 +469,7 @@ s to compah
 sarm hameggches
 saus
 sauseggchestrainty
+scraversation
 sedent-proper noun
 seef and that
 serior
@@ -648,6 +649,7 @@ calk
 calmathmble
 Cank, dismenijkfday
 Capi bu
+carber thythoogeemize
 cari-Juggchee
 cawacradueld time
 chancheeff
@@ -1254,6 +1256,7 @@ illowonion | Hallowonion
 imate | duximate
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
+iogyundwasposeyeeptunde | spose
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
 is bad procrasty | crasty
@@ -1300,6 +1303,7 @@ luncercohsmolio | uncer
 luncharade | rancharade
 ly with a gooberism | gooberism
 ma Massalted | assalted
+machings | CA-ching
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
 manner | mander
@@ -1560,4 +1564,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1572|ebeneze", "hreddy's", "llity", ["edinfluence"]] ---
+--- Seed: ["1573|Scroogle", "scraversation", "carber thythoogeemize", ["machings", "iogyundwasposeyeeptunde"]] ---

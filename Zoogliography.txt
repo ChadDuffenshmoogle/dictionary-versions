@@ -283,6 +283,7 @@ f gab
 f my hears
 f occurench billness
 f tens of tennissippi
+f-geomethings
 falacticut that
 fiction Joe
 filibernum
@@ -834,6 +835,7 @@ mes on th Dakhfjdka
 MGAINKILLY Amettic
 MGAMEREAGAMERT
 mill ra
+minarpistarontarket
 mism
 monton
 morcaburscent yar
@@ -1032,6 +1034,7 @@ zoostrainio
 -chine | wachine
 -coupon | anti-coupon
 -crowave-distreakeeper | streakeeper
+-doba | dobia
 -rot | B.O.T
 . Pough | C. D. Pough
 A.M.F | B.A.M.F
@@ -1118,6 +1121,7 @@ cifer | polief occifer
 cilk | calk
 clexical Joe | xical Joe
 clexicon the land | exicon
+clock | cloce
 clore | cloce
 cluzzle | clossword cluzzle
 co by
@@ -1426,6 +1430,7 @@ penappapppen | penpinappapppen
 Perpoundem fordle
 phabrothe | brothe
 phoria | disphoria
+pista | pistands
 pistandary alcolade | alcolade
 pong | ong
 ponymous | pershlaponymous
@@ -1489,6 +1494,7 @@ scravenge | scravenger
 se bush | dead horse bush
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
+seggchevated | eggchesauseggchevated
 shippi | Pandora's shipping container
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
@@ -1497,6 +1503,7 @@ sificated
 singles | Raisingles
 sion | hion
 sionaire | onaire
+skeawnce | askeawnce
 skill issue | quill issue
 sobrescalient | sobrescalientes
 socrong | socrongles
@@ -1602,4 +1609,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1580|zize", "shun", "Meatha", ["linkedIndecorous"]] ---
+--- Seed: ["1581|imbieber", "f-geomethings", "minarpistarontarket", ["-doba", "seggchevated", "skeawnce", "pista", "clock"]] ---

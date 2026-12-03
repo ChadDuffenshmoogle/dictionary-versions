@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1575 - December 02, 2026 06:42 PM CDT
+UNICYCLIST DICTIONARY v1575 - December 02, 2026 06:43 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3578,6 +3578,7 @@ willmaxxing (v.) - 1. being assertive, sometimes in an obdurate manner
 worceste (v.) - 1. to pronounce incorrectly
 2. to coin an intentionally difficult-to-pronounce word
 3. to ferment anchovies
+Pronunciation: /WUSS-teh/
 ---------------------------------------------
 
 word precessor (n.) - a typesetting algorithm that allow characters to be rendered with any amount of 3D rotation.

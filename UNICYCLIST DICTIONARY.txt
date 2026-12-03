@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1583 - December 03, 2026 02:12 PM CDT
+UNICYCLIST DICTIONARY v1584 - December 03, 2026 02:39 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -1863,6 +1863,8 @@ itect (n.) - any of the numerous architects, draughtsmen, or artisans involved i
 I will die on that train (expr.) - alt. of 'I will die on that hill'
 - Example: "I will die on that train 'til I die"
 ---------------------------------------------
+
+ito (n.) - a generic term for a snack chip
 
 J. C. La Borbrhombus (p.n.) - geometric version of J. C. (the C stands for Cylinder)
 

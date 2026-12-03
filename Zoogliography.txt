@@ -243,6 +243,7 @@ dys trainer
 e a righting
 e bag
 e bed
+e dead horse build
 e never criminal boss
 e pot callify
 early joe
@@ -897,6 +898,7 @@ rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
 ricar
+rie-sify
 rievamble
 rmead hot
 rof grish
@@ -1033,6 +1035,7 @@ aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
+aining | elf-sustaining
 aisingle Coneball | eyeangle Coneball
 alcoholism | secondary alcoholism
 alcolant | alcolade
@@ -1073,6 +1076,7 @@ Boing | Boingby
 bomba | Boomba
 boomparine | oompa
 borge | worge
+bplace | tombplace
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
@@ -1095,6 +1099,7 @@ cheem | chee
 cheesi | Scorcheesi
 chemuff | dubchemuff
 china | deus ex wachina
+chlortem | post-perschlortem
 choost of the royal Wii | the royal Wii
 Chrishting | inchrishting
 chusettaphilosophe | philosophe
@@ -1113,6 +1118,7 @@ contasesquipedanti | sesquip
 copious | copiously hoosted
 cover civcop | over civcop
 cranger | crangent
+crois | crots
 croiseggchecrois | croiseggchesaus
 ctarmoon | nectarmoon
 cular | cunicular
@@ -1144,6 +1150,7 @@ dobowl | Qdobowl
 dophypad kid | edophypad kid
 dopoly | opoly
 doura | Qdoura
+dra effect | hydra effect
 drink | you can lead a dead horse to water, but you can't make it drink, or live
 dugger | skulldugger
 dull cheeburber | cheeburber
@@ -1178,6 +1185,7 @@ ego bundle | the Threego Threego bundle
 ehee | chee
 eine | egne
 eishun | Comp & Seishun
+el heno | golpear el heno
 Elpharice | alpharice
 employee | undercover employee
 emportchântea | portchânteau
@@ -1366,6 +1374,7 @@ onkrolling in the DuS' | the DuS'
 onsign | monsign
 ontraductor | contraductor
 oochie | boochie
+oocy spoocy | spoocy
 ooking | oking
 oompa | kaboompa
 oompault years | compault year
@@ -1398,6 +1407,7 @@ Perpoundem fordle
 phabrothe | brothe
 phoria | disphoria
 pistandary alcolade | alcolade
+pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
 poocy spoompah | oompa
@@ -1569,4 +1579,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1574|worceste", "ore though", "ygeric", ["ubrizzle", "t to compah", "cular"]] ---
+--- Seed: ["1575|eisenhowe", "e dead horse build", "rie-sify", ["el heno", "chlortem", "crois", "oocy spoocy", "dra effect", "pong", "aining", "bplace"]] ---

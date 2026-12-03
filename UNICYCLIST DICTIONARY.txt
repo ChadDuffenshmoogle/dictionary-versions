@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1579 - December 03, 2026 08:15 AM CDT
+UNICYCLIST DICTIONARY v1580 - December 03, 2026 11:31 AM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2965,6 +2965,8 @@ smoo (n.) - smoothie
 snarody (n.) - a parody of a song replacing the first syllables of words with "sn"
 
 sneech (n.) - a kind of fish
+
+snickles (n.) - snack pickles
 
 snijkers (n.) - /'snikɹ̠z/ shoes made out of Snickers (TM)
 

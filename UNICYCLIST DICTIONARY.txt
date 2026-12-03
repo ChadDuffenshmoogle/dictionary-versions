@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1577 - December 03, 2026 07:56 AM CDT
+UNICYCLIST DICTIONARY v1578 - December 03, 2026 08:14 AM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3448,6 +3448,11 @@ undercover employee (n.) - a minimun-wage employee dressed as their corporation'
 unfearsome (adj.) - not fearsome
 
 unforch (adv.) - unfortunately
+
+---------------------------------------------
+unicitous (adj.) - being weirdly upfront rather than deceptive regarding malicious intent; one-faced
+- Example: "The political candidate unicitously described his planned world-record attempt to commit every single white-collar crime while in office if elected."
+---------------------------------------------
 
 Unicychronicler (n.) - the primary person who maintains, archives, and studies the Unicyclist Dictionary corpus. Formerly J. C., currently Louis.
 

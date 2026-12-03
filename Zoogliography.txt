@@ -280,6 +280,7 @@ ex-expatriangus burg
 eyeangle Coneball
 f gab
 f my hears
+f occurench billness
 f tens of tennissippi
 falacticut that
 fiction Joe
@@ -727,6 +728,7 @@ euvre onioniall
 eximedis
 exoocobee
 eyes
+F.B.E.R.B.A
 face
 Farightil
 fdhfjday
@@ -1200,6 +1202,7 @@ er sound the land
 erbous | nerbous
 ering | duffering
 erior | serior
+erthe | werthe
 es ce | eice
 esn't brealism | breal
 essis | any press is bad press
@@ -1266,6 +1269,7 @@ ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
 illowonion | Hallowonion
 imate | duximate
+incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 iogyundwasposeyeeptunde | spose
@@ -1363,6 +1367,7 @@ ogdra effectic
 ogpile | zoogpile
 oilale | pourtnoilale
 oking | food-looking
+olantea | alantea
 ologist | aeologist
 ombus | dian Borbrhombus
 ombyo | Combyo
@@ -1456,6 +1461,7 @@ rschbeast | rschbeased
 rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtile | artile
+rudence | jurimprudence
 rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
 s inter | fifth-round McDonald's interview
@@ -1580,4 +1586,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1575|eisenhowe", "e dead horse build", "rie-sify", ["el heno", "chlortem", "crois", "oocy spoocy", "dra effect", "pong", "aining", "bplace"]] ---
+--- Seed: ["1576|triplicitous", "f occurench billness", "F.B.E.R.B.A", ["incubator", "olantea", "erthe", "rudence"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1576 - December 02, 2026 06:51 PM CDT
+UNICYCLIST DICTIONARY v1577 - December 03, 2026 07:56 AM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3356,6 +3356,11 @@ tricontapontasesquipedontaverbonta (n.) - a 35-letter word
 tricontapontasesquipedontaverbontic (adj.) - (of a word) thirty-five letters long
 
 triple jeopardy (n.) - being tried for the same crime a third time, which is obviously allowed by the U. S. Constitution
+
+---------------------------------------------
+triplicitous (adj.) - 1. extremely deceptive to the point of disasterous consequences
+2. appearing to be honest, while actually being deceptive, while also actually feeling kinda bad about the deception; three-faced
+---------------------------------------------
 
 triquivalence (n.) - an equivalence to two other things, making an equivalence of three things total. cf. tetraquivalent, quinquivalent, ext.
 

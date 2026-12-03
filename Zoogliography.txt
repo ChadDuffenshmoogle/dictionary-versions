@@ -412,6 +412,7 @@ ones of the light
 onions
 ople
 ord-blington
+ore though
 orner sore shoes
 orus Banorg
 out of a kaboosific
@@ -1002,6 +1003,7 @@ xolien
 xonetes Cal
 Yahorgout-tre
 Yaphil
+ygeric
 ying
 yla Millippent cars
 yrorse bug
@@ -1113,6 +1115,7 @@ cover civcop | over civcop
 cranger | crangent
 croiseggchecrois | croiseggchesaus
 ctarmoon | nectarmoon
+cular | cunicular
 culture | auraculture
 culvstardnyunbun | culvstard
 cunicycle | cunicule
@@ -1489,6 +1492,7 @@ stunt double | publicity stunt double
 sturgequere | burgequere
 sure | sue
 t grillswitch | krillswitch
+t to compah | s to compah
 tabon | mastabon
 taponymous | ponymous
 tblatt | echatblatt
@@ -1520,6 +1524,7 @@ tund
 ture | sure
 uavamole | guavamole
 ubius | Ukkubius
+ubrizzle | izzle
 ucher | brucher
 udley's Law | Thudley's Law
 uflect | manuflect
@@ -1564,4 +1569,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1573|Scroogle", "scraversation", "carber thythoogeemize", ["machings", "iogyundwasposeyeeptunde"]] ---
+--- Seed: ["1574|worceste", "ore though", "ygeric", ["ubrizzle", "t to compah", "cular"]] ---

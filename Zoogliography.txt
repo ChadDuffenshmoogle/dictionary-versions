@@ -278,6 +278,7 @@ er the certainty
 er the La Borgotterzone
 esquivaldessert
 ex-expatriangus burg
+exas Missitude
 eyeangle Coneball
 f gab
 f my hears
@@ -1004,6 +1005,7 @@ unioce
 upmefuzza
 urifilk
 ut te
+utourg
 ve traverig
 vigmalt
 vigrus
@@ -1032,6 +1034,7 @@ zoostrainio
 
 --- Rejected Predictions (too similar to an existing word) ---
 & que | q'de
+& Scell | n & Scell
 't look a dead horse | Don't look a dead horse in the mouth
 -chine | wachine
 -coupon | anti-coupon
@@ -1141,6 +1144,7 @@ ctarmoon | nectarmoon
 cular | cunicular
 culture | auraculture
 culvstardnyunbun | culvstard
+Cuniculariety | cuniculary
 cunicycle | cunicule
 Cyborg | cyberg
 Cycle | subcycle
@@ -1160,6 +1164,7 @@ debrorg | Icebrorg
 del major | duel major
 derpatronomy | derpatronic
 despepperer | despepperizer
+detriments | detrimental
 didn't ask? | who didn't ask?
 ding
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
@@ -1455,6 +1460,7 @@ quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r the La Borbrhombus | J. C. La Borbrhombus
 ra's shippi | shippi
+racultured servitudinal | culture
 raint | subsequent restraint
 rating | choperating
 rby angry bush | ry bush
@@ -1521,6 +1527,7 @@ Spweem SheckleSandwich | Spweem Sheckles
 squares | Cristian Bordabesquares
 stable | crustable
 staint | ncrustaint
+Stands on thanize | hanize
 stein | to be Frankenstein
 stic | stice
 stinator | crastinator
@@ -1537,6 +1544,7 @@ tabon | mastabon
 taponymous | ponymous
 tblatt | echatblatt
 teef | seef
+teerer | temperer
 ter at Fredder
 the bridge | water over the bridge
 the dead | the dead horse in the room
@@ -1611,4 +1619,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1582|biebe", "nkrs", "rmod", []] ---
+--- Seed: ["1583|ito", "exas Missitude", "utourg", ["teerer", "& Scell", "Stands on thanize", "racultured servitudinal", "detriments", "Cuniculariety"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1588 - December 04, 2026 01:59 PM CDT
+UNICYCLIST DICTIONARY v1589 - December 04, 2026 02:00 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2540,6 +2540,8 @@ practition (v.) - to practice a profession
 pre-credit montage (n.) - a movie
 
 pre-credits scene (n.) - the ending of a movie
+
+pre-pre-credit-montage montage (n.) - previews before a movie
 
 prehumous (adj.) - (of writing) published before the author is alive
 

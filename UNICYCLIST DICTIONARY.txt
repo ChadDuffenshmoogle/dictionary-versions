@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1587 - December 04, 2026 08:12 AM CDT
+UNICYCLIST DICTIONARY v1588 - December 04, 2026 01:59 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -2536,6 +2536,8 @@ p'pmpic (inter.) - an exclamation of wonder, joy, or surprise
 ---------------------------------------------
 
 practition (v.) - to practice a profession
+
+pre-credit montage (n.) - a movie
 
 pre-credits scene (n.) - the ending of a movie
 

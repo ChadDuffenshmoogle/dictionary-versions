@@ -311,6 +311,7 @@ gilburgequent Day
 gilburgmate
 gist
 glopedian Joe
+goostening and McDonald
 Great Americal
 gregarignature
 griculous
@@ -800,6 +801,7 @@ hundes
 I casst
 I whom to chog
 I'mpronetrillanompreade
+icersh
 icounta
 ight
 ignescrod
@@ -1057,6 +1059,7 @@ acontue | racontue
 ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
+adig | adia
 aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
@@ -1162,6 +1165,7 @@ d horse dead horse
 d knife | anti beard knife
 d Montalarm | rbontalarm
 d procrastinating | procrast-inator
+D'Poba'Denucks | C. D'Poba'Denucks
 d-sounding | sound-sounding
 D. Pough | C. D. Pough
 Dakota New Jersey Flori | jerse
@@ -1172,6 +1176,7 @@ del major | duel major
 derpatronomy | derpatronic
 despepperer | despepperizer
 detriments | detrimental
+dian arythm | rorcadian arythmia
 didn't ask? | who didn't ask?
 ding
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
@@ -1203,6 +1208,7 @@ ecorous | Indecorous
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 edale | skedale
 edia | adia
+edient | ingredient
 edIndecorous | Indecorous
 edinfluence | linkedinfluencer
 eese | feese
@@ -1631,4 +1637,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1585|quadriscuit", "'s Estatial", "linics", ["pensatio", "ruit baceggchebag", "ozooger"]] ---
+--- Seed: ["1586|pre-credits scene", "goostening and McDonald", "icersh", ["dian arythm", "edient", "D'Poba'Denucks", "adig"]] ---

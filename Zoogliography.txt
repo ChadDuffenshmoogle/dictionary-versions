@@ -133,6 +133,7 @@ zug
 zummer
 
 --- Predicted Next Word ---
+'s Estatial
 -down
 -ironicle
 /gifs/grief-geomething
@@ -822,6 +823,7 @@ L + gret
 leSabotoza
 lexicescrounche no
 lin' urertheme
+linics
 linuenimer cirti
 liong
 liquopot
@@ -1434,6 +1436,7 @@ ostwards | utwards
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 owave | meh-crowave
+ozooger | zooger
 pad kid | dophypad kid
 parcheeburg | cheeburg
 pardy | triple jeopardy
@@ -1441,6 +1444,7 @@ patic | patiche
 peace | wreak peace
 peety | Jeepeety
 penappapppen | penpinappapppen
+pensatio | pensio
 Perpoundem fordle
 phabrothe | brothe
 phoria | disphoria
@@ -1496,6 +1500,7 @@ rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtile | artile
 rudence | jurimprudence
+ruit baceggchebag | baceggchebag
 rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
 s inter | fifth-round McDonald's interview
@@ -1626,4 +1631,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1585|uniscuit", "ardcore earsome", "crêppas inck", ["heburger", "er noun"]] ---
+--- Seed: ["1585|quadriscuit", "'s Estatial", "linics", ["pensatio", "ruit baceggchebag", "ozooger"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1584 - December 03, 2026 02:39 PM CDT
+UNICYCLIST DICTIONARY v1585 - December 03, 2026 10:04 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3469,6 +3469,8 @@ Unicychronicler (n.) - the primary person who maintains, archives, and studies t
 The Unicyclopedia (p.n.) - (or more formally, Encyclopædia Unicycla) the compilation of all ⁠unicyclist-lore information as one database for reference and casual reading
 
 unipurpose (adj.) - usable only for a single purpose. Unlifehackable.
+
+uniscuit (n.) - an ordinary soft cookie, so named for the fact it has been cooked one time
 
 unism (n.) - a philosophy focused on combining discrete domains into unified wholes, whether political, intellectual, or physical/mechanical.
 

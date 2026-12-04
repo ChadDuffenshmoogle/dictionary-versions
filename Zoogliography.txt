@@ -337,6 +337,7 @@ I'mpress cast is cake
 I'mpressert
 iche
 illswitchen
+imchee-eyes
 impreside
 in of which manoeuvre!
 in the kettle
@@ -801,6 +802,7 @@ hundes
 I casst
 I whom to chog
 I'mpronetrillanompreade
+iarth Capernelyjepeppas
 icersh
 icounta
 ight
@@ -1109,6 +1111,7 @@ bplace | tombplace
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
+brunch'din | bunch'din
 bsequesch | squesch
 bus Quall | Norahmbus Qualldrilateral
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
@@ -1212,6 +1215,7 @@ edient | ingredient
 edIndecorous | Indecorous
 edinfluence | linkedinfluencer
 eese | feese
+ef wellnionoic cycle | Cycle
 efrentguments | arentgument
 ega-golf | mega-golf
 eggchecroissancer | eggchecrois
@@ -1225,6 +1229,7 @@ Elpharice | alpharice
 employee | undercover employee
 emportchântea | portchânteau
 en fries
+en World | Kirby and the Forgotten World
 enness | cut Tennesser
 enter | enters
 eous | ROUS
@@ -1262,6 +1267,7 @@ g Shoo! | o Hong Shoo!
 gaji | Gabi
 garignatured servitude
 geese" | feese
+ggchesaus | croiseggchesaus
 gglegum | bugglegum
 ght from the chase | the chase
 gler | fler
@@ -1373,6 +1379,7 @@ morous | polyjamorous
 mpkincorns-on-the-cord | ecord
 mula yawn | formula yawn
 my decapote | ecapote
+mysterizer | masterize
 n one | zone
 n twixt | chicken twixt
 nal apprecessor
@@ -1491,6 +1498,7 @@ repear | disrepear
 rexologist | aeologist
 rgborg | orgborg
 riery | dairiery
+ring | aing
 rip'n'dip | prescrip'n'dip
 ritude | recipritude
 rity | -ity
@@ -1500,6 +1508,7 @@ rollinow cawyatt | cullinow cawyatt
 rom the dead horse | the dead
 rorg | forg
 rrible | torrible
+rschbease | rschbeased
 rschbeased | perschbeased
 rschbeast | rschbeased
 rswärme | hungerswärme
@@ -1611,6 +1620,7 @@ uorrel | quorrel
 uotin' time | It's Quotin' time
 upiary | taupiary
 urkwee | Murkwee
+ursday | FahThursday
 usized | Circusized
 usquonteur | Raquonteur
 utle | butle
@@ -1632,9 +1642,10 @@ Y.O.S. | C.Y.O.S.
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 yorick | poor yorick
 yrizzito | drizzito
+ys track | dys track
 zeldopolyplug | zeldopoly
 zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1586|pre-credits scene", "goostening and McDonald", "icersh", ["dian arythm", "edient", "D'Poba'Denucks", "adig"]] ---
+--- Seed: ["1587|pre-credit montage", "imchee-eyes", "iarth Capernelyjepeppas", ["ys track", "ef wellnionoic cycle", "ring", "brunch'din", "ggchesaus", "rschbease", "mysterizer", "en World", "ursday"]] ---

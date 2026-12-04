@@ -155,6 +155,7 @@ anti
 anti beat Americal
 anticling
 aquontendre
+ardcore earsome
 arsy
 ator
 attressenger
@@ -693,6 +694,7 @@ cras of the is
 cratediespalpped
 croccivcovenchine
 crost-ple
+crêppas inck
 ctiquipper soccind
 culvste
 cunx
@@ -1221,6 +1223,7 @@ eous | ROUS
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
 er cake | comforter cake
 er civilic | undercover civilicop
+er noun | choper noun
 er sound the land
 erbous | nerbous
 ering | duffering
@@ -1265,6 +1268,7 @@ he DuS' | the DuS'
 he Forgort | forgort
 heart | from the top of my heart
 hebag | e bag
+heburger | eburger
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
 heedy | heedy howdy heimlich manoeuvre!
@@ -1622,4 +1626,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1583|ito", "exas Missitude", "utourg", ["teerer", "& Scell", "Stands on thanize", "racultured servitudinal", "detriments", "Cuniculariety"]] ---
+--- Seed: ["1585|uniscuit", "ardcore earsome", "crêppas inck", ["heburger", "er noun"]] ---

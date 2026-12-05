@@ -877,20 +877,39 @@ def build_dictionary_pdf(rows, out_path, version_label):
                                   spaceBefore=8, spaceAfter=3, keepWithNext=1)
 
     def entry_markup(r):
+        """Lays out one entry the way Merriam-Webster does:
+        headword, pronunciation between backslashes, part of speech, [etymology], 1 meaning <example> 2 meaning ..."""
         text = f"<b>{escape(r['term'])}</b>"
-        if r.get("pronunciation"):
-            text += " " + escape(r["pronunciation"])
+        pron = (r.get("pronunciation") or "").strip().strip("/").strip()
+        if pron:
+            text += f" \\{escape(pron)}\\"          # Webster puts pronunciations between backslashes
+        ety = (r.get("etymology") or "").strip()
+        ety_markup = f" [{escape(ety)}]" if ety else ""
         parts = []
         for sec in r["sections"]:
-            defs = [d["text"] for d in sec["defs"] if d["text"]]
+            defs = [d for d in sec["defs"] if d["text"]]
             if not defs:
                 continue
-            pos = f"<i>{escape(sec['pos'])}</i> " if sec["pos"] else ""
+            pos = f"<i>{escape(sec['pos'])}</i>" if sec["pos"] else ""
+            if not parts and ety_markup:          # the etymology comes once, after the first part of speech
+                pos += ety_markup
+                ety_markup = ""
+
+            def sense(d):
+                out = escape(d["text"])
+                for ex in d.get("examples") or []:
+                    ex = ex.strip().strip('"\u201c\u201d').strip()
+                    if ex:
+                        out += f" &lt;<i>{escape(ex)}</i>&gt;"   # examples in angle brackets, in italics
+                return out
+
             if len(defs) == 1:
-                meaning = escape(defs[0])
+                meaning = sense(defs[0])
             else:
-                meaning = " ".join(f"<b>{i}</b> {escape(t)}" for i, t in enumerate(defs, 1))
-            parts.append(pos + meaning)
+                meaning = " ".join(f"<b>{i}</b> {sense(d)}" for i, d in enumerate(defs, 1))
+            parts.append((pos + " " if pos else "") + meaning)
+        if ety_markup:                            # no part of speech at all, so it goes after the headword
+            text += ety_markup
         return text + " " + " &mdash; ".join(parts) if parts else text
 
     entries = sorted((r for r in rows if r["primary"]), key=lambda r: sort_key_ignore_punct(r["term"]))

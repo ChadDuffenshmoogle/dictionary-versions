@@ -22,9 +22,10 @@ function pzNorm(t) {
   return t.split('').map(c => c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).join('');
 }
 // Decides whether an entry can be used in letter puzzles at all:
-// 3 to 24 characters, made only of letters, apostrophes and hyphens (so no spaces, numbers or slashes).
+// 1 to 24 characters, made only of letters, numbers, apostrophes and hyphens (so no spaces or slashes).
+// Spaces stay out on purpose: in a phrase, "Hides a ..." would just find a whole separate word.
 function pzIsWord(t) {
-  return t.length >= 3 && t.length <= 24 && /^[\p{L}'’-]+$/u.test(t);
+  return t.length >= 1 && t.length <= 24 && /^[\p{L}\p{N}'’-]+$/u.test(t);
 }
 // Goes through a word letter by letter and lists the spot of every letter that passes the test,
 // for example every vowel. Each spot is [start, end], which is the format the underlining uses.
@@ -285,7 +286,7 @@ function pzListRules(list) {
 const PUZZLE_RULES = PZ_HAND_RULES.concat(PZ_LISTS.flatMap(pzListRules));
 
 // Returns null (no match) or the list of spots to underline.
-// Entries that fail pzIsWord (spaces, numbers, too short or long) never match any rule.
+// Entries that fail pzIsWord (spaces, slashes, longer than 24 characters) never match any rule.
 // If no "has" lookup is given, a stand-in that always says "not in the dictionary" is used.
 function puzzleSpans(rule, term, has) {
   if (!pzIsWord(term)) return null;

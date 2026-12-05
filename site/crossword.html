@@ -119,7 +119,7 @@ async function init() {
     const res = await fetch('crosswords.json?x=' + Date.now(), { cache: 'no-store' });
     puzzles = (await res.json()).puzzles || [];
   } catch (e) { puzzles = []; }
-  if (!puzzles.length) { $('date').textContent = 'No crosswords yet.'; $('note').textContent = 'The generator tries once a day. Check back tomorrow.'; return; }
+  if (!puzzles.length) { $('date').textContent = 'No crosswords yet.'; $('note').textContent = 'The generator tries once a day, and only keeps a puzzle when a full grid fits. Check back tomorrow.'; return; }
   window.addEventListener('hashchange', open);
   open();
 }
@@ -130,7 +130,7 @@ function open() {
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });   // YYYY-MM-DD in Central time
   $('note').textContent = !want && P.id !== today ? "The generator couldn't make a puzzle today, so here's the newest one." : '';
   $('date').textContent = new Date(P.id + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
-  $('style').textContent = `${P.rows}×${P.cols} · ${P.style === 'classic' ? 'classic grid' : 'criss-cross'}`;
+  $('style').textContent = `${P.rows}×${P.cols}`;
   load();
   const first = P.across[0] || P.down[0];
   cur = { r: first.row, c: first.col, dir: P.across[0] ? 'across' : 'down' };
@@ -219,7 +219,7 @@ function renderArchive() {
 // ---------- moving and typing ----------
 function select(r, c, dir) {
   if (isBlock(r, c)) return;
-  // A square that only belongs to one word (common in criss-cross) switches to that word's direction.
+  // A square that only belongs to one word switches to that word's direction.
   if (!wordAt(r, c, dir)) dir = dir === 'across' ? 'down' : 'across';
   cur = { r, c, dir };
   render();

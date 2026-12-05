@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1589 - December 04, 2026 10:40 PM CDT
+UNICYCLIST DICTIONARY v1590 - December 04, 2026 11:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3034,6 +3034,8 @@ spaghecheeni (n.) - spaghetti but with a chee
 spaghettiquette (n.) - spinning spaghetti noodles on your fork instead of, i don't know, grabbing it all with your hands or something
 
 spagini (n.) - spaghetti but short
+
+spart (v.) - to kick directly forward
 
 spepper (v.) - to salt and pepper something
 

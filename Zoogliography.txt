@@ -281,6 +281,7 @@ entguments
 equent grillswitcheddar
 er the certainty
 er the La Borgotterzone
+ercover chee
 esquivaldessert
 ex-expatriangus burg
 exas Missitude
@@ -1001,6 +1002,7 @@ torcheebabyor cheondead
 tosous
 tosvert
 totio
+trasomego
 tris
 Tsart
 tten
@@ -1070,6 +1072,7 @@ aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
+agger | McJagger
 aining | elf-sustaining
 aisingle Coneball | eyeangle Coneball
 alcoholism | secondary alcoholism
@@ -1093,6 +1096,7 @@ aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
 ashingle | hingle
+at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
 atic | aic
@@ -1164,6 +1168,7 @@ culture | auraculture
 culvstardnyunbun | culvstard
 Cuniculariety | cuniculary
 cunicycle | cunicule
+cunnelism | nnelism
 Cyborg | cyberg
 Cycle | subcycle
 Cyril | Cybril
@@ -1307,6 +1312,7 @@ hris | tris
 hsque | Bethsque
 ible | able
 icha | iche
+idia | adia
 ie juice | movie juice
 ific | itic
 ightenment | brainlightenment
@@ -1329,6 +1335,7 @@ is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
 Island | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ispose | spose
+istea | Haistea
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itic
@@ -1375,6 +1382,7 @@ ma Massalted | assalted
 machings | CA-ching
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+mannequinely | inely
 manner | mander
 Massalted | assalted
 mcrois | carnamcrois
@@ -1617,6 +1625,7 @@ uflect | manuflect
 ullingmart | Celingmart
 umannealism | uncannealism
 umbis | shlumbis
+umific | humific
 umpkincorns-on-the-cord | ecord
 umpst | dumpst
 uncharcaner | charcane
@@ -1658,4 +1667,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1589|pre-pre-credit-montage montage", "remove thoughba", "ur ey", ["itortision", "shmangulariety", "lobberstoner", "perschen", "antum", "h yaccish"]] ---
+--- Seed: ["1590|spart", "ercover chee", "trasomego", ["mannequinely", "istea", "umific", "idia", "at around", "cunnelism", "agger"]] ---

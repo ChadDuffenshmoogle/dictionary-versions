@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1589 - December 04, 2026 02:01 PM CDT
+UNICYCLIST DICTIONARY v1589 - December 04, 2026 10:40 PM CDT
 
 -----DICTIONARY PROPER-----
 
@@ -3721,10 +3721,9 @@ zoogemics (n.) - the study and classifiation of zoogs
 
 Zooglio (p.n.) - medieval linguist and the world's first and most prolific zoogsmith. He zoined hundreds of zoogs, many of which are defined today, such as "torque," "spigot" and "fishmonger." Many of his zoogs are still undefined, like "serf and terf."
 
----------------------------------------------
-The Zoogliography (n.) - the collection of all zoogs ("words without defnitions") in the unicyclist dicitonary
+The Zoogliography (p.n.) - the collection of all zoogs ("words without defnitions") in the unicyclist dicitonary
+
 zoogliography (n.) - any such collection of zoogs
----------------------------------------------
 
 zoogliothèque (n.) - an archival building that houses hundreds of open-source volumes of undefined words to be de-zooged. Famously frequented by Shakespeare to coin words like "swagger."
 

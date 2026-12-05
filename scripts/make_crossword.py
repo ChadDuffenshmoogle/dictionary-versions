@@ -3,7 +3,7 @@
 How it works, in plain words:
   1. Builds a word list from site/stats.json (made by generate_stats.py just before this runs).
      Each answer is an entry's letters only (A-Z), and its clue is the entry's first definition.
-  2. Tries to build a square grid (4x4 up to 7x7) with black squares, where every letter is part
+  2. Tries to build a square grid (any size from 3x3 up to 10x10) with black squares, where every letter is part
      of both an across word and a down word, like a real newspaper mini.
   3. It keeps trying random grids until time runs out. The dictionary has few short words, so
      on many days nothing fits, and then there is simply no puzzle for that day.
@@ -36,7 +36,7 @@ BRANCH = "main"
 
 BLOCK = "#"
 TIME_BUDGET_SECONDS = 90          # total time allowed for all tries
-CLASSIC_SIZES = [4, 5, 6, 7]
+CLASSIC_SIZES = [3, 4, 5, 6, 7, 8, 9, 10]   # any square size from 3x3 to 10x10
 
 
 # ---------- word list ----------
@@ -113,7 +113,7 @@ def random_pattern(n, rand):
     Returns the grid, or None if this random try did not meet that rule.
     """
     cells = [["." for _ in range(n)] for _ in range(n)]
-    blocks = rand.randint(0, max(1, (n * n) // 5))
+    blocks = rand.randint(0, max(1, (n * n) // 3))
     for _ in range(blocks):
         r, c = rand.randrange(n), rand.randrange(n)
         cells[r][c] = BLOCK

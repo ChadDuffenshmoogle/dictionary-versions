@@ -471,6 +471,7 @@ raine Alabama Northy
 Raisingles
 rbontalarm
 re's Estative
+remove thoughba
 rgument octuple
 rick
 rink, or liver
@@ -1016,6 +1017,7 @@ und Mong cing
 unde
 unioce
 upmefuzza
+ur ey
 urifilk
 ut te
 utourg
@@ -1082,6 +1084,7 @@ anes | ones
 angles | eyeangles
 ani==bingo | bani==bingo
 anolineus | anoline
+antum | wuantum
 anuflect | manuflect
 aquavacheggle | aquavache
 ard knife | anti beard knife
@@ -1278,6 +1281,7 @@ goriously hoosted | copiously hoosted
 grorkirkenuine | grork
 guation | ambiguation page
 h on | xon
+h yaccish | yakish yaccish
 hanize | diaphotothanize
 hardcore | hardcore Frisbee
 he DuS' | the DuS'
@@ -1328,6 +1332,7 @@ ispose | spose
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itic
+itortision | tortision
 itudinal apprecessor | the final apprecessor
 ivieve | Genievivieve
 izzle | mizzle
@@ -1355,6 +1360,7 @@ lism | lim
 list | gist
 lives | a watched dead horse never lives
 lize | rlize
+lobberstoner | clobberstone
 lomobile | allomobile
 longworm | longwormism
 loose | waterloose
@@ -1461,6 +1467,7 @@ peety | Jeepeety
 penappapppen | penpinappapppen
 pensatio | pensio
 Perpoundem fordle
+perschen | porschen
 phabrothe | brothe
 phoria | disphoria
 pista | pistands
@@ -1533,6 +1540,7 @@ seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
 seggchevated | eggchesauseggchevated
 shippi | Pandora's shipping container
+shmangulariety | shmangulary
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
 sider | K. K. Psider
@@ -1650,4 +1658,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1588|pre-pre-credit-montage montage", "sadillowcase chase", "che & Tright", []] ---
+--- Seed: ["1589|pre-pre-credit-montage montage", "remove thoughba", "ur ey", ["itortision", "shmangulariety", "lobberstoner", "perschen", "antum", "h yaccish"]] ---

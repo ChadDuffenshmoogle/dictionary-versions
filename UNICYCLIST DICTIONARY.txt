@@ -973,7 +973,7 @@ Daylight Spending Time (p.n.) - Standard Time
 
 ---------------------------------------------
 de (v.) - to perform two complementary actions on an object that are both prefixed with 'de-'. 
-    *I accidentally just* **deed** *the light, when I only meant to debig it.*
+- Example: "I accidentally just deed the light, when I only meant to debig it."
 ---------------------------------------------
 
 de-zoog / dezoog (v.) - to make a definition for a zoog

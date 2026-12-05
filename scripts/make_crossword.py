@@ -3,11 +3,10 @@
 How it works, in plain words:
   1. Builds a word list from site/stats.json (made by generate_stats.py just before this runs).
      Each answer is an entry's letters only (A-Z), and its clue is the entry's first definition.
-  2. First tries a "classic" grid: a square (4x4 up to 7x7) with black squares, where every
-     letter is part of both an across word and a down word, like a real newspaper mini.
-     The dictionary has few short words, so this rarely works yet; it gets a quarter of the time.
-  3. If no classic grid works, it tries a "criss-cross" grid instead: words laid out so each one
-     crosses at least one other, with empty space around them (like a word-search-style crossword).
+  2. Tries to build a square grid (4x4 up to 7x7) with black squares, where every letter is part
+     of both an across word and a down word, like a real newspaper mini.
+  3. It keeps trying random grids until time runs out. The dictionary has few short words, so
+     on many days nothing fits, and then there is simply no puzzle for that day.
   4. If a puzzle was made, it is added to the archive under today's date (Central time).
      If today already has a puzzle, nothing changes, so running this many times a day is safe.
 
@@ -36,10 +35,8 @@ API_ROOT = "https://api.github.com/repos/ChadDuffenshmoogle/dictionary-versions"
 BRANCH = "main"
 
 BLOCK = "#"
-TIME_BUDGET_SECONDS = 40          # total time allowed for all tries
+TIME_BUDGET_SECONDS = 90          # total time allowed for all tries
 CLASSIC_SIZES = [4, 5, 6, 7]
-MIN_CRISSCROSS_WORDS = 7
-CRISSCROSS_SIZES = [7, 8, 9]   # the criss-cross box is up to this many squares wide and tall
 
 
 # ---------- word list ----------
@@ -208,99 +205,6 @@ def try_classic(words, rand, deadline):
     return None
 
 
-# ---------- criss-cross grid ----------
-
-def try_crisscross(words, rand, deadline):
-    """Lays words out so each new one crosses a letter already on the board.
-
-    A word can only go where its squares are empty or already hold the same letter,
-    where the squares just before and after it are empty, and where it does not touch
-    other words side by side (except at the crossing). Keeps the best layout found.
-    """
-    pool = [w for w in words if 3 <= len(w) <= 9]
-    best = None
-    # Each day gets one box size (so puzzles vary in size from day to day).
-    # If that size has not worked by halfway through the time, the biggest size is used instead.
-    day_size = rand.choice(CRISSCROSS_SIZES)
-    halfway = time.time() + (deadline - time.time()) / 2
-    while time.time() < deadline:
-        size = day_size if (best or time.time() < halfway) else max(CRISSCROSS_SIZES)
-        sample = rand.sample(pool, min(400, len(pool)))
-        starters = [w for w in sample if len(w) >= size - 2 and len(w) <= size]
-        if not starters:
-            continue
-        board, placed = {}, []
-        first = starters[0]
-        place(board, placed, first, size // 2, (size - len(first)) // 2, "across")
-        for w in sample:
-            if w == first:
-                continue
-            spot = find_spot(board, w, size, rand)
-            if spot:
-                place(board, placed, w, *spot)
-        rows = [r for r, _ in board]
-        cols = [c for _, c in board]
-        height, width = max(rows) - min(rows) + 1, max(cols) - min(cols) + 1
-        # Prefer more words packed into a smaller, squarer box.
-        score = len(placed) * 10 - abs(height - width) * 3 - (height * width) / 10
-        if len(placed) >= MIN_CRISSCROSS_WORDS and (not best or score > best[0]):
-            best = (score, dict(board))
-    if not best:
-        return None
-    board = best[1]
-    top, left = min(r for r, _ in board), min(c for _, c in board)
-    height = max(r for r, _ in board) - top + 1
-    width = max(c for _, c in board) - left + 1
-    grid = [[BLOCK] * width for _ in range(height)]
-    for (r, c), ch in board.items():
-        grid[r - top][c - left] = ch
-    return grid
-
-
-def place(board, placed, word, r, c, direction):
-    dr, dc = (0, 1) if direction == "across" else (1, 0)
-    for i, ch in enumerate(word):
-        board[(r + dr * i, c + dc * i)] = ch
-    placed.append((word, r, c, direction))
-
-
-def find_spot(board, word, size, rand):
-    spots = list(board.items())
-    rand.shuffle(spots)
-    for (r, c), ch in spots:
-        for i, wch in enumerate(word):
-            if wch != ch:
-                continue
-            for direction in ("across", "down"):
-                dr, dc = (0, 1) if direction == "across" else (1, 0)
-                sr, sc = r - dr * i, c - dc * i
-                if fits(board, word, sr, sc, dr, dc, size):
-                    return sr, sc, direction
-    return None
-
-
-def fits(board, word, r, c, dr, dc, size):
-    end_r, end_c = r + dr * (len(word) - 1), c + dc * (len(word) - 1)
-    if min(r, c) < 0 or max(end_r, end_c) >= size:
-        return False
-    if (r - dr, c - dc) in board or (end_r + dr, end_c + dc) in board:
-        return False
-    crossings = 0
-    for i, ch in enumerate(word):
-        pos = (r + dr * i, c + dc * i)
-        if pos in board:
-            if board[pos] != ch:
-                return False
-            crossings += 1
-            continue
-        # Side squares must be empty so the new word does not form nonsense letter pairs.
-        side1 = (pos[0] + dc, pos[1] + dr)
-        side2 = (pos[0] - dc, pos[1] - dr)
-        if side1 in board or side2 in board:
-            return False
-    return 0 < crossings < len(word)
-
-
 # ---------- numbering and saving ----------
 
 def number_grid(grid, words):
@@ -377,9 +281,7 @@ def main():
     rand = random.Random(day)
     start = time.time()
 
-    style, grid = "classic", try_classic(list(fresh), rand, start + TIME_BUDGET_SECONDS * 0.25)
-    if not grid:
-        style, grid = "criss-cross", try_crisscross(list(fresh), rand, start + TIME_BUDGET_SECONDS)
+    style, grid = "classic", try_classic(list(fresh), rand, start + TIME_BUDGET_SECONDS)
     numbered = number_grid(grid, words) if grid else None
     if not numbered:
         print(f"Could not make a crossword for {day}.")

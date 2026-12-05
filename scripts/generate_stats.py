@@ -876,6 +876,23 @@ def build_dictionary_pdf(rows, out_path, version_label):
     letter_style = ParagraphStyle("letter", fontName=bold, fontSize=15, leading=18, alignment=TA_CENTER,
                                   spaceBefore=8, spaceAfter=3, keepWithNext=1)
 
+    def bold_headword(example, term):
+        """Makes the entry's own word bold inside its example sentence, including simple word endings
+        (deed for de, unicitously for unicitous, biebing for biebe). Each spelling in "a / b" is tried."""
+        for spelling in re.split(r"\s+/\s+", term):
+            spelling = re.sub(r"^[\W_]+", "", spelling).strip()
+            if not spelling:
+                continue
+            whole = re.escape(escape(spelling)) + r"(?:s|es|d|ed|ing|er|ers|ly|ally|ity|ness|'s|\u2019s)?"
+            forms = [whole]
+            if spelling.lower().endswith("e") and len(spelling) > 2:
+                forms.append(re.escape(escape(spelling[:-1])) + r"(?:ing|ed|er|ers)")   # biebe -> biebing
+            pattern = re.compile(r"(?<![\w])(" + "|".join(forms) + r")(?![\w])", re.IGNORECASE)
+            example, n = pattern.subn(r"<b>\1</b>", example)
+            if n:
+                break
+        return example
+
     def entry_markup(r):
         """Lays out one entry the way Merriam-Webster does:
         headword, pronunciation between backslashes, part of speech, [etymology], 1 meaning <example> 2 meaning ..."""
@@ -900,7 +917,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
                 for ex in d.get("examples") or []:
                     ex = ex.strip().strip('"\u201c\u201d').strip()
                     if ex:
-                        out += f" &lt;<i>{escape(ex)}</i>&gt;"   # examples in angle brackets, in italics
+                        out += f" &lt;<i>{bold_headword(escape(ex), r['term'])}</i>&gt;"   # examples in angle brackets, in italics
                 return out
 
             if len(defs) == 1:

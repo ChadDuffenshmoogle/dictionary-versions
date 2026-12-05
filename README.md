@@ -12,9 +12,10 @@ Home of the UNICYCLIST DICTIONARY: the dictionary file, its word lists, and the 
 
 ## Folders
 
-- `site/` is the GitHub Pages website: the stats page (`index.html`), the Wiktionary-style page with editing (`wiktionary.html`), the word game (`wordle.html`), and their data files.
+- `site/` is the GitHub Pages website: the stats page (`index.html`), the Wiktionary-style page with editing (`wiktionary.html`), the games (`wordle.html`, `connections.html`, `strands.html`, `crossword.html`), and their data files. `crosswords.json` is the mini crossword archive.
 - `scripts/generate_stats.py` builds `site/stats.json` and the word game lists from the dictionary and the commit history.
-- `.github/workflows/dictionary-stats.yml` runs that script and publishes the site whenever something is pushed to `main`.
+- `scripts/make_crossword.py` tries to make the day's mini crossword and adds it to `site/crosswords.json` (each puzzle opens at `crossword.html#YYYY-MM-DD`).
+- `.github/workflows/dictionary-stats.yml` runs both scripts and publishes the site whenever something is pushed to `main`, and once a day for the crossword.
 - `archive/` holds the old numbered versions (`UNICYCLIST DICTIONARY v1.2.N.txt`) from before the dictionary became a single file.
 
 ## History

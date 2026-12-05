@@ -1341,7 +1341,7 @@ async function fetchLiveFile(token) {
 function fileSortKey(s) {   // same rule as sort_key_ignore_punct
   let t = s.includes(' (') ? s.split(' (')[0] : s;
   t = t.replace(/^[ '\-"]+/, '');
-  if (t.toLowerCase().startsWith('the ')) t = t.slice(4) + ', the';
+  if (t.toLowerCase().startsWith('the ')) t = t.slice(4).replace(/^[ '\-"]+/, '') + ', the';   // strip again so "the 'thsma" sorts under T
   return t.toLowerCase();
 }
 function cleanTerm(t) { return t.replace(/\(pronounced:\s*[^)]+\)/ig, '').replace(/\[[^\]]+\]/g, '').trim(); }

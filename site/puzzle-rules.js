@@ -15,18 +15,28 @@
 // has(lowercaseWord) tells you whether another word is in the dictionary (and has.all() lists them all).
 // level says how hard the category is: 2 = blue-ish, 3 = purple-ish.
 
+// Makes a plain lowercase copy of a word so rules can compare letters easily.
+// Accent marks are stripped (é becomes e). Each letter is handled one at a time,
+// so the copy is always the same length as the original and underline spots still line up.
 function pzNorm(t) {
   return t.split('').map(c => c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).join('');
 }
+// Decides whether an entry can be used in letter puzzles at all:
+// 3 to 24 characters, made only of letters, apostrophes and hyphens (so no spaces, numbers or slashes).
 function pzIsWord(t) {
   return t.length >= 3 && t.length <= 24 && /^[\p{L}'’-]+$/u.test(t);
 }
+// Goes through a word letter by letter and lists the spot of every letter that passes the test,
+// for example every vowel. Each spot is [start, end], which is the format the underlining uses.
 function pzWhere(n, test) {
   const out = [];
   for (let i = 0; i < n.length; i++) if (test(n[i])) out.push([i, i + 1]);
   return out;
 }
 
+// Groups every dictionary word by its letters sorted A to Z, so "listen" and "silent" both land under "eilnst".
+// Two words in the same group are anagrams of each other. The groups are built only once and then
+// saved on has.ana, so later checks can reuse them instead of going through the whole dictionary again.
 function pzAnagrams(has) {
   if (!has.ana) {
     has.ana = new Map();
@@ -41,6 +51,11 @@ function pzAnagrams(has) {
   return has.ana;
 }
 
+// Rules written out one by one. Each rule has:
+//  name  - the category title (also used as its id, so avoid renaming)
+//  level - how hard it is (2 or 3, see the top of this file)
+//  desc  - the explanation shown to players
+//  find  - the test itself: given a word, it returns null for "no match" or the spots to underline
 const PZ_HAND_RULES = [
   {
     name: 'Contains All Five Vowels',
@@ -56,6 +71,7 @@ const PZ_HAND_RULES = [
     level: 2,
     desc: 'Words with no A, E, I, O or U at all.',
     find(t) {
+      // Only plain A-Z words count, so a word with an accent or hyphen is skipped. Underlines the whole word.
       return /^[A-Za-z]+$/.test(t) && !/[aeiou]/i.test(t) ? [[0, t.length]] : null;
     },
   },
@@ -74,6 +90,8 @@ const PZ_HAND_RULES = [
     desc: 'Words with three or more neighboring letters in alphabet order, like STU. That run is underlined.',
     find(t) {
       const n = pzNorm(t), spans = [];
+      // i marks where a run starts. j moves forward while each next letter is the one right after it
+      // in the alphabet (charCodeAt gives a letter's number, so "b" is "a" + 1).
       let i = 0;
       while (i < n.length) {
         let j = i;
@@ -89,6 +107,7 @@ const PZ_HAND_RULES = [
     level: 3,
     desc: 'Words that use one letter at least five times. That letter is underlined.',
     find(t) {
+      // Counts how many times each letter shows up, then picks the most common one.
       const n = pzNorm(t), count = {};
       for (const c of n) if (/[a-z]/.test(c)) count[c] = (count[c] || 0) + 1;
       let best = '', max = 0;
@@ -101,6 +120,7 @@ const PZ_HAND_RULES = [
     level: 3,
     desc: 'Words of ten or more letters where no letter appears twice.',
     find(t) {
+      // A Set keeps only one copy of each letter, so if it is as long as the word, no letter repeats.
       const n = pzNorm(t);
       return /^[a-z]{10,}$/.test(n) && new Set(n).size === n.length ? [] : null;
     },
@@ -112,6 +132,7 @@ const PZ_HAND_RULES = [
     find(t, has) {
       const n = pzNorm(t);
       if (!/^[a-z]+$/.test(n)) return null;
+      // Flips the word around. A palindrome (same both ways) does not count, since it would just be itself.
       const r = n.split('').reverse().join('');
       return r !== n && has(r) ? [[0, t.length]] : null;
     },
@@ -122,6 +143,8 @@ const PZ_HAND_RULES = [
     desc: 'Words made of the same chunk repeated two times.',
     find(t) {
       const n = pzNorm(t);
+      // Skips words under 4 letters and words with an odd number of letters (n.length % 2 is 1 when odd),
+      // then checks whether the first half matches the second half.
       if (!/^[a-z]+$/.test(n) || n.length < 4 || n.length % 2) return null;
       const h = n.length / 2;
       return n.slice(0, h) === n.slice(h) ? [[0, h], [h, n.length]] : null;
@@ -134,6 +157,7 @@ const PZ_HAND_RULES = [
     find(t) {
       const n = pzNorm(t);
       if (!/^[a-z]{7,}$/.test(n)) return null;
+      // Looks at each pair of neighbors. If both are vowels or both are consonants, the word fails.
       for (let i = 0; i + 1 < n.length; i++) if (('aeiou'.includes(n[i])) === ('aeiou'.includes(n[i + 1]))) return null;
       return pzWhere(n, c => 'aeiou'.includes(c));
     },
@@ -145,6 +169,8 @@ const PZ_HAND_RULES = [
     find(t, has) {
       const n = pzNorm(t);
       if (!/^[a-z]{4,}$/.test(n)) return null;
+      // Finds every entry made of the same letters. It counts only if one of them is neither this word
+      // nor this word spelled backwards (that case belongs to "Spells Another Entry Backwards").
       const same = pzAnagrams(has).get(n.split('').sort().join(''));
       const flipped = n.split('').reverse().join('');
       return same && [...same].some(o => o !== n && o !== flipped) ? [[0, t.length]] : null;
@@ -167,6 +193,7 @@ const PZ_HAND_RULES = [
     find(t) {
       const n = pzNorm(t), spans = [];
       for (let i = 0; i + 1 < n.length; i++) {
+        // When a pair is found, i++ skips its second letter so "ooo" counts as one pair, not two.
         if (/[a-z]/.test(n[i]) && n[i] === n[i + 1]) { spans.push([i, i + 2]); i++; }
       }
       return spans.length >= 3 ? spans : null;
@@ -178,6 +205,8 @@ const PZ_HAND_RULES = [
     desc: 'Words with five or more consonants in a row (Y does not count as a consonant here). The run is underlined.',
     find(t) {
       const n = pzNorm(t), spans = [], re = /[bcdfghjklmnpqrstvwxz]{5,}/g;
+      // re.exec finds the next run each time it is called (the "g" at the end of the pattern makes it
+      // keep its place), and it returns null when there are no more runs, which ends the loop.
       let m;
       while ((m = re.exec(n))) spans.push([m.index, m.index + m[0].length]);
       return spans.length ? spans : null;
@@ -221,14 +250,18 @@ const PZ_LISTS = [
   { noun: 'a Body Part', plain: 'a body part', items: 'arm leg ear eye toe hip lip shin knee hand foot nose chin neck back head heel palm thumb elbow wrist ankle skull spine liver lung brain' },
 ];
 
+// Turns one list line above into its three rules (Starts With, Ends With, Hides).
 function pzListRules(list) {
+  // Splits the items at each space and drops any item listed twice.
   const items = [...new Set(list.items.split(' '))];
+  // make() builds one rule. "where" is 'start', 'end' or 'inside' and decides which spots are allowed.
   const make = (where, name, desc) => ({
     name, level: 3, desc,
     find(t) {
       const n = pzNorm(t), spans = [];
       for (const item of items) {
         if (n.length <= item.length) continue;
+        // Tries every position in the word. "continue" means "skip this position and try the next one".
         for (let i = 0; i + item.length <= n.length; i++) {
           if (!n.startsWith(item, i)) continue;
           const end = i + item.length, rest = n.slice(end);
@@ -248,9 +281,12 @@ function pzListRules(list) {
   ];
 }
 
+// The full set of hidden categories: the hand-written rules plus three rules for every list.
 const PUZZLE_RULES = PZ_HAND_RULES.concat(PZ_LISTS.flatMap(pzListRules));
 
 // Returns null (no match) or the list of spots to underline.
+// Entries that fail pzIsWord (spaces, numbers, too short or long) never match any rule.
+// If no "has" lookup is given, a stand-in that always says "not in the dictionary" is used.
 function puzzleSpans(rule, term, has) {
   if (!pzIsWord(term)) return null;
   return rule.find(term, has || (() => false));
@@ -258,10 +294,13 @@ function puzzleSpans(rule, term, has) {
 
 // Turns a word into HTML with the matching spots underlined.
 function puzzleMarkHtml(term, spans) {
+  // esc() swaps &, < and > for safe codes so a word can never be mistaken for page code.
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   if (!spans || !spans.length) return esc(term);
   const marked = new Array(term.length).fill(false);
   spans.forEach(([a, b]) => { for (let i = a; i < b; i++) marked[i] = true; });
+  // First marks which letters get underlined, then walks through the word and opens <u> when
+  // an underlined stretch starts and closes it with </u> when the stretch ends.
   let out = '', open = false;
   for (let i = 0; i < term.length; i++) {
     if (marked[i] && !open) { out += '<u>'; open = true; }

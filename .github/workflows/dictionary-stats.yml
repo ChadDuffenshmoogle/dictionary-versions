@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch: {}
+  schedule:
+    - cron: "10 6 * * *"   # every day at 06:10 UTC (just after midnight Central), so the new day's crossword gets made
 
 permissions:
   contents: read
@@ -37,6 +39,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ZOOG_WRITE_TOKEN: ${{ secrets.ZOOG_WRITE_TOKEN }}
         run: python scripts/generate_stats.py
+
+      - name: Try to make today's mini crossword
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ZOOG_WRITE_TOKEN: ${{ secrets.ZOOG_WRITE_TOKEN }}
+        run: python scripts/make_crossword.py
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

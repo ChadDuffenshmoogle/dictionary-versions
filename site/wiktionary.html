@@ -232,6 +232,24 @@ function linkify(text, selfTerm) {   // returns safe HTML
   return out + esc(text.slice(last));
 }
 
+// Bolds the entry's own word inside one of its example sentences (same rule as the PDF in generate_stats.py):
+// each spelling in "a / b", plus simple endings (deed for de, unicitously for unicitous, biebing for biebe).
+// Works on finished HTML, so it only changes plain text and never the inside of a link tag.
+function boldSelf(html, term) {
+  for (let sp of String(term || '').split(/\s+\/\s+/)) {
+    sp = sp.replace(/^[^\p{L}\p{N}]+/u, '').trim();
+    if (!sp) continue;
+    const reEsc = t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const forms = [reEsc(sp) + "(?:s|es|d|ed|ing|er|ers|ly|ally|ity|ness|'s|\u2019s)?"];
+    if (/e$/i.test(sp) && sp.length > 2) forms.push(reEsc(sp.slice(0, -1)) + '(?:ing|ed|er|ers)');
+    const re = new RegExp('(?<![\\p{L}\\p{N}_])(' + forms.join('|') + ')(?![\\p{L}\\p{N}_])', 'giu');
+    let hit = false;
+    const out = html.split(/(<[^>]+>)/).map(part => part.startsWith('<') ? part : part.replace(re, m => { hit = true; return '<b>' + m + '</b>'; })).join('');
+    if (hit) return out;
+  }
+  return html;
+}
+
 function entryTexts(e) {
   if (!e.senses || !e.senses.length) return [e.etymology, e.definition].filter(Boolean);
   const out = [];
@@ -1087,7 +1105,7 @@ function entryBodyHtml(e) {
   secs.forEach(sec => {
     if (sec.pos && sec.pos !== '(no pos)') html += `<div class="pos-heading">${esc(sec.pos)}</div>`;
     html += '<ol class="defs">' + sec.defs.map(d =>
-      `<li>${linkify(d.text, e.term)}${(d.examples || (d.example ? [d.example] : [])).map(x => `<div class="example">${linkify(x, e.term)}</div>`).join('')}</li>`).join('') + '</ol>';
+      `<li>${linkify(d.text, e.term)}${(d.examples || (d.example ? [d.example] : [])).map(x => `<div class="example">${boldSelf(linkify(x, e.term), e.term)}</div>`).join('')}</li>`).join('') + '</ol>';
   });
   return html;
 }

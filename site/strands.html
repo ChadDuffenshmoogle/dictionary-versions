@@ -41,6 +41,21 @@
   #foundList { margin-top:14px; display:flex; flex-wrap:wrap; gap:6px 14px; justify-content:center; }
   #foundList .sp { font-weight:bold; }
   .small { color:var(--muted); font-size:0.85rem; margin-top:14px; }
+  /* hover preview of a word's definition, shown once the puzzle is complete (desktop only).
+     Blue like a theme word, gold for the spangram. */
+  .pv { position:absolute; z-index:1000; display:none; width:320px; max-width:calc(100vw - 16px); overflow-wrap:anywhere;
+        background:var(--bg); color:var(--text); border:3px solid var(--acc, var(--theme)); border-radius:14px;
+        padding:12px 14px; font-size:0.85rem; line-height:1.4; text-align:left; box-shadow:0 6px 18px rgba(0,0,0,0.25); }
+  .pv.sp { --acc:var(--span); }
+  .pv::before { content:""; position:absolute; left:var(--arrow, 20px); width:10px; height:10px; background:var(--bg); transform:rotate(45deg); }
+  .pv.below::before { top:-8px; border-left:3px solid var(--acc, var(--theme)); border-top:3px solid var(--acc, var(--theme)); }
+  .pv.above::before { bottom:-8px; border-right:3px solid var(--acc, var(--theme)); border-bottom:3px solid var(--acc, var(--theme)); }
+  .pv-word { font-weight:bold; text-transform:uppercase; letter-spacing:0.08em; font-size:1rem; }
+  .pv-pron, .pv-more { color:var(--muted); }
+  .pv-pos { display:inline-block; background:var(--acc, var(--theme)); color:#14171a; border-radius:999px; padding:1px 8px; margin-top:6px;
+            font-weight:bold; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em; }
+  html[data-theme="dark"] .pv-pos { color:#fff; }
+  .pv ol { margin:2px 0 0; padding-left:20px; }
 </style>
 </head>
 <body>
@@ -381,8 +396,9 @@ function render() {
   $('revealBtn').disabled = found.length === total;
 
   $('foundList').innerHTML = found.map(w =>
-    `<a href="wiktionary.html#w=${encodeURIComponent(w.term)}" class="${w.spangram ? 'sp' : ''}">${esc(w.term)}</a>`
+    `<a href="wiktionary.html#w=${encodeURIComponent(w.term)}" data-term="${esc(w.term)}" class="${w.spangram ? 'sp' : ''}">${esc(w.term)}</a>`
   ).join('');
+  hidePreview();   // the list was just redrawn, so close any open card
 }
 
 // ---------- events ----------
@@ -423,6 +439,72 @@ $('revealBtn').onclick = () => {
   save(); render();
 };
 $('modeBtn').onclick = () => { if (daily) startRandom(); else startDaily(); };
+
+// ---------- hover previews (desktop only, once the puzzle is complete) ----------
+// Same idea as the previews in connections.html: hovering a found word shows its definition in a small card.
+let pvEl = null, pvShowTimer = null, pvHideTimer = null, pvLink = null;
+function previewHtml(e) {
+  // Shows up to 3 definitions in total; "…" means the entry has more.
+  const secs = e.senses && e.senses.length ? e.senses : [{ pos: e.pos, defs: [{ text: e.definition }] }];
+  let html = '<div><span class="pv-word">' + esc(e.term) + '</span>' + (e.pronunciation ? ' <span class="pv-pron">' + esc(e.pronunciation) + '</span>' : '') + '</div>';
+  let shownCount = 0;
+  const total = secs.reduce((n, sec) => n + sec.defs.length, 0);
+  for (const sec of secs) {
+    if (shownCount >= 3) break;
+    const defs = sec.defs.slice(0, 3 - shownCount);
+    if (sec.pos && sec.pos !== '(no pos)') html += '<div class="pv-pos">' + esc(sec.pos) + '</div>';
+    html += '<ol>' + defs.map(d => '<li>' + esc(d.text) + '</li>').join('') + '</ol>';
+    shownCount += defs.length;
+  }
+  if (total > shownCount) html += '<div class="pv-more">…</div>';
+  return html;
+}
+function hidePreview() {
+  clearTimeout(pvShowTimer); clearTimeout(pvHideTimer);
+  if (pvEl) pvEl.style.display = 'none';
+  pvLink = null;
+}
+function showPreview(a) {
+  const e = entries.find(x => x.term === a.dataset.term);
+  if (!e) return;
+  if (!pvEl) {
+    pvEl = document.createElement('div');
+    // Moving the mouse onto the card keeps it open; leaving it closes it after a short pause.
+    pvEl.addEventListener('mouseenter', () => clearTimeout(pvHideTimer));
+    pvEl.addEventListener('mouseleave', () => { pvHideTimer = setTimeout(hidePreview, 250); });
+    document.body.appendChild(pvEl);
+  }
+  pvLink = a;
+  pvEl.innerHTML = previewHtml(e);
+  pvEl.className = 'pv';
+  pvEl.style.display = 'block';
+  // Places the card under the word, or above it when there is not enough room below.
+  const r = a.getBoundingClientRect();
+  const w = pvEl.offsetWidth, h = pvEl.offsetHeight;
+  const left = Math.max(8, Math.min(r.left, window.innerWidth - w - 8));
+  const below = (window.innerHeight - r.bottom >= h + 16) || r.top < h + 16;
+  pvEl.className = 'pv' + (a.classList.contains('sp') ? ' sp' : '') + (below ? ' below' : ' above');
+  pvEl.style.left = (window.scrollX + left) + 'px';
+  pvEl.style.top = (window.scrollY + (below ? r.bottom + 10 : r.top - h - 10)) + 'px';
+  pvEl.style.setProperty('--arrow', Math.max(12, Math.min(r.left + r.width / 2 - left - 5, w - 24)) + 'px');
+}
+function puzzleDone() { return puzzle && found.length === puzzle.words.length; }
+if (matchMedia('(hover: hover)').matches) {   // skipped on phones and tablets, which have no hover
+  document.addEventListener('mouseover', (ev) => {
+    const a = ev.target.closest && ev.target.closest('#foundList a');
+    if (!a || !puzzleDone()) return;
+    clearTimeout(pvHideTimer);
+    if (a === pvLink) return;
+    clearTimeout(pvShowTimer);
+    pvShowTimer = setTimeout(() => showPreview(a), 350);   // short wait so passing over a word doesn't flash a card
+  });
+  document.addEventListener('mouseout', (ev) => {
+    const a = ev.target.closest && ev.target.closest('#foundList a');
+    if (!a) return;
+    clearTimeout(pvShowTimer);
+    pvHideTimer = setTimeout(hidePreview, 250);
+  });
+}
 
 // ---------- start ----------
 (async function init() {

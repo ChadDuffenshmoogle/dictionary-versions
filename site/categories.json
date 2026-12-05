@@ -214,6 +214,17 @@
       ]
     },
     {
+      "name": "Cristian",
+      "words": [
+        "Carbodebehydres",
+        "crisbordovering",
+        "Cristian Bordabesquares",
+        "Crystian Borgabeheres / CrysBorgo",
+        "plaC-bo",
+        "Qristian"
+      ]
+    },
+    {
       "name": "Cutlery-Related",
       "words": [
         "forcine",
@@ -437,6 +448,17 @@
         "yerm / yearm",
         "FAMO",
         "alpharice"
+      ]
+    },
+    {
+      "name": "Fields of Study",
+      "parent": "Education-Related",
+      "words": [
+        "brexology",
+        "weatherology",
+        "hilosophy",
+        "kine-siology",
+        "jurisimprudence / jurimprudence"
       ]
     },
     {
@@ -932,6 +954,22 @@
       ]
     },
     {
+      "name": "Law Firms",
+      "parent": "Law-Related",
+      "words": [
+        "Braye, Kingin & Tring",
+        "Comp & Seishun",
+        "Dell & Quincy",
+        "Durr & Scell",
+        "Finn & Shull",
+        "Ince & O'Raghte",
+        "Inshur & Cefrod",
+        "Murr & Durr",
+        "Unlaffle & Tree",
+        "Vigille & Tee"
+      ]
+    },
+    {
       "name": "Law-Related",
       "words": [
         "triple jeopardy",
@@ -952,6 +990,15 @@
         "Vigille & Tee",
         "Joe and Joe",
         "jurisimprudence / jurimprudence"
+      ]
+    },
+    {
+      "name": "Louis",
+      "words": [
+        "Louis Banorg",
+        "Louisian",
+        "Quis",
+        "Torus Banet"
       ]
     },
     {
@@ -1723,6 +1770,23 @@
         "Monopoly-opoly",
         "Apples to Candypumpkincorn",
         "Sorrcheesi"
+      ]
+    },
+    {
+      "name": "Tacos",
+      "parent": "Food-Related",
+      "words": [
+        "swimming taco",
+        "flying taco",
+        "driving taco",
+        "throwing taco",
+        "lifting taco",
+        "skating taco",
+        "boxing taco",
+        "fencing taco",
+        "running taco",
+        "tacoyaki",
+        "tortictionary"
       ]
     },
     {

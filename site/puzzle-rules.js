@@ -172,6 +172,17 @@ const PZ_HAND_RULES = [
       return spans.length >= 3 ? spans : null;
     },
   },
+  {
+    name: 'Five Consonants in a Row',
+    level: 3,
+    desc: 'Words with five or more consonants in a row (Y does not count as a consonant here). The run is underlined.',
+    find(t) {
+      const n = pzNorm(t), spans = [], re = /[bcdfghjklmnpqrstvwxz]{5,}/g;
+      let m;
+      while ((m = re.exec(n))) spans.push([m.index, m.index + m[0].length]);
+      return spans.length ? spans : null;
+    },
+  },
 ];
 
 // ---------- fixed lists ----------
@@ -207,6 +218,7 @@ const PZ_LISTS = [
   { noun: 'a Metal', plain: 'a metal', items: 'gold silver copper iron tin lead zinc nickel' },
   { noun: 'a Gemstone', plain: 'a gemstone', items: 'ruby emerald sapphire diamond opal pearl topaz garnet amber jade amethyst quartz onyx' },
   { noun: 'a Time of Day', plain: 'a time of day', items: 'dawn noon dusk midnight' },
+  { noun: 'a Body Part', plain: 'a body part', items: 'arm leg ear eye toe hip lip shin knee hand foot nose chin neck back head heel palm thumb elbow wrist ankle skull spine liver lung brain' },
 ];
 
 function pzListRules(list) {

@@ -440,6 +440,19 @@
     text-transform: uppercase;
     padding-bottom: 10px;
   }
+  /* strands: looks like a found Strands word, light blue with the yellow spangram color underneath */
+  .nav-strands {
+    background:
+      linear-gradient(#f8cd05, #f8cd05) bottom / 100% 4px no-repeat,
+      #aedfee;
+    color: #14171a;
+    border-color: #aedfee;
+    border-radius: 999px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+  }
   .nav-btn:hover { filter: brightness(0.93); }
 </style>
 
@@ -460,6 +473,7 @@
         <a href="wiktionary.html" class="nav-btn nav-wikt">Wiktionary view</a>
         <a href="wordle.html" class="nav-btn nav-wordle">Unicyclist Wordle</a>
         <a href="connections.html" class="nav-btn nav-conn">Unicyclist Connections</a>
+        <a href="strands.html" class="nav-btn nav-strands">Unicyclist Strands</a>
       </div>
     </div>
   </div>
@@ -1706,10 +1720,6 @@ async function main() {
     '#fb923c', '#34d399', '#60a5fa', '#f87171', '#c084fc',
     '#9a9fab',
   ];
-  function colorForPos(pos) {
-    const idx = posLabels.indexOf(pos || '(no pos)');
-    return T(posColors[(idx === -1 ? posLabels.length : idx) % posColors.length]);
-  }
 
   const dictEntries = (stats.definitions_by_length_asc || [])
     .slice()

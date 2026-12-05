@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unicyclist Mini Crossword</title>
+<script>try { var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<style>
+  :root { --bg:#fff; --text:#121212; --muted:#6b6b6b; --line:#000; --soft:#dcdcdc; --panel:#f6f6f6; --block:#000;
+          --word:#a7d8ff; --cursor:#ffda00; --wrong:#d0021b; --revealed:#2860d8; --link:#0645ad; }
+  html[data-theme="dark"] { color-scheme:dark; --bg:#121212; --text:#f2f2f2; --muted:#a3a3a3; --line:#8a8a8a; --soft:#3a3a3a; --panel:#1e1e1e; --block:#000;
+          --word:#2d5677; --cursor:#a68b00; --wrong:#ff6b6b; --revealed:#7aa7ff; --link:#6ea8fe; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:'Helvetica Neue', Arial, sans-serif; }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  header { display:flex; align-items:center; gap:14px; padding:10px 18px; border-bottom:1px solid var(--soft); flex-wrap:wrap; }
+  header h1 { margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:1.5rem; }
+  header .links { margin-left:auto; display:flex; gap:14px; align-items:center; font-size:0.9rem; }
+  header button { background:none; border:none; color:var(--text); font-size:1.2rem; cursor:pointer; }
+  main { max-width:900px; margin:0 auto; padding:14px 12px 40px; }
+  .meta { display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline; margin-bottom:10px; }
+  .meta .date { font-weight:bold; font-size:1.1rem; }
+  .meta .muted, .muted { color:var(--muted); font-size:0.85rem; }
+  #timer { font-variant-numeric:tabular-nums; font-weight:bold; }
+  .play { display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap; }
+  .left { flex:none; }
+  #clueBar { background:var(--word); padding:8px 12px; margin-bottom:8px; min-height:2.6rem; font-size:0.95rem; border-radius:3px; max-width:min(92vw, 420px); }
+  #clueBar b { margin-right:6px; }
+  #grid { display:grid; border:3px solid var(--line); width:min(92vw, 420px); user-select:none; touch-action:manipulation; }
+  .sq { position:relative; aspect-ratio:1; border:1px solid var(--line); margin:-0.5px; display:flex; align-items:center; justify-content:center;
+        font-size:calc(min(92vw, 420px) / var(--cols) * 0.55); font-weight:bold; text-transform:uppercase; cursor:pointer; background:var(--bg); }
+  .sq.block { background:var(--block); cursor:default; }
+  .sq.word { background:var(--word); }
+  .sq.cur { background:var(--cursor); }
+  .sq .n { position:absolute; top:1px; left:3px; font-size:calc(min(92vw, 420px) / var(--cols) * 0.22); font-weight:normal; line-height:1; }
+  .sq.wrong .ch { color:var(--wrong); }
+  .sq.wrong::after { content:''; position:absolute; inset:0; background:linear-gradient(to top right, transparent 48%, var(--wrong) 49% 51%, transparent 52%); }
+  .sq.revealed .ch { color:var(--revealed); }
+  .btns { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .btns button { padding:6px 12px; border:1px solid var(--soft); background:var(--panel); color:var(--text); border-radius:3px; cursor:pointer; font-size:0.85rem; }
+  #msg { margin-top:10px; min-height:1.3rem; font-weight:bold; }
+  .clues { flex:1; min-width:240px; display:flex; gap:18px; flex-wrap:wrap; }
+  .clues section { flex:1; min-width:200px; }
+  .clues h2 { font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em; border-bottom:1px solid var(--soft); padding-bottom:4px; margin:0 0 4px; }
+  .clues ol { list-style:none; margin:0; padding:0; }
+  .clues li { display:flex; gap:8px; padding:5px 6px; cursor:pointer; border-left:4px solid transparent; font-size:0.92rem; line-height:1.35; }
+  .clues li b { min-width:1.6em; text-align:right; }
+  .clues li.on { background:var(--word); }
+  .clues li.cross { border-left-color:var(--word); }
+  .clues li.done { color:var(--muted); }
+  .clues li .ans { display:block; font-size:0.8rem; margin-top:2px; }
+  #archive { margin-top:30px; border-top:1px solid var(--soft); padding-top:10px; }
+  #archive h2 { font-size:1rem; margin:0 0 6px; }
+  #archive ul { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:6px; }
+  #archive li a { display:inline-block; padding:4px 8px; border:1px solid var(--soft); border-radius:3px; font-size:0.85rem; }
+  #archive li a.cur { background:var(--word); color:var(--text); }
+  #archive li a.solved::after { content:' ✓'; }
+  #kbInput { position:fixed; opacity:0; left:-100px; top:0; width:1px; height:1px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Unicyclist Mini Crossword</h1>
+  <span class="links"><a href="wiktionary.html">Wiki</a><a href="index.html">Stats</a><button id="themeBtn" title="Dark / light" aria-label="Toggle dark mode">&#9680;</button></span>
+</header>
+<main>
+  <div class="meta"><span class="date" id="date">Loading…</span><span class="muted" id="style"></span><span id="timer"></span></div>
+  <div id="note" class="muted"></div>
+  <div class="play" id="play" hidden>
+    <div class="left">
+      <div id="clueBar"></div>
+      <div id="grid"></div>
+      <div class="btns">
+        <button id="checkSq">Check square</button>
+        <button id="checkWord">Check word</button>
+        <button id="checkAll">Check puzzle</button>
+        <button id="revealWord">Reveal word</button>
+        <button id="revealAll">Reveal puzzle</button>
+        <button id="clearAll">Clear</button>
+      </div>
+      <div id="msg"></div>
+    </div>
+    <div class="clues">
+      <section><h2>Across</h2><ol id="across"></ol></section>
+      <section><h2>Down</h2><ol id="down"></ol></section>
+    </div>
+  </div>
+  <div id="archive"><h2>Archive</h2><ul id="archiveList"></ul></div>
+</main>
+<input id="kbInput" autocomplete="off" autocapitalize="characters" spellcheck="false">
+
+<script>
+// FILE DEPENDENCIES:
+//  - crosswords.json   made by scripts/make_crossword.py (runs in the deploy workflow once a day). Each puzzle has
+//                      id (its date), grid (rows of letters, # = black square), across/down (num, row, col, answer, clue, term).
+//  - Each puzzle has its own link: crossword.html#YYYY-MM-DD. With no date, the newest puzzle opens.
+//  - Progress is saved in this browser under localStorage 'crossword:<date>'.
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+let puzzles = [], P = null;          // all puzzles, and the one being played
+let fill = [], marks = [];           // what the player typed in each square, and check/reveal marks
+let cur = { r: 0, c: 0, dir: 'across' };
+let seconds = 0, tick = null, done = false, revealedAny = false;
+
+const isBlock = (r, c) => r < 0 || c < 0 || r >= P.rows || c >= P.cols || P.grid[r][c] === '#';
+
+// Every word that covers a square, so clicking a square can find "its" across and down clue.
+function wordAt(r, c, dir) {
+  return P[dir].find(w => dir === 'across' ? (w.row === r && c >= w.col && c < w.col + w.answer.length)
+                                            : (w.col === c && r >= w.row && r < w.row + w.answer.length));
+}
+function cellsOf(w, dir) { return [...w.answer].map((_, i) => dir === 'across' ? [w.row, w.col + i] : [w.row + i, w.col]); }
+
+// ---------- loading ----------
+async function init() {
+  try {
+    const res = await fetch('crosswords.json?x=' + Date.now(), { cache: 'no-store' });
+    puzzles = (await res.json()).puzzles || [];
+  } catch (e) { puzzles = []; }
+  if (!puzzles.length) { $('date').textContent = 'No crosswords yet.'; $('note').textContent = 'The generator tries once a day. Check back tomorrow.'; return; }
+  window.addEventListener('hashchange', open);
+  open();
+}
+
+function open() {
+  const want = decodeURIComponent(location.hash.slice(1));
+  P = puzzles.find(p => p.id === want) || puzzles[puzzles.length - 1];
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });   // YYYY-MM-DD in Central time
+  $('note').textContent = !want && P.id !== today ? "The generator couldn't make a puzzle today, so here's the newest one." : '';
+  $('date').textContent = new Date(P.id + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+  $('style').textContent = `${P.rows}×${P.cols} · ${P.style === 'classic' ? 'classic grid' : 'criss-cross'}`;
+  load();
+  const first = P.across[0] || P.down[0];
+  cur = { r: first.row, c: first.col, dir: P.across[0] ? 'across' : 'down' };
+  $('play').hidden = false;
+  buildGrid(); buildClues(); renderArchive(); render(); startTimer();
+}
+
+// ---------- saving ----------
+const key = () => 'crossword:' + P.id;
+function load() {
+  fill = P.grid.map(row => [...row].map(() => ''));
+  marks = P.grid.map(row => [...row].map(() => ''));
+  seconds = 0; done = false; revealedAny = false;
+  try {
+    const s = JSON.parse(localStorage.getItem(key()) || 'null');
+    if (s) { fill = s.fill; marks = s.marks; seconds = s.seconds || 0; done = !!s.done; revealedAny = !!s.revealedAny; }
+  } catch (e) {}
+}
+function save() { try { localStorage.setItem(key(), JSON.stringify({ fill, marks, seconds, done, revealedAny })); } catch (e) {} }
+
+function startTimer() {
+  clearInterval(tick);
+  const show = () => { $('timer').textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0'); };
+  show();
+  tick = setInterval(() => { if (!done && !document.hidden) { seconds++; show(); if (seconds % 5 === 0) save(); } }, 1000);
+}
+
+// ---------- drawing ----------
+function buildGrid() {
+  const g = $('grid');
+  g.style.setProperty('--cols', P.cols);
+  g.style.gridTemplateColumns = `repeat(${P.cols}, 1fr)`;
+  const nums = {};
+  [...P.across, ...P.down].forEach(w => { nums[w.row + ',' + w.col] = w.num; });
+  let html = '';
+  for (let r = 0; r < P.rows; r++) for (let c = 0; c < P.cols; c++) {
+    html += isBlock(r, c) ? '<div class="sq block"></div>'
+      : `<div class="sq" data-r="${r}" data-c="${c}">${nums[r + ',' + c] ? `<span class="n">${nums[r + ',' + c]}</span>` : ''}<span class="ch"></span></div>`;
+  }
+  g.innerHTML = html;
+}
+
+function buildClues() {
+  for (const dir of ['across', 'down']) {
+    $(dir).innerHTML = P[dir].map(w => `<li data-dir="${dir}" data-num="${w.num}"><b>${w.num}</b><span>${esc(w.clue)}<span class="ans"></span></span></li>`).join('');
+  }
+}
+
+function render() {
+  const w = wordAt(cur.r, cur.c, cur.dir);
+  const inWord = new Set(w ? cellsOf(w, cur.dir).map(([r, c]) => r + ',' + c) : []);
+  document.querySelectorAll('#grid .sq[data-r]').forEach(sq => {
+    const r = +sq.dataset.r, c = +sq.dataset.c;
+    sq.querySelector('.ch').textContent = fill[r][c];
+    sq.classList.toggle('cur', r === cur.r && c === cur.c);
+    sq.classList.toggle('word', inWord.has(r + ',' + c));
+    sq.classList.toggle('wrong', marks[r][c] === 'wrong');
+    sq.classList.toggle('revealed', marks[r][c] === 'revealed');
+  });
+  const other = cur.dir === 'across' ? 'down' : 'across';
+  const cross = wordAt(cur.r, cur.c, other);
+  document.querySelectorAll('.clues li').forEach(li => {
+    const dir = li.dataset.dir, num = +li.dataset.num;
+    const word = P[dir].find(x => x.num === num);
+    li.classList.toggle('on', dir === cur.dir && w && num === w.num);
+    li.classList.toggle('cross', dir === other && cross && num === cross.num);
+    li.classList.toggle('done', cellsOf(word, dir).every(([r, c]) => fill[r][c]));
+    // Once solved, each clue shows its answer as a link to the dictionary entry.
+    li.querySelector('.ans').innerHTML = done ? `<a href="wiktionary.html#w=${encodeURIComponent(word.term)}">${esc(word.term)}</a>` : '';
+  });
+  $('clueBar').innerHTML = w ? `<b>${w.num}${cur.dir === 'across' ? 'A' : 'D'}</b>${esc(w.clue)}` : '';
+  const full = P.grid.every((row, r) => [...row].every((ch, c) => ch === '#' || fill[r][c]));
+  $('msg').textContent = done ? (revealedAny ? 'Finished (with some help).' : `Solved in ${$('timer').textContent}! 🎉`)
+                              : (full ? 'Not quite. Something is off.' : '');
+  renderArchive();
+}
+
+function renderArchive() {
+  $('archiveList').innerHTML = puzzles.slice().reverse().map(p => {
+    let solved = false;
+    try { solved = !!(JSON.parse(localStorage.getItem('crossword:' + p.id) || 'null') || {}).done; } catch (e) {}
+    return `<li><a href="#${p.id}" class="${p === P ? 'cur' : ''} ${solved ? 'solved' : ''}">${p.id} <span class="muted">${p.rows}×${p.cols}</span></a></li>`;
+  }).join('');
+}
+
+// ---------- moving and typing ----------
+function select(r, c, dir) {
+  if (isBlock(r, c)) return;
+  // A square that only belongs to one word (common in criss-cross) switches to that word's direction.
+  if (!wordAt(r, c, dir)) dir = dir === 'across' ? 'down' : 'across';
+  cur = { r, c, dir };
+  render();
+}
+
+function step(forward) {
+  const w = wordAt(cur.r, cur.c, cur.dir);
+  if (!w) return;
+  const cells = cellsOf(w, cur.dir);
+  const i = cells.findIndex(([r, c]) => r === cur.r && c === cur.c) + (forward ? 1 : -1);
+  if (i >= 0 && i < cells.length) { cur.r = cells[i][0]; cur.c = cells[i][1]; }
+  else if (forward) nextWord(1);
+}
+
+function nextWord(delta) {
+  // Goes to the next (or previous) clue in order: all across clues, then all down clues.
+  const list = [...P.across.map(w => ['across', w]), ...P.down.map(w => ['down', w])];
+  const w = wordAt(cur.r, cur.c, cur.dir);
+  let i = list.findIndex(([d, x]) => d === cur.dir && x === w);
+  i = (i + delta + list.length) % list.length;
+  const [dir, nw] = list[i];
+  const empty = cellsOf(nw, dir).find(([r, c]) => !fill[r][c]) || [nw.row, nw.col];
+  cur = { r: empty[0], c: empty[1], dir };
+}
+
+function type(ch) {
+  if (done || marks[cur.r][cur.c] === 'revealed') { step(true); return render(); }
+  fill[cur.r][cur.c] = ch;
+  marks[cur.r][cur.c] = '';
+  step(true);
+  checkDone(); save(); render();
+}
+
+function backspace() {
+  if (done) return;
+  if (!fill[cur.r][cur.c] || marks[cur.r][cur.c] === 'revealed') step(false);
+  if (marks[cur.r][cur.c] !== 'revealed') { fill[cur.r][cur.c] = ''; marks[cur.r][cur.c] = ''; }
+  save(); render();
+}
+
+function move(dr, dc) {
+  const dir = dr ? 'down' : 'across';
+  if (cur.dir !== dir && wordAt(cur.r, cur.c, dir)) { cur.dir = dir; return render(); }
+  let r = cur.r + dr, c = cur.c + dc;
+  while (!(r < 0 || c < 0 || r >= P.rows || c >= P.cols) && isBlock(r, c)) { r += dr; c += dc; }   // jumps over black squares
+  if (!isBlock(r, c)) select(r, c, cur.dir);
+}
+
+function checkDone() {
+  for (let r = 0; r < P.rows; r++) for (let c = 0; c < P.cols; c++) {
+    if (!isBlock(r, c) && fill[r][c] !== P.grid[r][c]) return;
+  }
+  done = true;
+  save();
+}
+
+// ---------- check / reveal ----------
+function cellsFor(scope) {
+  if (scope === 'square') return [[cur.r, cur.c]];
+  if (scope === 'word') { const w = wordAt(cur.r, cur.c, cur.dir); return w ? cellsOf(w, cur.dir) : []; }
+  const all = [];
+  for (let r = 0; r < P.rows; r++) for (let c = 0; c < P.cols; c++) if (!isBlock(r, c)) all.push([r, c]);
+  return all;
+}
+function check(scope) {
+  cellsFor(scope).forEach(([r, c]) => { if (fill[r][c] && fill[r][c] !== P.grid[r][c]) marks[r][c] = 'wrong'; });
+  save(); render();
+}
+function reveal(scope) {
+  cellsFor(scope).forEach(([r, c]) => { if (fill[r][c] !== P.grid[r][c]) { fill[r][c] = P.grid[r][c]; marks[r][c] = 'revealed'; revealedAny = true; } });
+  checkDone(); save(); render();
+}
+
+// ---------- events ----------
+$('grid').addEventListener('click', e => {
+  const sq = e.target.closest('.sq[data-r]');
+  if (!sq) return;
+  const r = +sq.dataset.r, c = +sq.dataset.c;
+  // Clicking the square you're already on flips between across and down.
+  select(r, c, r === cur.r && c === cur.c ? (cur.dir === 'across' ? 'down' : 'across') : cur.dir);
+  $('kbInput').focus();   // brings up the keyboard on phones
+});
+document.querySelectorAll('.clues ol').forEach(ol => ol.addEventListener('click', e => {
+  const li = e.target.closest('li');
+  if (!li || e.target.closest('a')) return;
+  const w = P[li.dataset.dir].find(x => x.num === +li.dataset.num);
+  cur = { r: w.row, c: w.col, dir: li.dataset.dir };
+  render(); $('kbInput').focus();
+}));
+document.addEventListener('keydown', e => {
+  if (!P || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (/^[a-z]$/i.test(e.key)) { e.preventDefault(); type(e.key.toUpperCase()); }
+  else if (e.key === 'Backspace') { e.preventDefault(); backspace(); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); move(0, -1); }
+  else if (e.key === 'ArrowRight') { e.preventDefault(); move(0, 1); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1, 0); }
+  else if (e.key === 'ArrowDown') { e.preventDefault(); move(1, 0); }
+  else if (e.key === 'Tab' || e.key === 'Enter') { e.preventDefault(); nextWord(e.shiftKey ? -1 : 1); render(); }
+  else if (e.key === ' ') { e.preventDefault(); select(cur.r, cur.c, cur.dir === 'across' ? 'down' : 'across'); }
+});
+// Phone keyboards don't always send keydown with a letter, so read the hidden input instead and empty it.
+$('kbInput').addEventListener('input', e => {
+  const v = e.target.value.replace(/[^a-z]/gi, '');
+  e.target.value = '';
+  if (v) type(v.slice(-1).toUpperCase());
+});
+
+$('checkSq').onclick = () => check('square');
+$('checkWord').onclick = () => check('word');
+$('checkAll').onclick = () => check('all');
+$('revealWord').onclick = () => reveal('word');
+$('revealAll').onclick = () => { if (confirm('Reveal the whole puzzle?')) reveal('all'); };
+$('clearAll').onclick = () => {
+  if (!confirm('Clear the whole grid?')) return;
+  fill = P.grid.map(row => [...row].map(() => '')); marks = P.grid.map(row => [...row].map(() => ''));
+  done = false; revealedAny = false; seconds = 0; save(); startTimer(); render();
+};
+$('themeBtn').onclick = () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch (e) {}
+};
+
+init();
+</script>
+</body>
+</html>

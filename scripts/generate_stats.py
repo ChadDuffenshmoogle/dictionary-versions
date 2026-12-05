@@ -845,6 +845,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
     small serif type with a guide word in each top corner and a page number."""
     from xml.sax.saxutils import escape
     from reportlab.lib.pagesizes import letter
+    from reportlab.lib.units import inch
     from reportlab.lib.styles import ParagraphStyle
     from reportlab.lib.enums import TA_CENTER
     from reportlab.lib import colors
@@ -870,7 +871,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
         except Exception:
             continue
 
-    body = ParagraphStyle("body", fontName=font, fontSize=9.8, leading=11,
+    body = ParagraphStyle("body", fontName=font, fontSize=10.5, leading=12,
                           leftIndent=6, firstLineIndent=-6, spaceAfter=0.8)
     letter_style = ParagraphStyle("letter", fontName=bold, fontSize=15, leading=18, alignment=TA_CENTER,
                                   spaceBefore=8, spaceAfter=3, keepWithNext=1)
@@ -894,9 +895,12 @@ def build_dictionary_pdf(rows, out_path, version_label):
 
     entries = sorted((r for r in rows if r["primary"]), key=lambda r: sort_key_ignore_punct(r["term"]))
 
-    page_w, page_h = letter
-    side, gap, bottom, top = 40, 14, 36, 50
-    col_w = (page_w - 2 * side - 2 * gap) / 3
+    # Page size of a real Merriam-Webster's Collegiate Dictionary (about 7 x 9.5 inches), two columns like it.
+    page_w, page_h = 7 * inch, 9.5 * inch
+    side, gap, bottom, top = 36, 16, 36, 48
+    col_w = (page_w - 2 * side - gap) / 2
+    # The cover was designed on a letter-size page, so it is drawn at letter size and shrunk to fit.
+    cover_w, cover_h = letter
 
     # ---- cover: burgundy with gold lettering and a double gold border ----
     gold = colors.HexColor("#d9b95b")
@@ -905,7 +909,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
 
     def spaced(canvas, y, text, face, size, space):
         w = stringWidth(text, face, size) + space * (len(text) - 1)
-        t = canvas.beginText(page_w / 2 - w / 2, y)
+        t = canvas.beginText(cover_w / 2 - w / 2, y)
         t.setFont(face, size)
         t.setCharSpace(space)
         t.textOut(text)
@@ -913,10 +917,10 @@ def build_dictionary_pdf(rows, out_path, version_label):
         canvas.drawText(t)
 
     def rule(canvas, y):
-        cx = page_w / 2
+        cx = cover_w / 2
         canvas.setLineWidth(1)
         canvas.line(120, y, cx - 12, y)
-        canvas.line(cx + 12, y, page_w - 120, y)
+        canvas.line(cx + 12, y, cover_w - 120, y)
         p = canvas.beginPath()
         p.moveTo(cx - 8, y)
         p.lineTo(cx, y + 6)
@@ -927,29 +931,30 @@ def build_dictionary_pdf(rows, out_path, version_label):
 
     def draw_cover(canvas, doc):
         canvas.saveState()
+        canvas.scale(page_w / cover_w, page_h / cover_h)
         canvas.setFillColor(cover_bg)
-        canvas.rect(0, 0, page_w, page_h, stroke=0, fill=1)
+        canvas.rect(0, 0, cover_w, cover_h, stroke=0, fill=1)
         canvas.setStrokeColor(gold)
         canvas.setFillColor(gold)
         canvas.setLineWidth(3)
-        canvas.rect(28, 28, page_w - 56, page_h - 56, stroke=1, fill=0)
+        canvas.rect(28, 28, cover_w - 56, cover_h - 56, stroke=1, fill=0)
         canvas.setLineWidth(1)
-        canvas.rect(38, 38, page_w - 76, page_h - 76, stroke=1, fill=0)
+        canvas.rect(38, 38, cover_w - 76, cover_h - 76, stroke=1, fill=0)
         spaced(canvas, 660, "GILBERT'S", bold, 54, 4)
         rule(canvas, 622)
         spaced(canvas, 575, "UNABRIDGED", bold, 24, 8)
         spaced(canvas, 520, "DICTIONARY", bold, 44, 5)
         rule(canvas, 485)
         canvas.setLineWidth(2)
-        canvas.circle(page_w / 2, 340, 72, stroke=1, fill=0)
+        canvas.circle(cover_w / 2, 340, 72, stroke=1, fill=0)
         canvas.setLineWidth(0.8)
-        canvas.circle(page_w / 2, 340, 66, stroke=1, fill=0)
+        canvas.circle(cover_w / 2, 340, 66, stroke=1, fill=0)
         canvas.setFont(bold, 78)
-        canvas.drawCentredString(page_w / 2, 313, "G")
+        canvas.drawCentredString(cover_w / 2, 313, "G")
         canvas.setFont(italic, 14)
-        canvas.drawCentredString(page_w / 2, 215, f"Containing {len(entries):,} entries")
+        canvas.drawCentredString(cover_w / 2, 215, f"Containing {len(entries):,} entries")
         canvas.setFont(font, 11)
-        canvas.drawCentredString(page_w / 2, 192, f"Version {version_label}  -  {month_year}")
+        canvas.drawCentredString(cover_w / 2, 192, f"Version {version_label}  -  {month_year}")
         spaced(canvas, 90, "THE UNICYCLIST DICTIONARY", font, 10, 3)
         canvas.restoreState()
 
@@ -957,9 +962,8 @@ def build_dictionary_pdf(rows, out_path, version_label):
     def draw_rules(canvas, doc):
         canvas.saveState()
         canvas.setLineWidth(0.3)
-        for i in (1, 2):
-            x = side + i * col_w + (i - 0.5) * gap
-            canvas.line(x, bottom, x, page_h - top)
+        x = side + col_w + gap / 2   # the line between the two columns
+        canvas.line(x, bottom, x, page_h - top)
         canvas.restoreState()
 
     def draw_header(canvas, doc):
@@ -986,10 +990,10 @@ def build_dictionary_pdf(rows, out_path, version_label):
             if term:
                 self.page_terms.setdefault(self.page, []).append(term)
 
-    doc = DictDoc(out_path, pagesize=letter, title="Gilbert's Unabridged Dictionary", author="Gilbert")
+    doc = DictDoc(out_path, pagesize=(page_w, page_h), title="Gilbert's Unabridged Dictionary", author="Gilbert")
     cover_frame = Frame(0, 0, 10, 10)
     col_frames = [Frame(side + i * (col_w + gap), bottom, col_w, page_h - top - bottom,
-                        leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0) for i in range(3)]
+                        leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0) for i in range(2)]
     doc.addPageTemplates([
         PageTemplate(id="cover", frames=[cover_frame], onPage=draw_cover),
         PageTemplate(id="cols", frames=col_frames, onPage=draw_rules, onPageEnd=draw_header),

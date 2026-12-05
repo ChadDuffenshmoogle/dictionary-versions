@@ -888,20 +888,25 @@ def build_dictionary_pdf(rows, out_path, version_label):
             if spelling.lower().endswith("e") and len(spelling) > 2:
                 forms.append(re.escape(escape(spelling[:-1])) + r"(?:ing|ed|er|ers)")   # biebe -> biebing
             pattern = re.compile(r"(?<![\w])(" + "|".join(forms) + r")(?![\w])", re.IGNORECASE)
-            example, n = pattern.subn(r"<b>\1</b>", example)
-            if n:
-                break
+            hits = 0
+            pieces = re.split(r"(<[^>]+>)", example)          # only change plain text, never inside a link tag
+            for i, piece in enumerate(pieces):
+                if not piece.startswith("<"):
+                    pieces[i], n = pattern.subn(r"<b>\1</b>", piece)
+                    hits += n
+            if hits:
+                return "".join(pieces)
         return example
 
     def entry_markup(r):
         """Lays out one entry the way Merriam-Webster does:
         headword, pronunciation between backslashes, part of speech, [etymology], 1 meaning <example> 2 meaning ..."""
-        text = f"<b>{escape(r['term'])}</b>"
+        text = f'<a name="{anchor[r["term"]]}"/><b>{escape(r["term"])}</b>'
         pron = (r.get("pronunciation") or "").strip().strip("/").strip()
         if pron:
             text += f" \\{escape(pron)}\\"          # Webster puts pronunciations between backslashes
         ety = (r.get("etymology") or "").strip()
-        ety_markup = f" [{escape(ety)}]" if ety else ""
+        ety_markup = f" [{linkify(ety, r['term'])}]" if ety else ""
         parts = []
         for sec in r["sections"]:
             defs = [d for d in sec["defs"] if d["text"]]
@@ -913,11 +918,11 @@ def build_dictionary_pdf(rows, out_path, version_label):
                 ety_markup = ""
 
             def sense(d):
-                out = escape(d["text"])
+                out = linkify(d["text"], r["term"])
                 for ex in d.get("examples") or []:
                     ex = ex.strip().strip('"\u201c\u201d').strip()
                     if ex:
-                        out += f" &lt;<i>{bold_headword(escape(ex), r['term'])}</i>&gt;"   # examples in angle brackets, in italics
+                        out += f" &lt;<i>{bold_headword(linkify(ex, r['term']), r['term'])}</i>&gt;"   # examples in angle brackets, in italics
                 return out
 
             if len(defs) == 1:
@@ -930,6 +935,49 @@ def build_dictionary_pdf(rows, out_path, version_label):
         return text + " " + " &mdash; ".join(parts) if parts else text
 
     entries = sorted((r for r in rows if r["primary"]), key=lambda r: sort_key_ignore_punct(r["term"]))
+
+    # ---- clickable cross-references (same matching as linkify() in wiktionary.html) ----
+    # Every entry gets an invisible bookmark; a mention of another entry in a definition, example or
+    # etymology becomes a link that jumps to that bookmark. The text looks exactly the same.
+    anchor = {r["term"]: f"e{i}" for i, r in enumerate(entries)}
+
+    def inflections(w):   # simple plural and verb endings, like wiktionary.html
+        out = [w + "s", w + "es", w + "ed", w + "d", w + "ing"]
+        if re.search(r"[^aeiou]y$", w):
+            out += [w[:-1] + "ies", w[:-1] + "ied"]
+        if w.endswith("e"):
+            out.append(w[:-1] + "ing")
+        if re.search(r"[^aeiou][aeiou][bdgklmnprstz]$", w):
+            out += [w + w[-1] + "ed", w + w[-1] + "ing"]
+        return out
+
+    link_map = {}
+    for e in entries:
+        link_map.setdefault(e["term"].lower(), e["term"])
+    for e in entries:   # each spelling in "a / b" links to its entry too
+        for sp in re.split(r"\s+/\s+", e["term"]):
+            if sp.strip():
+                link_map.setdefault(sp.strip().lower(), e["term"])
+    for key, term in list(link_map.items()):   # real entries always win over a word ending
+        m = re.match(r"^(.*?)([^\W\d_]{3,})$", key)
+        if m:
+            for v in inflections(m.group(2)):
+                link_map.setdefault(m.group(1) + v, term)
+    link_terms = sorted((k for k in link_map if k.strip()), key=len, reverse=True)
+    link_re = re.compile(r"(?<![\w])(?:" + "|".join(map(re.escape, link_terms)) + r")(?![\w])", re.IGNORECASE)
+
+    def linkify(text, self_term):
+        """Escapes text for the PDF and turns mentions of other entries into links (never the entry itself)."""
+        out, last = "", 0
+        for m in link_re.finditer(text):
+            target = link_map.get(m.group(0).lower())
+            out += escape(text[last:m.start()])
+            if target and target != self_term and target in anchor:
+                out += f'<a href="#{anchor[target]}">{escape(m.group(0))}</a>'
+            else:
+                out += escape(m.group(0))
+            last = m.end()
+        return out + escape(text[last:])
 
     # Page size of a real Merriam-Webster's Collegiate Dictionary (about 7 x 9.5 inches), two columns like it.
     page_w, page_h = 7 * inch, 9.5 * inch

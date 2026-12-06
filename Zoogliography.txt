@@ -352,6 +352,7 @@ It's pop the bed
 J. C. D. Poughball
 Jeeper
 K. K. Psided quor
+k...
 kaboomph one dead horse
 kaboosificated
 ke a pencil grainlight
@@ -774,6 +775,7 @@ Geped
 gerinkrse
 git Amenoism
 glanoncerka deeggch
+glingo whorke
 gragiquong cy
 gree
 gretrad
@@ -1316,6 +1318,7 @@ idia | adia
 ie juice | movie juice
 ific | itic
 ightenment | brainlightenment
+igneyonetire | netire
 iGrokPT | ClauminiGrokPT
 ilburg | gilburger
 ilicover civcopcivcop | over civcop
@@ -1667,4 +1670,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1590|spart", "ercover chee", "trasomego", ["mannequinely", "istea", "umific", "idia", "at around", "cunnelism", "agger"]] ---
+--- Seed: ["1591|boy/girl scoun't", "k...", "glingo whorke", ["igneyonetire"]] ---

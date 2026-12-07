@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1596 - December 06, 2026 09:35 PM CT
+UNICYCLIST DICTIONARY v1597 - December 06, 2026 10:37 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1570,6 +1570,8 @@ gooberism (n.) - the goober version of a mannerism, to have manners in the ways 
 gooble (v.) - to ramble on in words that start with goo
 
 good beevening (expr.) - greeting for the time after noon but before evening
+
+goodger (n.) - a kind and benevolent burrowing weasel
 
 goodoc (n.) - a gilbertian delicacy
 

@@ -371,6 +371,7 @@ loan of which of tens
 loan off mode
 lose
 ma North Dakotaki
+mactually deliver
 make a gun
 Make it drink, or lives
 malenmajusclisyphus
@@ -798,6 +799,7 @@ heemetisiontound hor
 heshilinaze
 hiceggchicor
 Hihites
+hinan off
 hion
 hird hoom for
 ho onarpic
@@ -1679,4 +1681,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1594|'sanzza", "se in Retrogradiddle", "endel", ["ousin"]] ---
+--- Seed: ["1595|cornucopium", "mactually deliver", "hinan off", []] ---

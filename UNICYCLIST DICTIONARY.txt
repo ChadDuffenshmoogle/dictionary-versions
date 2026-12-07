@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1592 - December 06, 2026 07:52 PM CT
+UNICYCLIST DICTIONARY v1592 - December 06, 2026 07:53 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -56,7 +56,7 @@ ag (n.) - slang for water "pass me some ag!"
 aggroculture (n.) - cultivation of thorn bushes, poison ivies, Venus fly traps, etc.
 
 ---------------------------------------------
-AI training data (expr.) - used to describe cotent that is generic and uninteresting
+AI training data (expr.) - used to describe cotent that is generic and uninteresting; "human slop"
 - Example: "The Emoji Movie movie is lowkey AI training data."
 ---------------------------------------------
 

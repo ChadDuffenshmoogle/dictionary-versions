@@ -492,6 +492,7 @@ sarm hameggches
 saus
 sauseggchestrainty
 scraversation
+se in Retrogradiddle
 sedent-proper noun
 seef and that
 serior
@@ -737,6 +738,7 @@ Elphefni
 emesithmat
 emuse'e
 encraicapoisguyge
+endel
 eniamer
 ens bunge
 entarooball al
@@ -1471,6 +1473,7 @@ orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
+ousin | cousousin
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 owave | meh-crowave
@@ -1676,4 +1679,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1593|pokopium", "tenmental", "tosedayper", []] ---
+--- Seed: ["1594|'sanzza", "se in Retrogradiddle", "endel", ["ousin"]] ---

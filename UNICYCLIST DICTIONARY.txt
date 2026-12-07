@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1593 - December 06, 2026 08:56 PM CT
+UNICYCLIST DICTIONARY v1594 - December 06, 2026 08:58 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2783,6 +2783,8 @@ saise (adv.) - six times
 saivont (n.) - one who is knowledgeable in biology and related fields such as entomology
 
 'san (n.) - /dʒaːn/ nickname for parmesan, often in the phrase "the 'san"
+
+'sanzza (n.) - parmesan pizza
 
 sarm hametizer (Zinnianism, n.) - alt. of hand sanatizer 
 

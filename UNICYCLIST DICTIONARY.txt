@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1602 - December 07, 2026 10:14 PM CT
+UNICYCLIST DICTIONARY v1603 - December 08, 2026 01:28 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -105,6 +105,8 @@ an eye for a dead horse (expr.) - revenge that is unconventional to say the leas
 anagalactic (adj.) - regions of the universe without dairy. The Milky Way is not anagalactic.
 
 analactic (adj.) - dairy-free; lacking dairy
+
+anasynesthesia (n.) - inability to physically feel colors, numbers, and other abstract concepts
 
 anazontal (adj.) - in alignment along your preferred fourth-dimensional primary axis
 

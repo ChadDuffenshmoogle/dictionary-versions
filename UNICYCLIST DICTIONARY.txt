@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1597 - December 06, 2026 10:42 PM CT
+UNICYCLIST DICTIONARY v1598 - December 07, 2026 10:04 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3166,6 +3166,8 @@ Sticky Wicket (n.) - another name for the sport Cricket
 stouffe (v.) - to store food in a freezer
 
 straight from the dead horse's mouth (n.) - information directly from an unreliable source
+
+Straver (n.) - word invented for the sole purpose of saving a streak
 
 streakeeper (n.) - a person who keeps a streak alive
 

@@ -338,6 +338,7 @@ I will two bird delives
 I'mpreside
 I'mpress cast is cake
 I'mpressert
+icer
 iche
 ie on hooses the car
 illswitchen
@@ -1026,6 +1027,7 @@ tten
 twilin't of mand tha
 ubialb
 ueuction
+uich
 uipp
 ukwuadezoob
 ul C.Y.O.S. Pensagnubcy
@@ -1392,6 +1394,7 @@ lomobile | allomobile
 longworm | longwormism
 loose | waterloose
 lopedianchor | medianchor
+losh | glosh
 loyee | employee
 ltimate | heptultimate
 ltra-mod | ultramod
@@ -1503,6 +1506,7 @@ phabrothe | brothe
 phoria | disphoria
 pista | pistands
 pistandary alcolade | alcolade
+pizzlerow | izzle
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
@@ -1691,4 +1695,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1598|Straver", "ie on hooses the car", "C.cromeniming Trize", ["ia-center", "seggches"]] ---
+--- Seed: ["1599|subtracter", "icer", "uich", ["pizzlerow", "losh"]] ---

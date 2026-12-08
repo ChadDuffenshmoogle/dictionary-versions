@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1599 - December 07, 2026 10:12 PM CT
+UNICYCLIST DICTIONARY v1600 - December 07, 2026 10:12 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2218,6 +2218,8 @@ Mozartrella (n.) - a musical variety of cheese
 MuhThursday (p.n.) - the special occasion when Mother's Day lands on a Thursday
 
 Mulanea (n.) - a contagious condition where you do a John Mulaney impression involuntarily
+
+multiplier (n.) - a super long snake, like 15 feet
 
 Murkwee (p.n.) - a streaming service in which movies are played with a 90% reduced visuals. Murkwee premium allows for 99.8% reduced visibility. This effect persists through menus and the login screen.
 

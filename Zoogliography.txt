@@ -488,6 +488,7 @@ rgument octuple
 rick
 rink, or liver
 rkegches
+rned
 rorcadian a dead horse
 Rorctangentiality bias
 Rorctanglez
@@ -849,6 +850,7 @@ Kirdearth
 kito-zoone
 koyger
 L + gret
+lary wensm
 leSabotoza
 lexicescrounche no
 lin' urertheme
@@ -1303,6 +1305,7 @@ foobrepploozonioccior | brepp
 fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
+freeman | freement
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
 GAGA | gada
@@ -1491,6 +1494,7 @@ onsign | monsign
 ontraductor | contraductor
 oochie | boochie
 oocy spoocy | spoocy
+oogous | zoogous
 ooking | oking
 oompa | kaboompa
 oompault years | compault year
@@ -1726,4 +1730,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1601|divider", "quipposan Carolineus", "h-con Bepolm", []] ---
+--- Seed: ["1602|exponentiater", "rned", "lary wensm", ["freeman", "oogous"]] ---

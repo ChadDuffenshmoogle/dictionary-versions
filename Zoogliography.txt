@@ -216,6 +216,7 @@ cunicychronomy
 curse dead horse
 cut Tennesser
 cycsmith a gun
+Cylindnesday
 cyndrica Again
 Cyriling
 d horse always lanea
@@ -1013,6 +1014,7 @@ Swel
 swer stitual rovs
 swixt
 t befy
+t kentuprokee
 talistibilia Gre
 TAMAKEAMAGA
 tarpluzzle
@@ -1097,6 +1099,7 @@ ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
 adig | adia
+ado Oklahoma Massalted | klahoma Massalted
 aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
@@ -1162,12 +1165,14 @@ carpe | carper
 case cake | pillowcase cake
 ceggchebag | eggchebag
 cette | et cetter
+ch billiterate | skilliterate
 ch of sand
 checrois | eggchecrois
 ched | chee
 cheeburger | cheeburber
 cheem | chee
 cheesi | Scorcheesi
+chemen | avachement
 chemuff | dubchemuff
 china | deus ex wachina
 chlortem | post-perschlortem
@@ -1244,6 +1249,7 @@ e Spweemster | Spweemster
 e-pers
 eace | eice
 easonablesquirk | squirk
+eat Americal | Great Americal
 eball | Rorctangle Coneball
 eband | mebander
 echatblatt | Googlechatblatt
@@ -1284,12 +1290,14 @@ er sound the land
 erbous | nerbous
 ering | duffering
 erior | serior
+erkey | aerkey
 erthe | werthe
 es ce | eice
 esn't brealism | breal
 essis | any press is bad press
 essuous | distressuous
 etriment | detrimental
+etter | enter
 euter | deuter
 ewa Lipa | Spewa Lipa
 ewnce | askewnce
@@ -1317,6 +1325,7 @@ ggchesaus | croiseggchesaus
 gglegum | bugglegum
 ght from the chase | the chase
 gler | fler
+goomba | Boomba
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
 grorkirkenuine | grork
@@ -1393,6 +1402,8 @@ JCmander | mander
 k, or live | rink, or liver
 kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
+Kalbitates | DeKalbitated
+kaspoot | spoot
 Katter | Kit Katter
 king
 Kingitos | pringitos
@@ -1451,6 +1462,7 @@ nal apprecessor
 nappapen out onestic | onest
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
+ncher | ucher
 ndeed | endeed
 neball | Rorctangle Coneball
 New Mexicontuer
@@ -1488,6 +1500,7 @@ omedioke | medioke
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
+one way to be Frisbee | to be Frisbee
 oner | ioner
 ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
@@ -1514,6 +1527,7 @@ orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
+otten World | en World
 ounce | hunce
 ousin | cousousin
 over civcop | overcover undercover civcopcivcop
@@ -1556,6 +1570,7 @@ quill a funeral | I will a funeral
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r the La Borbrhombus | J. C. La Borbrhombus
+ra effect | dra effect
 ra's shippi | shippi
 racultured servitudinal | culture
 raint | subsequent restraint
@@ -1607,6 +1622,7 @@ scravenge | scravenger
 se bush | dead horse bush
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
+seggchee-eyes | eggchee'e
 seggches | croiseggchesaus
 seggchevated | eggchesauseggchevated
 shippi | Pandora's shipping container
@@ -1635,6 +1651,7 @@ squares | Cristian Bordabesquares
 stable | crustable
 staint | ncrustaint
 Stands on thanize | hanize
+stdecessor | postdecessor
 stein | to be Frankenstein
 stic | stice
 stinator | crastinator
@@ -1702,6 +1719,7 @@ unt of a kaboombafy | Boomba
 uorrel | quorrel
 uotin' time | It's Quotin' time
 upiary | taupiary
+urger | surger
 urkwee | Murkwee
 ursday | FahThursday
 usized | Circusized
@@ -1722,6 +1740,7 @@ xplose | explose
 y bush | ry bush
 y mattress | Northern Illinois University mattress cake
 Y.O.S. | C.Y.O.S.
+yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 yorick | poor yorick
 yrizzito | drizzito
@@ -1731,4 +1750,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1602|exponentiater", "rned", "lary wensm", ["freeman", "oogous"]] ---
+--- Seed: ["1603|anasynesthesia", "Cylindnesday", "t kentuprokee", ["one way to be Frisbee", "erkey", "Kalbitates", "goomba", "stdecessor", "seggchee-eyes", "etter", "ch billiterate", "eat Americal", "ra effect", "otten World", "urger", "ncher", "ado Oklahoma Massalted", "kaspoot", "yligh", "chemen"]] ---

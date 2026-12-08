@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1601 - December 07, 2026 10:13 PM CT
+UNICYCLIST DICTIONARY v1602 - December 07, 2026 10:14 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1300,6 +1300,8 @@ ex-expatriate (n.) - someone who renounced their native country but changed thei
 explose (v.) - to reveal in a disastrous or catastrophic manner
 
 exply (v.) - the opposite of imply, to state explicitly
+
+exponentiater (n.) - extremely long snake, like a half a mile long
 
 eyeangles (n.) - alt. of keratoconus
 

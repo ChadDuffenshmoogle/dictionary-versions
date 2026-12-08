@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1598 - December 07, 2026 10:04 PM CT
+UNICYCLIST DICTIONARY v1599 - December 07, 2026 10:08 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3203,6 +3203,8 @@ subrizzal (adj.) - relating to Subway
 subscrip'n'dip (v.) - the act of subscribing to a service with the full intention of immediately unsubscribing after the free trial ends. Famously difficult on Beggi.
 
 subsequent restraint (n.) - prohibition of speech by the government after it is published or spoken, usually via time travel. Rarely allowed by the first amendment. It's like Minority Report but less action more litigation.
+
+subtracter (n.) - a short snake
 
 ---------------------------------------------
 Etymology: clipping of the expression 'sue for peace'

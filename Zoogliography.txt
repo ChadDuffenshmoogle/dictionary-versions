@@ -471,6 +471,7 @@ proconcrastin/Josted
 prodoob
 prognostumous
 prone-sider
+ptultimissiency
 Q'doboomparcheeside
 questrigmania
 queusillain
@@ -775,6 +776,7 @@ frocti-itilaforst
 froisischeck
 Frowick aw
 Frundralqucktcherne
+ftianic
 g ch
 Gabi
 gactis
@@ -1163,6 +1165,7 @@ china | deus ex wachina
 chlortem | post-perschlortem
 choost of the royal Wii | the royal Wii
 Chrishting | inchrishting
+chrowing taco | throwing taco
 chusettaphilosophe | philosophe
 cifer | polief occifer
 cilk | calk
@@ -1293,7 +1296,9 @@ foobrepploozonioccior | brepp
 fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
+g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
+GAGA | gada
 gaji | Gabi
 garignatured servitude
 geese" | feese
@@ -1316,6 +1321,7 @@ hebag | e bag
 heburger | eburger
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
+heeburber | cheeburber
 heedy | heedy howdy heimlich manoeuvre!
 hemed-lor | hemiclor
 hemiclor | chemiclor
@@ -1358,10 +1364,12 @@ iscyz | bidvefowghijaklimnaptioquerxiscyz
 Island | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ispose | spose
 istea | Haistea
+isure | sure
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itic
 itortision | tortision
+itos | ito
 itudinal apprecessor | the final apprecessor
 ivieve | Genievivieve
 izzle | mizzle
@@ -1389,6 +1397,7 @@ lism | lim
 list | gist
 lives | a watched dead horse never lives
 lize | rlize
+lnion | swellnions
 lobberstoner | clobberstone
 lomobile | allomobile
 longworm | longwormism
@@ -1405,6 +1414,7 @@ ma Massalted | assalted
 machings | CA-ching
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+manderstatial | interstatial
 mannequinely | inely
 manner | mander
 Massalted | assalted
@@ -1426,6 +1436,7 @@ nal apprecessor
 nappapen out onestic | onest
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
+ndeed | endeed
 neball | Rorctangle Coneball
 New Mexicontuer
 nforch | forch
@@ -1543,7 +1554,9 @@ rexologist | aeologist
 rgborg | orgborg
 riery | dairiery
 ring | aing
+rior | erior
 rip'n'dip | prescrip'n'dip
+riscuit | uniscuit
 ritude | recipritude
 rity | -ity
 rkwee | urkwee
@@ -1557,6 +1570,7 @@ rschbeased | perschbeased
 rschbeast | rschbeased
 rswärme | hungerswärme
 rtatheebuschectices | ectic
+rtchânteau | portchânteau
 rtile | artile
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
@@ -1569,6 +1583,7 @@ s Univer | Northern Illinois University mattress cake
 sault year | sault years
 sBorgborg | orgborg
 scfila | tsscfila
+sconsignifia | signifia
 scravenge | scravenger
 se bush | dead horse bush
 seggchebisc | baceggchebisc
@@ -1695,4 +1710,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1599|subtracter", "icer", "uich", ["pizzlerow", "losh"]] ---
+--- Seed: ["1600|subtracter", "ptultimissiency", "ftianic", ["isure", "sconsignifia", "manderstatial", "riscuit", "chrowing taco", "heeburber", "g mineshreddy's", "rior", "rtchânteau", "ndeed", "itos", "GAGA", "lnion"]] ---

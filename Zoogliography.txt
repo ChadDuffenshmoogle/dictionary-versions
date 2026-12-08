@@ -339,6 +339,7 @@ I'mpreside
 I'mpress cast is cake
 I'mpressert
 iche
+ie on hooses the car
 illswitchen
 imchee-eyes
 impreside
@@ -670,6 +671,7 @@ Brent
 brict
 buck-ont
 Burg
+C.cromeniming Trize
 caby
 cagaborche bur
 Cakoyateveng
@@ -1326,6 +1328,7 @@ horse never | a watched dead horse never lives
 hreego bunder cake | er cake
 hris | tris
 hsque | Bethsque
+ia-center | enter
 ible | able
 icha | iche
 idia | adia
@@ -1566,6 +1569,7 @@ scravenge | scravenger
 se bush | dead horse bush
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
+seggches | croiseggchesaus
 seggchevated | eggchesauseggchevated
 shippi | Pandora's shipping container
 shmangulariety | shmangulary
@@ -1687,4 +1691,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1597|goodger", "nbun", "howorgs", ["morr"]] ---
+--- Seed: ["1598|Straver", "ie on hooses the car", "C.cromeniming Trize", ["ia-center", "seggches"]] ---

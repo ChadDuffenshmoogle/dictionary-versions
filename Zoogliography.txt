@@ -420,6 +420,7 @@ nerbontaverbous
 netive twixt
 nicychrowing Gravenge
 nindard knife
+nipurple
 nississississience
 nkrs
 nlight Spending
@@ -946,6 +947,7 @@ Raing temunitupingunx
 rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
+readefrof
 ricar
 rie-sify
 rievamble
@@ -1080,6 +1082,7 @@ zoostrainio
 -doba | dobia
 -rot | B.O.T
 . Pough | C. D. Pough
+a-cheeburg | cheeburg
 A.M.F | B.A.M.F
 able | arle
 aboompa | kaboompa
@@ -1205,6 +1208,7 @@ D'Poba'Denucks | C. D'Poba'Denucks
 d-sounding | sound-sounding
 D. Pough | C. D. Pough
 Dakota New Jersey Flori | jerse
+Dasher | dwasher
 dast | dasty
 dead horse bush | beat around the dead horse bush
 debrorg | Icebrorg
@@ -1264,6 +1268,7 @@ emportchântea | portchânteau
 en fries
 en World | Kirby and the Forgotten World
 enness | cut Tennesser
+ental | tenmental
 enter | enters
 eous | ROUS
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
@@ -1330,6 +1335,7 @@ hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
 hesis | esthesis
 hingle | chchingles
+hingo | methingo
 hoo-out | shoo-out
 hoot | hoott
 horse never | a watched dead horse never lives
@@ -1339,6 +1345,7 @@ hsque | Bethsque
 ia-center | enter
 ible | able
 icha | iche
+iclor | clor
 idia | adia
 ie juice | movie juice
 ific | itic
@@ -1348,6 +1355,7 @@ iGrokPT | ClauminiGrokPT
 ilburg | gilburger
 ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
+illain | dillain
 illowonion | Hallowonion
 imate | duximate
 inator | stinator
@@ -1429,6 +1437,7 @@ morr | more
 mpkincorns-on-the-cord | ecord
 mula yawn | formula yawn
 my decapote | ecapote
+my heart | f my hears
 mysterizer | masterize
 n one | zone
 n twixt | chicken twixt
@@ -1498,9 +1507,11 @@ orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
+ounce | hunce
 ousin | cousousin
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
+over civilian | undercover civilian
 owave | meh-crowave
 ozooger | zooger
 pad kid | dophypad kid
@@ -1562,6 +1573,7 @@ rity | -ity
 rkwee | urkwee
 rlize | marlize
 rollinow cawyatt | cullinow cawyatt
+rom freements | freement
 rom the dead horse | the dead
 rorg | forg
 rrible | torrible
@@ -1631,6 +1643,7 @@ t to compah | s to compah
 tabon | mastabon
 taponymous | ponymous
 tblatt | echatblatt
+tchewstunt quadrad | quadrad
 teef | seef
 teerer | temperer
 ter at Fredder
@@ -1673,6 +1686,7 @@ umpkincorns-on-the-cord | ecord
 umpst | dumpst
 uncharcaner | charcane
 unchartmonger | chartmonger
+under the traprano | erthe
 unforcine | forcine
 unge
 uniculary | cuniculary
@@ -1710,4 +1724,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1600|subtracter", "ptultimissiency", "ftianic", ["isure", "sconsignifia", "manderstatial", "riscuit", "chrowing taco", "heeburber", "g mineshreddy's", "rior", "rtchânteau", "ndeed", "itos", "GAGA", "lnion"]] ---
+--- Seed: ["1600|multiplier", "nipurple", "readefrof", ["under the traprano", "my heart", "iclor", "illain", "a-cheeburg", "over civilian", "Dasher", "tchewstunt quadrad", "hingo", "ounce", "rom freements", "ental"]] ---

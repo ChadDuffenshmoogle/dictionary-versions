@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1605 - December 08, 2026 06:51 PM CT
+UNICYCLIST DICTIONARY v1606 - December 09, 2026 12:00 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1016,6 +1016,8 @@ debig (v.) - (transitive) to turn off the primary light source of one's domicile
 ---------------------------------------------
 
 debroggery (n.) - drunken broglery
+
+decalexapression (n.) - an inundation of lexiphanic or euphuistic vocabulary; speech like a bombardment of 10-letter words
 
 Declisyphus (p.n.) - mythological king sentenced to endlessly roll a boulder down a mountain. It do be rolling fast, and the gap between them increases continuously. Once he reaches the bottom, a ski lift takes them back up to the peak.
 

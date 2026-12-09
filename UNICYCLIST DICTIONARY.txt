@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1604 - December 08, 2026 06:45 PM CT
+UNICYCLIST DICTIONARY v1605 - December 08, 2026 06:51 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -69,6 +69,11 @@ ain't know way (inter.) - (text only) An informal phrase used to express disbeli
 ---------------------------------------------
 
 AIwitness (n.) - a robot eyewitness testifying in court about a crime it saw. It may or may not spout random misinformation under oath.
+
+---------------------------------------------
+akrilles' heel (expr.) - 1. a seafood allergy
+2. a weakness to krill in some non-dietary capacity
+---------------------------------------------
 
 alantea (n.) - gossip about Alantae
 

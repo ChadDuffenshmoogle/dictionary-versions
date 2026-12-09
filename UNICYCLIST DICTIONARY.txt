@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1604 - December 08, 2026 06:31 PM CT
+UNICYCLIST DICTIONARY v1604 - December 08, 2026 06:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1977,7 +1977,8 @@ knockoff baceggchecrois (n.) - Jimmy Dean breakfast sandwich
 kreeb (Cyrilism, v.) - to first crush crackers before consumption
 
 ---------------------------------------------
-krill issue (n.) - an inability to swim backwards
+krill issue (n.) - 1. an inability to swim backwards
+2. poor technique in the game Krillion
 krill issue (expr.) - used to poke fun at a seafood allergy
 ---------------------------------------------
 

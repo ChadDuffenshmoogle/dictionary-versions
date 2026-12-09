@@ -437,6 +437,7 @@ oneggandario
 ones
 ones of the light
 onions
+oonmances
 ople
 ord-blington
 ore though
@@ -954,6 +955,7 @@ rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
 readefrof
+remerketis
 ricar
 rie-sify
 rievamble
@@ -1171,6 +1173,7 @@ checrois | eggchecrois
 ched | chee
 cheeburger | cheeburber
 cheem | chee
+cheeni | cheesi
 cheesi | Scorcheesi
 chemen | avachement
 chemuff | dubchemuff
@@ -1750,4 +1753,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1603|anasynesthesia", "Cylindnesday", "t kentuprokee", ["one way to be Frisbee", "erkey", "Kalbitates", "goomba", "stdecessor", "seggchee-eyes", "etter", "ch billiterate", "eat Americal", "ra effect", "otten World", "urger", "ncher", "ado Oklahoma Massalted", "kaspoot", "yligh", "chemen"]] ---
+--- Seed: ["1604|krill issue", "oonmances", "remerketis", ["cheeni"]] ---

@@ -224,6 +224,7 @@ ddle
 dead
 dead horse is aliverspi
 Declism
+Delaware mouth Carolifi
 deliveringitos
 delives
 depozontasesque
@@ -730,6 +731,7 @@ Daklism
 deadidin-tentup
 debox
 deebur
+dendessasth, dormsdastu
 deniand wing
 dettiomplum
 dishmicantude
@@ -1107,6 +1109,7 @@ aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
 agger | McJagger
+ainbow dash | rainbow dash
 aining | elf-sustaining
 aisingle Coneball | eyeangle Coneball
 ajusclism | malenmajusclism
@@ -1144,6 +1147,7 @@ baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bbler | gibbler
 befungerswärme | hungerswärme
+beral | gliberal
 bertian | Gilbertian
 blaskeawnce | askeawnce
 body Explosenge | explose
@@ -1155,6 +1159,7 @@ bplace | tombplace
 break a leg | don't break a leg
 breale | breal
 brogger | brogler
+brother | brothe
 brunch'din | bunch'din
 bsequesch | squesch
 bus Quall | Norahmbus Qualldrilateral
@@ -1259,6 +1264,7 @@ echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 eckleSandwich | dwich
 ecorous | Indecorous
+ecrois'wich | crois
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 edale | skedale
 edia | adia
@@ -1420,6 +1426,7 @@ leering | spleering
 leeringle Conner
 legster | legsterity
 libernum | hibernum
+licovergize | rcovergize
 linkedIndecorous | edIndecorous
 lism | lim
 list | gist
@@ -1481,6 +1488,7 @@ ntasesquess | sesque
 nteur | neur
 nti-coupon | anti-coupon
 ntial | supressential
+ntiate | exponentiater
 ntuer | racontuer
 nuend | innuend
 nuinely | inely
@@ -1507,6 +1515,7 @@ one way to be Frisbee | to be Frisbee
 oner | ioner
 ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
+onmance rating taco | rating
 onsign | monsign
 ontraductor | contraductor
 oochie | boochie
@@ -1518,6 +1527,7 @@ oompault years | compault year
 oople | Goople
 oozles | anywhoozles
 opedia | clopediacre
+opedian rhythmia | opedia
 opoly | zeldopoly
 optoner | Nooptoner
 or lives
@@ -1532,6 +1542,7 @@ osomatosomatiche | somatosomatic
 ostwards | utwards
 otten World | en World
 ounce | hunce
+ounge | ounce
 ousin | cousousin
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
@@ -1553,6 +1564,7 @@ phoria | disphoria
 pista | pistands
 pistandary alcolade | alcolade
 pizzlerow | izzle
+ployee | loyee
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
@@ -1597,6 +1609,7 @@ ritude | recipritude
 rity | -ity
 rkwee | urkwee
 rlize | marlize
+rois | crois
 rollinow cawyatt | cullinow cawyatt
 rom freements | freement
 rom the dead horse | the dead
@@ -1613,6 +1626,7 @@ rudence | jurimprudence
 ruit baceggchebag | baceggchebag
 rus Banet | Torus Banet
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
+rylandsLinkedIndecord | ecord
 s inter | fifth-round McDonald's interview
 s ous | ROUS
 s Quarter | quarter
@@ -1699,7 +1713,9 @@ treache | treach
 trish | thrish
 tund
 ture | sure
+turgequerxiscyz | rxiscyz
 uavamole | guavamole
+uavwa | guavwa
 ubius | Ukkubius
 ubrizzle | izzle
 ucher | brucher
@@ -1743,6 +1759,7 @@ xplose | explose
 y bush | ry bush
 y mattress | Northern Illinois University mattress cake
 Y.O.S. | C.Y.O.S.
+yal Wii | the royal Wii
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 yorick | poor yorick
@@ -1753,4 +1770,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1604|krill issue", "oonmances", "remerketis", ["cheeni"]] ---
+--- Seed: ["1605|akrilles' heel", "Delaware mouth Carolifi", "dendessasth, dormsdastu", ["beral", "ounge", "ployee", "uavwa", "ntiate", "ecrois'wich", "turgequerxiscyz", "onmance rating taco", "opedian rhythmia", "brother", "ainbow dash", "licovergize", "rylandsLinkedIndecord", "yal Wii", "rois"]] ---

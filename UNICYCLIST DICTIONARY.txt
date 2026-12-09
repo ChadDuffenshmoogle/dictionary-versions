@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1603 - December 08, 2026 01:28 PM CT
+UNICYCLIST DICTIONARY v1604 - December 08, 2026 06:31 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1975,6 +1975,11 @@ Kleiborg (p.n.) - Robo Alex Kleiber
 knockoff baceggchecrois (n.) - Jimmy Dean breakfast sandwich
 
 kreeb (Cyrilism, v.) - to first crush crackers before consumption
+
+---------------------------------------------
+krill issue (n.) - an inability to swim backwards
+krill issue (expr.) - used to poke fun at a seafood allergy
+---------------------------------------------
 
 krillswitch (n.) - a lever or button that can be activated to drop oodles of shrimp into a room in case of emergency.
 

@@ -576,6 +576,7 @@ The Unicycle
 ther at Fredder
 ticky Illinois Univened
 tin' up
+tive dilemma
 to be Frisbee
 to kill a funeral
 to kill two bird in the
@@ -643,6 +644,7 @@ all Wyonesdon
 alligiquing-off gund
 alquesqueurse
 an Peradia
+an riscrushtilin app
 and fre
 ang annee
 Ange
@@ -1256,6 +1258,7 @@ dobowl | Qdobowl
 dophypad kid | edophypad kid
 dopoly | opoly
 doura | Qdoura
+dplay | wirdplay
 dra effect | hydra effect
 drink | you can lead a dead horse to water, but you can't make it drink, or live
 dugger | skulldugger
@@ -1610,6 +1613,7 @@ quill a funeral | I will a funeral
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r the La Borbrhombus | J. C. La Borbrhombus
+r wer | er wer
 ra effect | dra effect
 ra's shippi | shippi
 racultured servitudinal | culture
@@ -1798,4 +1802,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1609|outside joke", "dead horse is cast", "es L.A.M.T", ["ertangeroo", "of averbous", "Dakota Kentultimate", "ogist", "obs dozen", "nd teef", "chun"]] ---
+--- Seed: ["1610|numbered", "tive dilemma", "an riscrushtilin app", ["r wer", "dplay"]] ---

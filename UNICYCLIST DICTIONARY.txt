@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1607 - December 09, 2026 09:44 PM CT
+UNICYCLIST DICTIONARY v1608 - December 09, 2026 10:07 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1863,6 +1863,11 @@ inkspill (n.) - an deprecatory term for writing that's terrible
 ---------------------------------------------
 
 innuend (v.) - to use innuendo; (transitive) to suggest by means of innuendo
+
+---------------------------------------------
+inquory (n.) - 1. a question asked on Quora
+2. (generically) any dumb question asked on the internet
+---------------------------------------------
 
 Inshur & Cefrod (p.n.) - law firm that helps people with unjustly denied insurance claims
 

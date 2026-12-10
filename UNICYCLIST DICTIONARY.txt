@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1608 - December 09, 2026 10:07 PM CT
+UNICYCLIST DICTIONARY v1609 - December 09, 2026 11:27 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2399,6 +2399,8 @@ orgborg (n.) - A synthetic being/robot that has organic body parts for some reas
 orng (n.) - orange
 
 ouphemism (n.) - a word which sounds like a euphemism but isn't
+
+outside joke (n.) - a joke that only makes to everyone who is not in your friend group. Pretty difficult to make.
 
 over my dead horse (expr.) - a rancher's or jockey's expression of defiance
 

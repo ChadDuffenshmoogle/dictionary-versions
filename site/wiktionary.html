@@ -1360,7 +1360,7 @@ function fileSortKey(s) {   // same rule as sort_key_ignore_punct
   let t = s.includes(' (') ? s.split(' (')[0] : s;
   t = t.replace(/^[^\p{L}\p{N}]+/u, '');   // drop any leading symbols (', ", -, *, ...)
   if (t.toLowerCase().startsWith('the ')) t = t.slice(4).replace(/^[^\p{L}\p{N}]+/u, '') + ', the';   // strip again so "the 'thsma" sorts under T
-  return t.toLowerCase();
+  return t.replace(/[^\p{L}\p{N}\p{M} ]/gu, '').toLowerCase();   // punctuation anywhere is ignored (p'pmpic sorts as ppmpic); spaces still count
 }
 function cleanTerm(t) { return t.replace(/\(pronounced:\s*[^)]+\)/ig, '').replace(/\[[^\]]+\]/g, '').trim(); }
 function parseEntryLine(line) {   // -> {term, pos, def} or null

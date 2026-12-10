@@ -1,23 +1,93 @@
-# dictionary-versions
+# The Unicyclist Dictionary
 
-Home of the UNICYCLIST DICTIONARY: the dictionary file, its word lists, and the code that builds its website.
+A dictionary of made-up words, built together in Discord. This repo holds the dictionary itself and the website that goes with it.
 
-## Files
+**Website:** https://chadduffenshmoogle.github.io/dictionary-versions/
 
-- `UNICYCLIST DICTIONARY.txt` is the dictionary itself. The first line holds its version (v + the number of words), and the Discord bot and the wiki editor both save changes straight into it. Entries are alphabetized ignoring punctuation (a leading `*` or `'`, an apostrophe inside like `p'pmpic`) but not spaces, and a leading "the" moves to the end.
-- `Zoogliography.txt` is the list of zoogs, plus the predicted next word, nonsense word, and rejected guesses written by the stats script. When a zoog gets coined as a real word, the bot removes it from every section automatically.
-- `178,691 Scrabble Legal Words.txt` is the Scrabble word list used for legal-word checks and the word games.
-- `Entry_Messages.json` remembers which Discord message added which word, so editing the message can update the word.
-- `nudge_state.json` is the bot's reminder state.
+---
 
-## Folders
+## 1. Add a new word (in Discord)
 
-- `site/` is the GitHub Pages website: the stats page (`index.html`), the Wiktionary-style page with editing (`wiktionary.html`), the games (`wordle.html`, `connections.html`, `strands.html`, `crossword.html`), and their data files. `crosswords.json` is the mini crossword archive.
-- `scripts/generate_stats.py` builds `site/stats.json`, the word game lists, and the printable dictionary PDF (7 × 9.5 in, two columns, Webster-style entries with pronunciations, etymologies, examples with the word in bold, and clickable links to other entries).
-- `scripts/make_crossword.py` tries to make the day's mini crossword: a square grid from 3×3 to 10×10 where every letter is in an across and a down word. If none fits, that day has no puzzle. Puzzles go in `site/crosswords.json` and open at `crossword.html#YYYY-MM-DD`.
-- `.github/workflows/dictionary-stats.yml` runs the stats script and publishes the site whenever something is pushed to `main`. The crossword script runs only on the daily schedule (just after midnight Central) or a manual run.
-- `archive/` holds the old numbered versions (`UNICYCLIST DICTIONARY v1.2.N.txt`) from before the dictionary became a single file.
+Post the word in the Unicyclist dictionary channel using this format:
 
-## History
+```
+word (n.) - what the word means
+```
 
-Every change to the dictionary is a commit, so any earlier version can be seen from the History button on `UNICYCLIST DICTIONARY.txt` (older ones are also in `archive/`).
+- The part in parentheses is the part of speech: `n.` noun, `v.` verb, `adj.` adjective, `adv.` adverb, `p.n.` proper noun, `expr.` expression, and so on.
+- There must be a space before the `(` and a space, dash, space (` - `) after the `)`.
+
+The bot reacts with ✅ when the word is saved, or ❌ with a reason if something went wrong (for example, the word already exists).
+
+**Extras you can add** (each on its own line):
+
+```
+Etymology: from "flarm" + "Thursday"
+Pronunciation: /flɑɹmz.deɪ/
+flarmsday (n.) - the Thursday after a flarm
+- Example: "We always eat breakfast tacos on Flarmsday."
+```
+
+- More than one meaning? Add lines starting with `1.`, `2.`, …
+- More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
+
+## 2. Fix a word you already added
+
+**Edit your original Discord message.** The bot updates the entry to match, then shows ✅ for a few seconds. This works for words added after message editing was supported. Older words have to be fixed on the website (see section 5).
+
+## 3. Zoogs: words without a meaning yet
+
+A **zoog** is a word someone thought of but hasn't defined. They're kept in the Zoogliography.
+
+| To do this | Post this in Discord |
+|---|---|
+| Save a zoog | `zoog: blorbington` |
+| Save related zoogs together | `zoog: blorb / blorbington` |
+| Remove a zoog | `dezoog: blorbington` |
+
+When someone coins a word that's in the Zoogliography, the bot removes it automatically and posts a short "de-zooged!" message that disappears after a few seconds.
+
+## 4. Bot commands
+
+| Command | What it does |
+|---|---|
+| `!help` | Shows all commands and entry formats |
+| `!random` | A random entry (`!random zoog` for a random zoog) |
+| `!search word` | Finds words containing "word" (`-d` searches definitions, `-a` searches both) |
+| `!stats` | Dictionary statistics |
+| `!streak` | How many days in a row a word has been added |
+| `!getversion` | Sends the current dictionary file |
+| `!wordcloud`, `!letterheatmap`, `!alphabarchart` | Fun charts |
+
+## 5. The website
+
+| Page | What's there |
+|---|---|
+| **Stats** (home page) | Word counts, charts, fun facts, a link to the printable PDF dictionary, and buttons for the games |
+| **Wiki** | Every entry, like a Wiktionary page. Search, browse by category, and click words inside definitions to jump to them |
+| **Wordle / Connections / Strands / Mini Crossword** | Daily games made from the dictionary's own words |
+
+**Editing on the wiki:** open an entry and click **[edit]**. The first time, it asks for the editors' password. Changes save straight into the dictionary. You can also add words to **categories** and to **Editor's Picks** from an entry's page.
+
+**Categories:** custom groups of related words, like "Food-Related" or "Law Firms". A new category should have at least 4 words. There are also hidden letter-pattern categories (like "Five Consonants in a Row") that fill themselves in automatically and show up in the puzzles.
+
+**Mini Crossword:** the site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
+
+**Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
+
+## 6. How long until changes show up?
+
+- Discord bot changes save right away.
+- The website rebuilds itself after every change, which takes about a minute. If you don't see it, wait a moment and refresh.
+
+---
+
+## For maintainers
+
+- `UNICYCLIST DICTIONARY.txt`: the dictionary. Line 1 is the version (v + word count). Entries are alphabetized ignoring punctuation (but not spaces), with a leading "the" moved to the end.
+- `Zoogliography.txt`: the zoogs, plus predicted and rejected words written by the stats script.
+- `site/`: the website. `categories.json` is the custom categories, `puzzle-rules.js` the hidden categories, `picks.json` Editor's Picks, `crosswords.json` the crossword archive.
+- `scripts/generate_stats.py`: builds the site's stats and the PDF. `scripts/make_crossword.py`: makes the daily crossword.
+- `.github/workflows/dictionary-stats.yml`: rebuilds and publishes the site on every push to `main`, and runs the crossword once a day.
+- `archive/`: old numbered versions from before the dictionary was a single file. Every change is also in the commit history.
+- The Discord bot's code is in the separate `dictionary-bot` repo.

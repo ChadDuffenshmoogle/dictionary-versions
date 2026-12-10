@@ -29,6 +29,7 @@ flarmsday (n.) - the Thursday after a flarm
 ```
 
 - `Ety:`, `Etym:` or `Etymol:` work in place of `Etymology:`.
+- `Pron:` or `Pr:` work in place of `Pronunciation:`.
 - More than one meaning? Add lines starting with `1.`, `2.`, …
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
 

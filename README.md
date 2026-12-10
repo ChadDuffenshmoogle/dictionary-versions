@@ -28,6 +28,7 @@ flarmsday (n.) - the Thursday after a flarm
 - Example: "We always eat breakfast tacos on Flarmsday."
 ```
 
+- `Ety:`, `Etym:` or `Etymol:` work in place of `Etymology:`.
 - More than one meaning? Add lines starting with `1.`, `2.`, …
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
 

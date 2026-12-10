@@ -465,6 +465,7 @@
     font-weight: 700;
     padding-left: 18px;
   }
+  .nav-btn[hidden] { display: none; }
   .nav-btn:hover { filter: brightness(0.93); }
 </style>
 
@@ -486,7 +487,13 @@
         <a href="wordle.html" class="nav-btn nav-wordle">Unicyclist Wordle</a>
         <a href="connections.html" class="nav-btn nav-conn">Unicyclist Connections</a>
         <a href="strands.html" class="nav-btn nav-strands">Unicyclist Strands</a>
-        <a href="crossword.html" class="nav-btn nav-xword">Unicyclist Mini Crossword</a>
+        <a href="crossword.html" class="nav-btn nav-xword" id="xwordBtn" hidden>Unicyclist Mini Crossword</a>
+        <script>
+          // The crossword button only shows once the archive has at least one puzzle.
+          fetch('crosswords.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null)
+            .then(d => { if (d && d.puzzles && d.puzzles.length) document.getElementById('xwordBtn').hidden = false; })
+            .catch(() => {});
+        </script>
       </div>
     </div>
   </div>

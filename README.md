@@ -71,7 +71,7 @@ When someone coins a word that's in the Zoogliography, the bot removes it automa
 
 **Categories:** custom groups of related words, like "Food-Related" or "Law Firms". A new category should have at least 4 words. There are also hidden letter-pattern categories (like "Five Consonants in a Row") that fill themselves in automatically and show up in the puzzles.
 
-**Mini Crossword:** the site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
+**Mini Crossword:** its button appears on the home page once at least one puzzle exists. The site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
 
 **Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
 
@@ -84,7 +84,7 @@ When someone coins a word that's in the Zoogliography, the bot removes it automa
 
 ## For maintainers
 
-- `UNICYCLIST DICTIONARY.txt`: the dictionary. Line 1 is the version (v + word count). Entries are alphabetized ignoring punctuation (but not spaces), with a leading "the" moved to the end.
+- `UNICYCLIST DICTIONARY.txt`: the dictionary. Line 1 is the version (v + word count). Entries are alphabetized ignoring punctuation (but not spaces), with a leading "the" moved to the end. The bot re-sorts the whole file every time a word is added or edited.
 - `Zoogliography.txt`: the zoogs, plus predicted and rejected words written by the stats script.
 - `site/`: the website. `categories.json` is the custom categories, `puzzle-rules.js` the hidden categories, `picks.json` Editor's Picks, `crosswords.json` the crossword archive.
 - `scripts/generate_stats.py`: builds the site's stats and the PDF. `scripts/make_crossword.py`: makes the daily crossword.

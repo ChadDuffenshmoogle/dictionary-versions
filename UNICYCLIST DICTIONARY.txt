@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1609 - December 09, 2026 11:27 PM CT
+UNICYCLIST DICTIONARY v1610 - December 10, 2026 03:14 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2330,6 +2330,11 @@ nostalgaea (n.) - reminiscent longing for the sea, often experienced by grizzled
 nostunalgia (n.) - a strong longing for the late Gilbert tuna salad sandwich
 
 notovariety (n.) - being well-known for multiple categorically unrelated bad things
+
+---------------------------------------------
+numbered (adj.) - mathematically competent or skilled
+Etymology: equivalent of 'lettered' for literacy
+---------------------------------------------
 
 numerical occurence (n.) - a phenomenon where a large, even, or otherwise interest or unusual number occurs in real life, aside from pure mathemaitcal contrivance.
 

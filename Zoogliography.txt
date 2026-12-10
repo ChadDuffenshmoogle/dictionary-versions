@@ -471,6 +471,7 @@ Portillexeme
 post-perschbeast
 Postrainlight
 pot care?
+pple jeopardee
 practic
 presser
 principlets
@@ -853,6 +854,7 @@ Ins mand knourg
 ioner
 ionicy
 irgilight
+kahft
 kewo cho cage
 khjkhjkhjkhjkast
 king api
@@ -1146,12 +1148,14 @@ atched | stched
 atic | aic
 atio | atic
 atle | arle
+atter | etter
 ault yearm | sault years
 axxing | willmaxxing
 baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bbler | gibbler
+beatle | meatle
 befungerswärme | hungerswärme
 beral | gliberal
 bertian | Gilbertian
@@ -1294,6 +1298,7 @@ employee | undercover employee
 emportchântea | portchânteau
 en fries
 en World | Kirby and the Forgotten World
+encil in | mentally pencil in
 enness | cut Tennesser
 ental | tenmental
 enter | enters
@@ -1368,6 +1373,7 @@ hesis | esthesis
 hingle | chchingles
 hingo | methingo
 hoo-out | shoo-out
+hoodel | choodel
 hoot | hoott
 horse never | a watched dead horse never lives
 hreego bunder cake | er cake
@@ -1421,6 +1427,7 @@ kaboompault year | kaboompa
 Kalbitates | DeKalbitated
 kaspoot | spoot
 Katter | Kit Katter
+kill issue | krill issue
 king
 Kingitos | pringitos
 klahoma Massalted | ma Massalted
@@ -1456,6 +1463,7 @@ ma Massalted | assalted
 machings | CA-ching
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+mala | MAGA
 manderstatial | interstatial
 mannequinely | inely
 manner | mander
@@ -1507,6 +1515,7 @@ ocycle | Cycle
 of tens | tens of tens
 of-age | going-of-age
 ogdra effectic
+ogol | pogol
 ogpile | zoogpile
 oilale | pourtnoilale
 oking | food-looking
@@ -1643,6 +1652,7 @@ sBorgborg | orgborg
 scfila | tsscfila
 sconsignifia | signifia
 scravenge | scravenger
+scussian | 'scussin'
 se bush | dead horse bush
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
@@ -1660,6 +1670,7 @@ sion | hion
 sionaire | onaire
 skeawnce | askeawnce
 skill issue | quill issue
+small | desmall
 sobrescalient | sobrescalientes
 socrong | socrongles
 sound | sound-sounding
@@ -1686,6 +1697,7 @@ stund | stchewstund
 stunt double | publicity stunt double
 sturgequere | burgequere
 sure | sue
+syphus | Declisyphus
 t grillswitch | krillswitch
 t to compah | s to compah
 tabon | mastabon
@@ -1777,4 +1789,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1607|sneet", "r dip", "ingto ca", ["eakeep a leg"]] ---
+--- Seed: ["1608|inquory", "pple jeopardee", "kahft", ["encil in", "small", "ogol", "hoodel", "syphus", "beatle", "atter", "scussian", "kill issue", "mala"]] ---

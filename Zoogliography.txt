@@ -225,6 +225,7 @@ d horse always lanea
 ddle
 dead
 dead horse is aliverspi
+dead horse is cast
 Declism
 Delaware mouth Carolifi
 deliveringitos
@@ -767,6 +768,7 @@ er's thre
 erpall
 erperscresquoter
 es chloper
+es L.A.M.T
 esourge
 estichievertaling
 euvre onioniall
@@ -1197,6 +1199,7 @@ chlortem | post-perschlortem
 choost of the royal Wii | the royal Wii
 Chrishting | inchrishting
 chrowing taco | throwing taco
+chun | shun
 chusettaphilosophe | philosophe
 cifer | polief occifer
 cilk | calk
@@ -1235,6 +1238,7 @@ d procrastinating | procrast-inator
 D'Poba'Denucks | C. D'Poba'Denucks
 d-sounding | sound-sounding
 D. Pough | C. D. Pough
+Dakota Kentultimate | Kentultimate
 Dakota New Jersey Flori | jerse
 Dasher | dwasher
 dast | dasty
@@ -1312,6 +1316,7 @@ erbous | nerbous
 ering | duffering
 erior | serior
 erkey | aerkey
+ertangeroo | angeroo
 erthe | werthe
 es ce | eice
 esn't brealism | breal
@@ -1488,6 +1493,7 @@ nappapen out onestic | onest
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
 ncher | ucher
+nd teef | seef and teef
 ndeed | endeed
 neball | Rorctangle Coneball
 New Mexicontuer
@@ -1510,11 +1516,14 @@ nuinely | inely
 o Hong Shoo! | Xiao Hong Shoo!
 oach | coach
 obiography | biographe
+obs dozen | two robs dozen
 ocessor | word processor
 ocycle | Cycle
+of averbous | erbous
 of tens | tens of tens
 of-age | going-of-age
 ogdra effectic
+ogist | gist
 ogol | pogol
 ogpile | zoogpile
 oilale | pourtnoilale
@@ -1789,4 +1798,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1608|inquory", "pple jeopardee", "kahft", ["encil in", "small", "ogol", "hoodel", "syphus", "beatle", "atter", "scussian", "kill issue", "mala"]] ---
+--- Seed: ["1609|outside joke", "dead horse is cast", "es L.A.M.T", ["ertangeroo", "of averbous", "Dakota Kentultimate", "ogist", "obs dozen", "nd teef", "chun"]] ---

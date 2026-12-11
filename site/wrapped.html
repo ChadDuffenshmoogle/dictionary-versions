@@ -181,9 +181,11 @@ function cards(p) {
     if (s.top_letter) c.push(`<div class="kicker">Favorite first letter</div><div class="big">${esc(s.top_letter[0])}</div><div class="sub">started ${plural(s.top_letter[1], 'new word')}.</div>`);
     if (s.top_categories.length) c.push(`<div class="kicker">Top categories</div>${s.top_categories.map(([n, k], i) => `<div class="${i ? 'sub' : 'mid'}">${i + 1}. ${esc(n)} <span style="opacity:.8">(${k})</span></div>`).join('')}`);
   }
-  c.push(`<div class="kicker">Zoogliography</div><div class="mid">${plural(s.zoogs_added, 'zoog')} added</div><div class="mid">${s.zoogs_removed.toLocaleString()} de-zooged</div><div class="sub">${s.zoogs_removed ? 'Some zoogs finally found their meaning. 🦋' : 'The zoogs are still waiting.'}</div>`);
+  c.push(`<div class="kicker">Zoogliography</div><div class="mid">${plural(s.zoogs_added, 'zoog')} added</div><div class="mid">${s.zoogs_removed.toLocaleString()} de-zooged</div><div class="sub">${s.zoogs_removed ? 'Some zoogs finally found their meaning. 🦋' : 'The zoogs are still waiting.'}</div>` +
+    ((s.former_zoogs || []).length ? `<div class="sub" style="margin-top:10px">${plural(s.former_zoogs.length, 'former zoog')} got a definition:</div><div class="chips">${s.former_zoogs.map(wordLink).join('')}</div>` : ''));
   if (s.words) c.push(`<div class="kicker">Bookends</div><div class="sub">The first word of ${esc(p.label)} was</div><div class="mid">${wordLink(s.first_word)}</div><div class="sub" style="margin-top:14px">and the last was</div><div class="mid">${wordLink(s.last_word)}</div>`);
   c.push(`<div class="kicker">${esc(p.label)} in summary</div><div class="sub"><b>${plural(s.words, 'word')}</b> coined · <b>${s.size_end.toLocaleString()}</b> total` +
+    ((s.former_zoogs || []).length ? ` · former zoogs <b>${s.former_zoogs.length}</b>` : '') +
     (s.words ? ` · longest streak <b>${s.longest_streak.days}</b> · busiest day <b>${s.busiest_day.count}</b>` : '') + ` · zoogs <b>+${s.zoogs_added} / −${s.zoogs_removed}</b></div>` +
     (s.words ? `<div class="chips" style="max-height:45%;overflow:auto">${s.terms.map(wordLink).join('')}</div>` : '') +
     `<button class="shot" data-id="${esc(p.id)}">📋 Copy as image</button><span class="shot-msg"></span>`);

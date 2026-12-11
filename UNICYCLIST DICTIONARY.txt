@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1610 - December 10, 2026 03:14 PM CT
+UNICYCLIST DICTIONARY v1611 - December 10, 2026 09:48 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3401,6 +3401,8 @@ to take something with a grain of sand (expr.) - to consider a claim with reserv
 to whom of which of that (expr.) - 1. (*informal, chiefly Band Kid*) a denunciation of the absurd nature of the english language
 2. (derogatory) a statement implying the listener has a poor grasp of the english language; a statement decrying a percieved lack of intelligence, education, or erudition in the listener
 ---------------------------------------------
+
+to zamboni the ice (expr.) - to go out of one's way to avoid talking to someone new
 
 tobe (n.) - slang for a Toblerone
 

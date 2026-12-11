@@ -94,5 +94,6 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 - `scripts/generate_stats.py`: builds the site's stats, the PDF, and `site/wrapped.json` (using `scripts/wrapped.py`). **Each year, add NIU's new semester dates to `NIU_SEMESTERS` in `scripts/wrapped.py`.** `scripts/make_crossword.py`: makes the daily crossword.
 - `.github/workflows/dictionary-stats.yml`: rebuilds and publishes the site on every push to `main`, and runs the crossword once a day.
 - `Word_Dates.json`: the date and time each older word was first posted in Discord, found by the bot's admin-only `!scanhistory` command (it reads the whole channel history). Wrapped uses it for words added before Aug 2025. `Word_Dates_Review.json` lists words that were only mentioned, never posted as an entry, with their earliest mentions, for picking a date by hand.
+- `Missed_Entries.json`: made by the bot's admin-only `!findmissing`. It lists old Discord posts (before Sep 2025) that look like a word being defined, for words that are in neither the dictionary nor the Zoogliography, with the date (CT) and a link to each message.
 - `archive/`: old numbered versions from before the dictionary was a single file. Every change is also in the commit history.
 - The Discord bot's code is in the separate `dictionary-bot` repo.

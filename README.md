@@ -75,6 +75,8 @@ When someone coins a word that's in the Zoogliography, the bot removes it automa
 
 **Mini Crossword:** its button appears on the home page once at least one puzzle exists. The site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
 
+**Unicyclist Wrapped:** a recap of every finished month, year and NIU semester (Fall, Spring and Summer, using NIU's official class dates): how many words were coined, the busiest day, longest streak, longest word, top categories, zoogs and more. Watch it as tap-through **Story** slides or read it all on one **Page**. Each recap has its own link, and older ones are in the archive. A new one appears the day after a month, year or semester ends.
+
 **Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
 
 ## 6. How long until changes show up?
@@ -89,7 +91,7 @@ When someone coins a word that's in the Zoogliography, the bot removes it automa
 - `UNICYCLIST DICTIONARY.txt`: the dictionary. Line 1 is the version (v + word count). Entries are alphabetized ignoring punctuation (but not spaces), with a leading "the" moved to the end. The bot re-sorts the whole file every time a word is added or edited.
 - `Zoogliography.txt`: the zoogs, plus predicted and rejected words written by the stats script.
 - `site/`: the website. `categories.json` is the custom categories, `puzzle-rules.js` the hidden categories, `picks.json` Editor's Picks, `crosswords.json` the crossword archive.
-- `scripts/generate_stats.py`: builds the site's stats and the PDF. `scripts/make_crossword.py`: makes the daily crossword.
+- `scripts/generate_stats.py`: builds the site's stats, the PDF, and `site/wrapped.json` (using `scripts/wrapped.py`). **Each year, add NIU's new semester dates to `NIU_SEMESTERS` in `scripts/wrapped.py`.** `scripts/make_crossword.py`: makes the daily crossword.
 - `.github/workflows/dictionary-stats.yml`: rebuilds and publishes the site on every push to `main`, and runs the crossword once a day.
 - `archive/`: old numbered versions from before the dictionary was a single file. Every change is also in the commit history.
 - The Discord bot's code is in the separate `dictionary-bot` repo.

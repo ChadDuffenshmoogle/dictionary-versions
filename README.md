@@ -47,7 +47,7 @@ A **zoog** is a word someone thought of but hasn't defined. They're kept in the 
 | Save related zoogs together | `zoog: blorb / blorbington` |
 | Remove a zoog | `dezoog: blorbington` |
 
-When someone coins a word that's in the Zoogliography, the bot removes it automatically and posts a short "de-zooged!" message that disappears after a few seconds.
+When someone coins a word that's in the Zoogliography, the bot adds it to the **Former Zoogs** category on the wiki, removes it from the Zoogliography automatically and posts a short "de-zooged!" message that disappears after a few seconds.
 
 ## 4. Bot commands
 

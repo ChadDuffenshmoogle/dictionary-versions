@@ -64,17 +64,39 @@
   .page .card.wide { grid-column:1 / -1; }
   .page .card .big { font-size:3.4rem; }
 
-  .g0 { background:linear-gradient(150deg, #ff3d7f, #ff9a3d); }
-  .g1 { background:linear-gradient(150deg, #5b2cff, #00c2ff); }
-  .g2 { background:linear-gradient(150deg, #00a86b, #c6f432); color:#0b1a10; }
-  .g3 { background:linear-gradient(150deg, #ff5f1f, #ffd400); color:#1a0f00; }
-  .g4 { background:linear-gradient(150deg, #2b0a3d, #b5179e); }
-  .g5 { background:linear-gradient(150deg, #0f2027, #2c5364); }
-  .g6 { background:linear-gradient(150deg, #e0115f, #6a00f4); }
-  .g7 { background:linear-gradient(150deg, #134e5e, #71b280); }
-  .g2 a, .g3 a { color:inherit; }
-  .g2 .chips a, .g2 .chips span, .g3 .chips a, .g3 .chips span { background:rgba(0,0,0,0.14); color:inherit; }
-  .g2 .bars b, .g3 .bars b { background:currentColor; }
+  /* red / white / black theme. Dark cards (red or black) use white text; white cards use black text with red accents. */
+  .g0 { background:linear-gradient(150deg, #e10600, #8b0000); }
+  .g1 { background:linear-gradient(150deg, #000, #2a2a2a); }
+  .g2 { background:#fff; color:#000; box-shadow:inset 0 0 0 3px #000; }
+  .g3 { background:linear-gradient(150deg, #8b0000, #000); }
+  .g4 { background:linear-gradient(150deg, #000, #e10600); }
+  .g5 { background:#fff; color:#e10600; box-shadow:inset 0 0 0 3px #e10600; }
+  .g6 { background:#e10600; }
+  .g7 { background:#000; box-shadow:inset 0 0 0 3px #e10600; }
+  .g2 a, .g5 a { color:inherit; }
+  .g2 .chips a, .g2 .chips span, .g5 .chips a, .g5 .chips span { background:rgba(0,0,0,0.08); color:inherit; }
+  .g2 .bars b, .g5 .bars b { background:currentColor; }
+  .g2 .kicker { color:#e10600; opacity:1; }
+  .arch li a.g2, .arch li a.g5 { color:#000; }
+  .arch li a.g5 { color:#e10600; }
+
+  /* copy-as-image button on the summary card */
+  .shot { margin-top:12px; align-self:flex-start; position:relative; z-index:4; background:#fff; color:#000; border:2px solid #000; border-radius:999px; padding:8px 16px; font-weight:800; cursor:pointer; }
+  .g2 .shot, .g5 .shot { background:#000; color:#fff; }
+  .shot-msg { font-size:0.85rem; font-weight:700; }
+
+  /* hover preview of a word's definition (desktop only), same idea as Connections and Strands */
+  .pv { position:absolute; z-index:1000; display:none; width:320px; max-width:calc(100vw - 16px); overflow-wrap:anywhere;
+        background:#fff; color:#000; border:3px solid #e10600; border-radius:12px; padding:12px 14px; font-size:0.85rem; line-height:1.4;
+        box-shadow:0 6px 18px rgba(0,0,0,0.35); font-family:'Helvetica Neue', Arial, sans-serif; }
+  html[data-theme="dark"] .pv { background:#000; color:#fff; }
+  .pv::before { content:""; position:absolute; left:var(--arrow, 20px); width:10px; height:10px; background:inherit; transform:rotate(45deg); }
+  .pv.below::before { top:-8px; border-left:3px solid #e10600; border-top:3px solid #e10600; }
+  .pv.above::before { bottom:-8px; border-right:3px solid #e10600; border-bottom:3px solid #e10600; }
+  .pv-word { font-weight:900; font-size:1rem; }
+  .pv-pron, .pv-more { opacity:0.65; }
+  .pv-pos { display:inline-block; background:#e10600; color:#fff; border-radius:999px; padding:1px 8px; margin-top:6px; font-weight:800; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em; }
+  .pv ol { margin:2px 0 0; padding-left:20px; }
 </style>
 </head>
 <body>
@@ -108,6 +130,7 @@ async function init() {
 
 function route() {
   stopStory();
+  if (typeof hidePreview === 'function') hidePreview();
   const id = decodeURIComponent(location.hash.slice(1));
   const p = data.periods.find(x => x.id === id);
   p ? showPeriod(p) : showArchive();
@@ -158,7 +181,8 @@ function cards(p) {
   if (s.words) c.push(`<div class="kicker">Bookends</div><div class="sub">The first word of ${esc(p.label)} was</div><div class="mid">${wordLink(s.first_word)}</div><div class="sub" style="margin-top:14px">and the last was</div><div class="mid">${wordLink(s.last_word)}</div>`);
   c.push(`<div class="kicker">${esc(p.label)} in summary</div><div class="sub"><b>${plural(s.words, 'word')}</b> coined · <b>${s.size_end.toLocaleString()}</b> total` +
     (s.words ? ` · longest streak <b>${s.longest_streak.days}</b> · busiest day <b>${s.busiest_day.count}</b>` : '') + ` · zoogs <b>+${s.zoogs_added} / −${s.zoogs_removed}</b></div>` +
-    (s.words ? `<div class="chips" style="max-height:52%;overflow:auto">${s.terms.map(wordLink).join('')}</div>` : ''));
+    (s.words ? `<div class="chips" style="max-height:45%;overflow:auto">${s.terms.map(wordLink).join('')}</div>` : '') +
+    `<button class="shot" data-id="${esc(p.id)}">📋 Copy as image</button><span class="shot-msg"></span>`);
   return c;
 }
 
@@ -202,6 +226,11 @@ function showStory(p) {
   st.addEventListener('pointerup', () => { clearTimeout(holdTimer); if (holding) { holding = false; justHeld = true; pause(false); } });
   // Links inside a card should still work, so they sit above the tap zones.
   st.querySelectorAll('.card a').forEach(a => { a.style.position = 'relative'; a.style.zIndex = 4; });
+  // Pointing at a word (to read its hover card) pauses the story; moving off resumes it.
+  st.querySelectorAll('.card a').forEach(a => {
+    a.addEventListener('mouseenter', () => { st.classList.add('paused'); clearTimeout(storyTimer); });
+    a.addEventListener('mouseleave', () => { if (st.classList.contains('paused')) go(storyIdx); });
+  });
   storyKeys = e => {
     if (e.key === 'ArrowRight') go(storyIdx + 1);
     else if (e.key === 'ArrowLeft') go(storyIdx - 1);
@@ -232,6 +261,124 @@ function stopStory() {
   clearTimeout(storyTimer);
   if (storyKeys) document.removeEventListener('keydown', storyKeys);
   storyKeys = null;
+}
+
+// ---------- copy the summary as an image ----------
+// Draws a 1080 x 1350 summary picture on a canvas (red / white / black), then copies it to the clipboard.
+// If the browser can't copy images, it downloads the picture instead.
+function summaryImage(p) {
+  const s = p.stats, W = 1080, H = 1350;
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const g = cv.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#e10600'; g.fillRect(0, 0, W, 300);
+  g.fillStyle = '#fff'; g.fillRect(0, 300, W, 8);
+  const font = (w, px) => `${w} ${px}px "Helvetica Neue", Arial, sans-serif`;
+  const fit = (text, w, px, maxW) => { let size = px; g.font = font(w, size); while (g.measureText(text).width > maxW && size > 20) { size -= 2; g.font = font(w, size); } return size; };
+  g.fillStyle = '#fff'; g.textBaseline = 'alphabetic';
+  g.font = font(700, 34); g.fillText('UNICYCLIST WRAPPED', 70, 100);
+  fit(p.label, 900, 120, W - 140); g.fillText(p.label, 70, 240);
+  const rows = [['Words coined', s.words.toLocaleString()], ['Dictionary size', s.size_end.toLocaleString()]];
+  if (s.words) {
+    rows.push(['Busiest day', `${s.busiest_day.count} on ${fmtDate(s.busiest_day.date, { month: 'short', day: 'numeric' })}`]);
+    rows.push(['Longest streak', plural(s.longest_streak.days, 'day')]);
+    rows.push(['Favorite day', s.busiest_weekday.name]);
+    rows.push(['Longest word', s.longest_word.term]);
+    if (s.parts_of_speech.length) rows.push(['Top part of speech', s.parts_of_speech[0][0]]);
+    if (s.top_categories.length) rows.push(['Top category', s.top_categories[0][0]]);
+  }
+  rows.push(['Zoogs', `+${s.zoogs_added} / −${s.zoogs_removed} de-zooged`]);
+  let y = 390;
+  const step = Math.min(110, (H - 180 - y) / rows.length);
+  rows.forEach(([k, v], i) => {
+    g.fillStyle = '#e10600'; g.font = font(700, 30); g.fillText(k.toUpperCase(), 70, y + i * step);
+    g.fillStyle = '#fff'; fit(v, 900, 54, W - 140); g.fillText(v, 70, y + i * step + 58);
+  });
+  g.fillStyle = '#e10600'; g.fillRect(0, H - 90, W, 90);
+  g.fillStyle = '#fff'; g.font = font(700, 30);
+  g.fillText('chadduffenshmoogle.github.io/dictionary-versions', 70, H - 35);
+  return cv;
+}
+async function copyImage(btn) {
+  const p = data.periods.find(x => x.id === btn.dataset.id);
+  const msg = btn.nextElementSibling;
+  const blobPromise = new Promise(res => summaryImage(p).toBlob(res, 'image/png'));
+  try {
+    // Passing the promise (not the finished picture) keeps Safari happy, since it needs the copy to start right on the click.
+    await navigator.clipboard.write([new ClipboardItem({ 'image/png': blobPromise })]);
+    msg.textContent = ' Copied! Paste it anywhere.';
+  } catch (e) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(await blobPromise); a.download = `unicyclist-wrapped-${p.id}.png`; a.click();
+    msg.textContent = " Your browser can't copy images, so it downloaded instead.";
+  }
+}
+document.addEventListener('click', e => {
+  const btn = e.target.closest('.shot');
+  if (btn) { e.stopPropagation(); copyImage(btn); }
+}, true);
+
+// ---------- hover previews (desktop only) ----------
+// Hovering a word shows its definition in a small card, like Connections and Strands.
+// Definitions come from stats.json, loaded the first time a card is needed.
+let defs = null, pvEl = null, pvShowTimer = null, pvHideTimer = null, pvLink = null;
+async function loadDefs() {
+  if (defs) return defs;
+  try { defs = (await (await fetch('stats.json', { cache: 'no-store' })).json()).definitions_by_length_asc || []; } catch (e) { defs = []; }
+  return defs;
+}
+function previewHtml(e) {
+  const secs = e.senses && e.senses.length ? e.senses : [{ pos: e.pos, defs: [{ text: e.definition }] }];
+  let html = '<div><span class="pv-word">' + esc(e.term) + '</span>' + (e.pronunciation ? ' <span class="pv-pron">' + esc(e.pronunciation) + '</span>' : '') + '</div>';
+  let shown = 0;
+  const total = secs.reduce((n, sec) => n + sec.defs.length, 0);
+  for (const sec of secs) {
+    if (shown >= 3) break;
+    const d = sec.defs.slice(0, 3 - shown);
+    if (sec.pos && sec.pos !== '(no pos)') html += '<div class="pv-pos">' + esc(sec.pos) + '</div>';
+    html += '<ol>' + d.map(x => '<li>' + esc(x.text) + '</li>').join('') + '</ol>';
+    shown += d.length;
+  }
+  if (total > shown) html += '<div class="pv-more">…</div>';
+  return html;
+}
+function hidePreview() { clearTimeout(pvShowTimer); clearTimeout(pvHideTimer); if (pvEl) pvEl.style.display = 'none'; pvLink = null; }
+async function showPreview(a) {
+  const term = decodeURIComponent(a.getAttribute('href').split('#w=')[1] || '');
+  const e = (await loadDefs()).find(x => x.term === term);
+  if (!e || pvLink !== a) return;
+  if (!pvEl) {
+    pvEl = document.createElement('div');
+    pvEl.addEventListener('mouseenter', () => clearTimeout(pvHideTimer));
+    pvEl.addEventListener('mouseleave', () => { pvHideTimer = setTimeout(hidePreview, 250); });
+    document.body.appendChild(pvEl);
+  }
+  pvEl.innerHTML = previewHtml(e);
+  pvEl.className = 'pv'; pvEl.style.display = 'block';
+  const r = a.getBoundingClientRect(), w = pvEl.offsetWidth, h = pvEl.offsetHeight;
+  const left = Math.max(8, Math.min(r.left, window.innerWidth - w - 8));
+  const below = (window.innerHeight - r.bottom >= h + 16) || r.top < h + 16;
+  pvEl.className = 'pv ' + (below ? 'below' : 'above');
+  pvEl.style.left = (window.scrollX + left) + 'px';
+  pvEl.style.top = (window.scrollY + (below ? r.bottom + 10 : r.top - h - 10)) + 'px';
+  pvEl.style.setProperty('--arrow', Math.max(12, Math.min(r.left + r.width / 2 - left - 5, w - 24)) + 'px');
+}
+if (matchMedia('(hover: hover)').matches) {   // skipped on phones and tablets, which have no hover
+  document.addEventListener('mouseover', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href^="wiktionary.html#w="]');
+    if (!a) return;
+    clearTimeout(pvHideTimer);
+    if (a === pvLink) return;
+    clearTimeout(pvShowTimer);
+    pvLink = a;
+    pvShowTimer = setTimeout(() => showPreview(a), 350);   // short wait so passing over a word doesn't flash a card
+  });
+  document.addEventListener('mouseout', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href^="wiktionary.html#w="]');
+    if (!a) return;
+    clearTimeout(pvShowTimer);
+    pvHideTimer = setTimeout(hidePreview, 250);
+  });
 }
 
 $('themeBtn').onclick = () => {

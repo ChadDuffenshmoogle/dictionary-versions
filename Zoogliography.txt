@@ -225,6 +225,7 @@ Cyriling
 d horse always lanea
 ddle
 dead
+dead horse in your Patc
 dead horse is aliverspi
 dead horse is cast
 Declism
@@ -903,6 +904,7 @@ NahThruthemisien
 Napritianimaeo
 ne Flane
 nelpple
+ng wa rot
 nomprect
 Noom
 nt Patong ther
@@ -1126,6 +1128,7 @@ ainbow dash | rainbow dash
 aining | elf-sustaining
 aisingle Coneball | eyeangle Coneball
 ajusclism | malenmajusclism
+alancer | calander
 alcoholism | secondary alcoholism
 alcolant | alcolade
 alma pater at Fredder | ter at Fredder
@@ -1133,6 +1136,7 @@ amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
+andsLinkedinfluencers | linkedinfluencer
 andwich | dwich
 anes | ones
 angles | eyeangles
@@ -1354,6 +1358,7 @@ geese" | feese
 ggchesaus | croiseggchesaus
 gglegum | bugglegum
 ght from the chase | the chase
+gific | ific
 gler | fler
 goomba | Boomba
 goosh kaspoocy | spoocy
@@ -1470,6 +1475,7 @@ luncharade | rancharade
 ly with a gooberism | gooberism
 ma Massalted | assalted
 machings | CA-ching
+maekluzaphe | maekluzaphed
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
 mala | MAGA
@@ -1477,6 +1483,7 @@ manderstatial | interstatial
 mannequinely | inely
 manner | mander
 Massalted | assalted
+mbre | more
 mcrois | carnamcrois
 Mesies | Mesie
 messagespific | smessagespified
@@ -1623,6 +1630,7 @@ rating | choperating
 rby angry bush | ry bush
 rcovergize | overgize
 rdastinator | crastinator
+rdier | OneCardier
 re slung tacoyakish | tacoyaki
 reache | treache
 reak peace | wreak peace
@@ -1754,6 +1762,7 @@ ubrizzle | izzle
 ucher | brucher
 udley's Law | Thudley's Law
 uflect | manuflect
+ular | cular
 ullingmart | Celingmart
 umannealism | uncannealism
 umbis | shlumbis
@@ -1803,4 +1812,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1610|numbered", "tive dilemma", "an riscrushtilin app", ["r wer", "dplay"]] ---
+--- Seed: ["1611|to zamboni the ice", "dead horse in your Patc", "ng wa rot", ["mbre", "ular", "gific", "rdier", "maekluzaphe", "alancer", "andsLinkedinfluencers"]] ---

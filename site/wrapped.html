@@ -43,7 +43,7 @@
   @keyframes fill { to { width:100%; } }
   .story .tap { position:absolute; top:0; bottom:0; width:35%; z-index:2; cursor:pointer; }
   .story .tap.l { left:0; } .story .tap.r { right:0; width:65%; }
-  .card { position:absolute; inset:0; padding:46px 26px 26px; display:flex; flex-direction:column; justify-content:center; gap:10px; }
+  .card { color:#fff; position:absolute; inset:0; padding:46px 26px 26px; display:flex; flex-direction:column; justify-content:center; gap:10px; }
   .card .kicker { font-size:0.85rem; text-transform:uppercase; letter-spacing:0.12em; font-weight:700; opacity:0.85; }
   .card .big { font-size:clamp(3rem, 16vw, 5.2rem); font-weight:900; line-height:0.95; letter-spacing:-0.04em; overflow-wrap:anywhere; }
   .card .mid { font-size:clamp(1.6rem, 8vw, 2.4rem); font-weight:900; line-height:1.05; overflow-wrap:anywhere; }
@@ -60,25 +60,29 @@
 
   /* ---- page view ---- */
   .page { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
-  .page .card { position:relative; inset:auto; min-height:220px; border-radius:16px; color:#fff; padding:22px; justify-content:flex-start; }
+  .page .card { position:relative; inset:auto; min-height:220px; border-radius:16px; padding:22px; justify-content:flex-start; }
   .page .card.wide { grid-column:1 / -1; }
   .page .card .big { font-size:3.4rem; }
 
   /* red / white / black theme. Dark cards (red or black) use white text; white cards use black text with red accents. */
-  .g0 { background:linear-gradient(150deg, #e10600, #8b0000); }
+  .g0 { background:linear-gradient(150deg, #cc0000, #8b0000); }
   .g1 { background:linear-gradient(150deg, #000, #2a2a2a); }
-  .g2 { background:#fff; color:#000; box-shadow:inset 0 0 0 3px #000; }
+  .card.g2 { background:#fff; color:#000; box-shadow:inset 0 0 0 3px #000; }
   .g3 { background:linear-gradient(150deg, #8b0000, #000); }
-  .g4 { background:linear-gradient(150deg, #000, #e10600); }
-  .g5 { background:#fff; color:#e10600; box-shadow:inset 0 0 0 3px #e10600; }
-  .g6 { background:#e10600; }
-  .g7 { background:#000; box-shadow:inset 0 0 0 3px #e10600; }
+  .g4 { background:linear-gradient(150deg, #000, #cc0000); }
+  .card.g5 { background:#fff; color:#000; box-shadow:inset 0 0 0 3px #cc0000; }
+  .g6 { background:#cc0000; }
+  .g7 { background:#000; box-shadow:inset 0 0 0 3px #cc0000; }
   .g2 a, .g5 a { color:inherit; }
   .g2 .chips a, .g2 .chips span, .g5 .chips a, .g5 .chips span { background:rgba(0,0,0,0.08); color:inherit; }
   .g2 .bars b, .g5 .bars b { background:currentColor; }
-  .g2 .kicker { color:#e10600; opacity:1; }
+  .g2 .kicker, .g5 .kicker { color:#cc0000; opacity:1; }
+  /* the story's progress bars turn dark on the white cards so they stay visible */
+  .story.light .progress span { background:rgba(0,0,0,0.2); }
+  .story.light .progress span i { background:#000; }
   .arch li a.g2, .arch li a.g5 { color:#000; }
-  .arch li a.g5 { color:#e10600; }
+  .arch li a.g2 { background:#fff; box-shadow:inset 0 0 0 3px #000; }
+  .arch li a.g5 { background:#fff; box-shadow:inset 0 0 0 3px #cc0000; }
 
   /* copy-as-image button on the summary card */
   .shot { margin-top:12px; align-self:flex-start; position:relative; z-index:4; background:#fff; color:#000; border:2px solid #000; border-radius:999px; padding:8px 16px; font-weight:800; cursor:pointer; }
@@ -87,15 +91,15 @@
 
   /* hover preview of a word's definition (desktop only), same idea as Connections and Strands */
   .pv { position:absolute; z-index:1000; display:none; width:320px; max-width:calc(100vw - 16px); overflow-wrap:anywhere;
-        background:#fff; color:#000; border:3px solid #e10600; border-radius:12px; padding:12px 14px; font-size:0.85rem; line-height:1.4;
+        background:#fff; color:#000; border:3px solid #cc0000; border-radius:12px; padding:12px 14px; font-size:0.85rem; line-height:1.4;
         box-shadow:0 6px 18px rgba(0,0,0,0.35); font-family:'Helvetica Neue', Arial, sans-serif; }
   html[data-theme="dark"] .pv { background:#000; color:#fff; }
   .pv::before { content:""; position:absolute; left:var(--arrow, 20px); width:10px; height:10px; background:inherit; transform:rotate(45deg); }
-  .pv.below::before { top:-8px; border-left:3px solid #e10600; border-top:3px solid #e10600; }
-  .pv.above::before { bottom:-8px; border-right:3px solid #e10600; border-bottom:3px solid #e10600; }
+  .pv.below::before { top:-8px; border-left:3px solid #cc0000; border-top:3px solid #cc0000; }
+  .pv.above::before { bottom:-8px; border-right:3px solid #cc0000; border-bottom:3px solid #cc0000; }
   .pv-word { font-weight:900; font-size:1rem; }
   .pv-pron, .pv-more { opacity:0.65; }
-  .pv-pos { display:inline-block; background:#e10600; color:#fff; border-radius:999px; padding:1px 8px; margin-top:6px; font-weight:800; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em; }
+  .pv-pos { display:inline-block; background:#cc0000; color:#fff; border-radius:999px; padding:1px 8px; margin-top:6px; font-weight:800; text-transform:uppercase; font-size:0.7rem; letter-spacing:0.04em; }
   .pv ol { margin:2px 0 0; padding-left:20px; }
 </style>
 </head>
@@ -247,6 +251,7 @@ function go(i) {
   if (!st) return;
   st.classList.remove('paused');
   st.querySelectorAll('.card').forEach((el, k) => el.classList.toggle('now', k === i));
+  st.classList.toggle('light', i % 8 === 2 || i % 8 === 5);   // cards g2 and g5 are white
   st.querySelectorAll('.progress span').forEach((el, k) => {
     el.className = k < i ? 'done' : '';
     if (k === i) { void el.offsetWidth; el.className = i === storyCards.length - 1 ? 'done' : 'now'; }   // restarts the fill animation
@@ -271,7 +276,7 @@ function summaryImage(p) {
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
   const g = cv.getContext('2d');
   g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
-  g.fillStyle = '#e10600'; g.fillRect(0, 0, W, 300);
+  g.fillStyle = '#cc0000'; g.fillRect(0, 0, W, 300);
   g.fillStyle = '#fff'; g.fillRect(0, 300, W, 8);
   const font = (w, px) => `${w} ${px}px "Helvetica Neue", Arial, sans-serif`;
   const fit = (text, w, px, maxW) => { let size = px; g.font = font(w, size); while (g.measureText(text).width > maxW && size > 20) { size -= 2; g.font = font(w, size); } return size; };
@@ -291,10 +296,10 @@ function summaryImage(p) {
   let y = 390;
   const step = Math.min(110, (H - 180 - y) / rows.length);
   rows.forEach(([k, v], i) => {
-    g.fillStyle = '#e10600'; g.font = font(700, 30); g.fillText(k.toUpperCase(), 70, y + i * step);
+    g.fillStyle = '#cc0000'; g.font = font(700, 30); g.fillText(k.toUpperCase(), 70, y + i * step);
     g.fillStyle = '#fff'; fit(v, 900, 54, W - 140); g.fillText(v, 70, y + i * step + 58);
   });
-  g.fillStyle = '#e10600'; g.fillRect(0, H - 90, W, 90);
+  g.fillStyle = '#cc0000'; g.fillRect(0, H - 90, W, 90);
   g.fillStyle = '#fff'; g.font = font(700, 30);
   g.fillText('chadduffenshmoogle.github.io/dictionary-versions', 70, H - 35);
   return cv;

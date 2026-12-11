@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unicyclist Wrapped</title>
+<script>try { var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<style>
+  :root { --bg:#fff; --text:#121212; --muted:#666; --soft:#e2e2e2; --panel:#f5f5f5; --link:#0645ad; }
+  html[data-theme="dark"] { color-scheme:dark; --bg:#111; --text:#f2f2f2; --muted:#a0a0a0; --soft:#333; --panel:#1c1c1c; --link:#6ea8fe; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:'Helvetica Neue', Arial, sans-serif; }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  header { display:flex; align-items:center; gap:14px; padding:10px 18px; border-bottom:1px solid var(--soft); flex-wrap:wrap; }
+  header h1 { margin:0; font-size:1.4rem; font-weight:900; letter-spacing:-0.02em; }
+  header .links { margin-left:auto; display:flex; gap:14px; align-items:center; font-size:0.9rem; }
+  header button { background:none; border:none; color:var(--text); font-size:1.2rem; cursor:pointer; }
+  main { max-width:960px; margin:0 auto; padding:16px 14px 50px; }
+  .muted { color:var(--muted); }
+
+  /* ---- archive ---- */
+  .arch h2 { font-size:1.05rem; margin:22px 0 8px; }
+  .arch ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:8px; }
+  .arch li a { display:block; padding:14px 12px; border-radius:12px; color:#fff; font-weight:800; min-height:74px; position:relative; overflow:hidden; }
+  .arch li a small { display:block; font-weight:500; opacity:0.85; margin-top:4px; }
+  .arch li a:hover { text-decoration:none; filter:brightness(1.08); }
+
+  /* ---- shared toolbar ---- */
+  .bar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; }
+  .bar .title { font-weight:900; font-size:1.25rem; margin-right:auto; }
+  .bar button, .bar a.btn { padding:6px 12px; border:1px solid var(--soft); background:var(--panel); color:var(--text); border-radius:999px; cursor:pointer; font-size:0.85rem; }
+  .bar button.on { background:var(--text); color:var(--bg); }
+
+  /* ---- story view ---- */
+  .story { position:relative; width:min(100%, 420px); aspect-ratio:9/16; max-height:calc(100vh - 140px); margin:0 auto; border-radius:18px; overflow:hidden; color:#fff; user-select:none; }
+  .story .progress { position:absolute; top:10px; left:10px; right:10px; display:flex; gap:4px; z-index:3; }
+  .story .progress span { flex:1; height:3px; background:rgba(255,255,255,0.35); border-radius:2px; overflow:hidden; }
+  .story .progress span i { display:block; height:100%; width:0; background:#fff; }
+  .story .progress span.done i { width:100%; }
+  .story .progress span.now i { animation:fill var(--dur, 7s) linear forwards; }
+  .story.paused .progress span.now i { animation-play-state:paused; }
+  @keyframes fill { to { width:100%; } }
+  .story .tap { position:absolute; top:0; bottom:0; width:35%; z-index:2; cursor:pointer; }
+  .story .tap.l { left:0; } .story .tap.r { right:0; width:65%; }
+  .card { position:absolute; inset:0; padding:46px 26px 26px; display:flex; flex-direction:column; justify-content:center; gap:10px; }
+  .card .kicker { font-size:0.85rem; text-transform:uppercase; letter-spacing:0.12em; font-weight:700; opacity:0.85; }
+  .card .big { font-size:clamp(3rem, 16vw, 5.2rem); font-weight:900; line-height:0.95; letter-spacing:-0.04em; overflow-wrap:anywhere; }
+  .card .mid { font-size:clamp(1.6rem, 8vw, 2.4rem); font-weight:900; line-height:1.05; overflow-wrap:anywhere; }
+  .card .sub { font-size:1.05rem; line-height:1.4; opacity:0.95; }
+  .card .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .card .chips a, .card .chips span { background:rgba(255,255,255,0.18); color:#fff; padding:4px 10px; border-radius:999px; font-size:0.9rem; font-weight:600; }
+  .card .bars { display:flex; flex-direction:column; gap:6px; margin-top:6px; }
+  .card .bars div { display:flex; align-items:center; gap:8px; font-weight:700; }
+  .card .bars b { display:block; height:14px; background:#fff; border-radius:7px; }
+  .card a { color:#fff; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:3px; }
+  .story .card { opacity:0; transform:scale(0.98); transition:opacity .35s, transform .35s; pointer-events:none; }
+  .story .card.now { opacity:1; transform:none; pointer-events:auto; }
+  .hint { text-align:center; font-size:0.8rem; margin-top:8px; }
+
+  /* ---- page view ---- */
+  .page { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+  .page .card { position:relative; inset:auto; min-height:220px; border-radius:16px; color:#fff; padding:22px; justify-content:flex-start; }
+  .page .card.wide { grid-column:1 / -1; }
+  .page .card .big { font-size:3.4rem; }
+
+  .g0 { background:linear-gradient(150deg, #ff3d7f, #ff9a3d); }
+  .g1 { background:linear-gradient(150deg, #5b2cff, #00c2ff); }
+  .g2 { background:linear-gradient(150deg, #00a86b, #c6f432); color:#0b1a10; }
+  .g3 { background:linear-gradient(150deg, #ff5f1f, #ffd400); color:#1a0f00; }
+  .g4 { background:linear-gradient(150deg, #2b0a3d, #b5179e); }
+  .g5 { background:linear-gradient(150deg, #0f2027, #2c5364); }
+  .g6 { background:linear-gradient(150deg, #e0115f, #6a00f4); }
+  .g7 { background:linear-gradient(150deg, #134e5e, #71b280); }
+  .g2 a, .g3 a { color:inherit; }
+  .g2 .chips a, .g2 .chips span, .g3 .chips a, .g3 .chips span { background:rgba(0,0,0,0.14); color:inherit; }
+  .g2 .bars b, .g3 .bars b { background:currentColor; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Unicyclist Wrapped</h1>
+  <span class="links"><a href="index.html">Stats</a><a href="wiktionary.html">Wiki</a><button id="themeBtn" title="Dark / light" aria-label="Toggle dark mode">&#9680;</button></span>
+</header>
+<main id="main"><p class="muted">Loading…</p></main>
+
+<script>
+// FILE DEPENDENCIES:
+//  - wrapped.json   made by scripts/wrapped.py (called from generate_stats.py on every deploy). One entry per
+//                   finished month, year and NIU semester, newest first, each with a "stats" object.
+//  - Each Wrapped has its own link: wrapped.html#<id>, e.g. #month-2026-11, #fall-2026, #year-2025.
+//    With no id, the archive shows. The Story / Page choice is remembered in localStorage 'wrappedView'.
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const wordLink = t => `<a href="wiktionary.html#w=${encodeURIComponent(t)}">${esc(t)}</a>`;
+const fmtDate = (iso, opts) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', opts || { month: 'long', day: 'numeric', year: 'numeric' });
+const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
+const hourName = h => (h % 12 || 12) + (h < 12 ? ' AM' : ' PM');
+let data = null, view = 'story';
+try { view = localStorage.getItem('wrappedView') || 'story'; } catch (e) {}
+
+async function init() {
+  try { data = await (await fetch('wrapped.json?x=' + Date.now(), { cache: 'no-store' })).json(); } catch (e) { data = { periods: [] }; }
+  window.addEventListener('hashchange', route);
+  route();
+}
+
+function route() {
+  stopStory();
+  const id = decodeURIComponent(location.hash.slice(1));
+  const p = data.periods.find(x => x.id === id);
+  p ? showPeriod(p) : showArchive();
+  window.scrollTo(0, 0);
+}
+
+// ---------- archive ----------
+function showArchive() {
+  const groups = [['semester', 'NIU Semesters'], ['year', 'Years'], ['month', 'Months']];
+  let html = '<div class="arch"><p class="muted">Recaps of every finished month, year and NIU semester. A new one shows up the day after each one ends.</p>';
+  for (const [kind, title] of groups) {
+    const list = data.periods.filter(p => p.kind === kind);
+    if (!list.length) continue;
+    html += `<h2>${title}</h2><ul>` + list.map((p, i) => `<li><a href="#${p.id}" class="g${i % 8}">${esc(p.label)}<small>${plural(p.stats.words, 'word')}${p.partial_from ? ' · partial' : ''}</small></a></li>`).join('') + '</ul>';
+  }
+  if (!data.periods.length) html += '<p>No Wrapped yet.</p>';
+  $('main').innerHTML = html + '</div>';
+}
+
+// ---------- the cards for one period ----------
+function cards(p) {
+  const s = p.stats, c = [];
+  const range = `${fmtDate(p.partial_from || p.start, { month: 'short', day: 'numeric', year: 'numeric' })} – ${fmtDate(p.end, { month: 'short', day: 'numeric', year: 'numeric' })}`;
+  const kindWord = p.kind === 'semester' ? 'semester' : p.kind;
+  c.push(`<div class="kicker">Unicyclist Wrapped</div><div class="big">${esc(p.label)}</div><div class="sub">${range}${p.partial_from ? '<br>(word dates only go back to ' + fmtDate(p.partial_from) + ', so this one is partial)' : ''}</div>`);
+  if (!s.words) {
+    c.push(`<div class="kicker">Words coined</div><div class="big">0</div><div class="sub">The dictionary took a well-earned rest this ${kindWord}.</div>`);
+  } else {
+    const ch = s.change_vs_previous;
+    c.push(`<div class="kicker">This ${kindWord}, you coined</div><div class="big">${s.words.toLocaleString()}</div><div class="mid">${s.words === 1 ? 'word' : 'words'}</div>` +
+      (ch ? `<div class="sub">${ch.percent >= 0 ? '▲ ' + ch.percent + '% more' : '▼ ' + Math.abs(ch.percent) + '% fewer'} than ${esc(ch.label)}</div>` : ''));
+    c.push(`<div class="kicker">The dictionary grew</div><div class="mid">${s.size_start.toLocaleString()} → ${s.size_end.toLocaleString()}</div>` +
+      (s.milestones.length ? `<div class="sub">Milestones crossed:</div><div class="chips">${s.milestones.map(m => `<span>${m.toLocaleString()}th word</span>`).join('')}</div>` : `<div class="sub">${plural(s.active_days, 'day')} out of ${s.total_days} had at least one new word.</div>`));
+    c.push(`<div class="kicker">Busiest day</div><div class="mid">${fmtDate(s.busiest_day.date, { weekday: 'long', month: 'long', day: 'numeric' })}</div><div class="sub">${plural(s.busiest_day.count, 'word')} in one day:</div><div class="chips">${s.busiest_day.terms.slice(0, 10).map(wordLink).join('')}${s.busiest_day.terms.length > 10 ? `<span>+${s.busiest_day.terms.length - 10} more</span>` : ''}</div>`);
+    c.push(`<div class="kicker">Longest streak</div><div class="big">${s.longest_streak.days}</div><div class="mid">${s.longest_streak.days === 1 ? 'day' : 'days in a row'}</div><div class="sub">${s.longest_streak.days > 1 ? fmtDate(s.longest_streak.from, { month: 'short', day: 'numeric' }) + ' – ' + fmtDate(s.longest_streak.to, { month: 'short', day: 'numeric' }) : 'with a new word'}</div>`);
+    c.push(`<div class="kicker">When the coining happened</div><div class="mid">${s.busiest_weekday.name}s</div><div class="sub">were the busiest day of the week (${plural(s.busiest_weekday.count, 'word')}).</div><div class="mid">${hourName(s.busiest_hour.hour)}</div><div class="sub">was the busiest hour${s.busiest_hour.hour >= 22 || s.busiest_hour.hour < 5 ? '. Night owls. 🦉' : '.'}</div>`);
+    c.push(`<div class="kicker">Longest word</div><div class="mid">${wordLink(s.longest_word.term)}</div><div class="sub">${plural(s.longest_word.letters, 'letter')}</div>` +
+      (s.shortest_word.term !== s.longest_word.term ? `<div class="kicker" style="margin-top:18px">Shortest word</div><div class="mid">${wordLink(s.shortest_word.term)}</div><div class="sub">${plural(s.shortest_word.letters, 'letter')}</div>` : ''));
+    if (s.longest_definition) c.push(`<div class="kicker">Wordiest definition</div><div class="mid">${wordLink(s.longest_definition.term)}</div><div class="sub">took ${plural(s.longest_definition.words, 'word')} to explain.</div>`);
+    if (s.parts_of_speech.length) {
+      const max = s.parts_of_speech[0][1];
+      c.push(`<div class="kicker">Parts of speech</div><div class="mid">Mostly ${esc(s.parts_of_speech[0][0])}</div><div class="bars">${s.parts_of_speech.map(([pos, n]) => `<div><span style="min-width:4.5em">${esc(pos)}</span><b style="width:${Math.max(6, n / max * 60)}%"></b>${n}</div>`).join('')}</div>`);
+    }
+    if (s.top_letter) c.push(`<div class="kicker">Favorite first letter</div><div class="big">${esc(s.top_letter[0])}</div><div class="sub">started ${plural(s.top_letter[1], 'new word')}.</div>`);
+    if (s.top_categories.length) c.push(`<div class="kicker">Top categories</div>${s.top_categories.map(([n, k], i) => `<div class="${i ? 'sub' : 'mid'}">${i + 1}. ${esc(n)} <span style="opacity:.8">(${k})</span></div>`).join('')}`);
+  }
+  c.push(`<div class="kicker">Zoogliography</div><div class="mid">${plural(s.zoogs_added, 'zoog')} added</div><div class="mid">${s.zoogs_removed.toLocaleString()} de-zooged</div><div class="sub">${s.zoogs_removed ? 'Some zoogs finally found their meaning. 🦋' : 'The zoogs are still waiting.'}</div>`);
+  if (s.words) c.push(`<div class="kicker">Bookends</div><div class="sub">The first word of ${esc(p.label)} was</div><div class="mid">${wordLink(s.first_word)}</div><div class="sub" style="margin-top:14px">and the last was</div><div class="mid">${wordLink(s.last_word)}</div>`);
+  c.push(`<div class="kicker">${esc(p.label)} in summary</div><div class="sub"><b>${plural(s.words, 'word')}</b> coined · <b>${s.size_end.toLocaleString()}</b> total` +
+    (s.words ? ` · longest streak <b>${s.longest_streak.days}</b> · busiest day <b>${s.busiest_day.count}</b>` : '') + ` · zoogs <b>+${s.zoogs_added} / −${s.zoogs_removed}</b></div>` +
+    (s.words ? `<div class="chips" style="max-height:52%;overflow:auto">${s.terms.map(wordLink).join('')}</div>` : ''));
+  return c;
+}
+
+// ---------- one period ----------
+function showPeriod(p) {
+  const same = data.periods.filter(x => x.kind === p.kind);   // newest first
+  const i = same.indexOf(p), newer = same[i - 1], older = same[i + 1];
+  $('main').innerHTML = `<div class="bar"><span class="title">${esc(p.label)}</span>
+      <button id="vStory" class="${view === 'story' ? 'on' : ''}">Story</button><button id="vPage" class="${view === 'page' ? 'on' : ''}">Page</button>
+      ${older ? `<a class="btn" href="#${older.id}">← ${esc(older.label)}</a>` : ''}${newer ? `<a class="btn" href="#${newer.id}">${esc(newer.label)} →</a>` : ''}
+      <a class="btn" href="#">All Wrapped</a></div><div id="body"></div>`;
+  $('vStory').onclick = () => setView('story', p);
+  $('vPage').onclick = () => setView('page', p);
+  view === 'story' ? showStory(p) : showPage(p);
+}
+function setView(v, p) { view = v; try { localStorage.setItem('wrappedView', v); } catch (e) {} showPeriod(p); }
+
+function showPage(p) {
+  const c = cards(p);
+  $('body').innerHTML = '<div class="page">' + c.map((h, i) => `<div class="card g${i % 8} ${i === 0 || i === c.length - 1 ? 'wide' : ''}">${h}</div>`).join('') + '</div>';
+}
+
+// ---------- story view: tap right / → for next, tap left / ← for back, hold or Space to pause ----------
+let storyTimer = null, storyIdx = 0, storyCards = [], storyKeys = null;
+const STORY_MS = 7000;
+function showStory(p) {
+  storyCards = cards(p); storyIdx = 0;
+  $('body').innerHTML = `<div class="story" id="story" style="--dur:${STORY_MS}ms"><div class="progress">${storyCards.map(() => '<span><i></i></span>').join('')}</div>
+    ${storyCards.map((h, i) => `<div class="card g${i % 8}">${h}</div>`).join('')}
+    <div class="tap l" id="tapL"></div><div class="tap r" id="tapR"></div></div>
+    <div class="hint muted">Tap the right side or press → for next, left side or ← for back. Hold or press Space to pause.</div>`;
+  const st = $('story');
+  // A tap right after a long press (pause) shouldn't also skip a card.
+  let justHeld = false;
+  $('tapL').onclick = () => { if (justHeld) { justHeld = false; return; } go(storyIdx - 1); };
+  $('tapR').onclick = () => { if (justHeld) { justHeld = false; return; } go(storyIdx + 1); };
+  // Holding a finger or the mouse down pauses, like other story viewers. Letting go restarts the card's timer.
+  const pause = on => { if (on) { st.classList.add('paused'); clearTimeout(storyTimer); } else go(storyIdx); };
+  let holdTimer = null, holding = false;
+  st.addEventListener('pointerdown', () => { holdTimer = setTimeout(() => { holding = true; pause(true); }, 250); });
+  st.addEventListener('pointerup', () => { clearTimeout(holdTimer); if (holding) { holding = false; justHeld = true; pause(false); } });
+  // Links inside a card should still work, so they sit above the tap zones.
+  st.querySelectorAll('.card a').forEach(a => { a.style.position = 'relative'; a.style.zIndex = 4; });
+  storyKeys = e => {
+    if (e.key === 'ArrowRight') go(storyIdx + 1);
+    else if (e.key === 'ArrowLeft') go(storyIdx - 1);
+    else if (e.key === ' ') { e.preventDefault(); pause(!st.classList.contains('paused')); }
+  };
+  document.addEventListener('keydown', storyKeys);
+  go(0);
+}
+function go(i) {
+  if (i < 0) i = 0;
+  if (i >= storyCards.length) { clearTimeout(storyTimer); return; }   // stays on the summary card at the end
+  storyIdx = i;
+  const st = $('story');
+  if (!st) return;
+  st.classList.remove('paused');
+  st.querySelectorAll('.card').forEach((el, k) => el.classList.toggle('now', k === i));
+  st.querySelectorAll('.progress span').forEach((el, k) => {
+    el.className = k < i ? 'done' : '';
+    if (k === i) { void el.offsetWidth; el.className = i === storyCards.length - 1 ? 'done' : 'now'; }   // restarts the fill animation
+  });
+  schedule();
+}
+function schedule() {
+  clearTimeout(storyTimer);
+  if (storyIdx < storyCards.length - 1) storyTimer = setTimeout(() => go(storyIdx + 1), STORY_MS);
+}
+function stopStory() {
+  clearTimeout(storyTimer);
+  if (storyKeys) document.removeEventListener('keydown', storyKeys);
+  storyKeys = null;
+}
+
+$('themeBtn').onclick = () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch (e) {}
+};
+init();
+</script>
+</body>
+</html>

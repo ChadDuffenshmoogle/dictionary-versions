@@ -1110,7 +1110,8 @@ def main():
     # Greedy on purpose: the term is everything up to the LAST quote on the
     # line, so terms with apostrophes (like "ain't") are not cut short.
     add_re = re.compile(r"with new term '(.+)'")
-    rename_re = re.compile(r"renamed '(.+)' to '(.+)'")  # written by the bot when a word is edited
+    # written by the bot when a word is edited ("renamed"), or "rename" in older commits
+    rename_re = re.compile(r"renamed? '(.+)' to '(.+)'")
     adds = []
     renames = []  # (timestamp, old term, new term)
     for c in commits:
@@ -1160,6 +1161,32 @@ def main():
         # entries written as "a / b" are stored as separate terms
         parts = [p.strip() for p in re.split(r"\s+/\s+", t) if p.strip()]
         return len(parts) > 1 and all(p in current_terms for p in parts)
+
+    # An add's word may be written a little differently from the entry today ("intershoob/ interdoob",
+    # double spaces, or just one spelling of what is now "cycsmith / unicyclinguist"). Map it to the
+    # entry's current name so it keeps its date and isn't counted as a different word.
+    def _norm(t):
+        return re.sub(r"\s*/\s*", " / ", re.sub(r"\s+", " ", t.strip().lower()))
+    name_of, part_of = {}, {}
+    for r in raw_rows:
+        if r["primary"]:
+            name_of.setdefault(_norm(r["term"]), r["term"])
+            for part in _norm(r["term"]).split(" / "):
+                part_of.setdefault(part, r["term"])
+
+    def current_name(term):
+        n = _norm(term)
+        if n in name_of:
+            return name_of[n]
+        for part in n.split(" / "):
+            if part in part_of:
+                return part_of[part]
+        return None
+
+    for a in adds:
+        name = current_name(a["term"])
+        if name:
+            a["term"] = name
 
     kept, dropped, seen = [], [], set()
     for a in adds:  # newest first, so a re-added word counts once, at its newest add

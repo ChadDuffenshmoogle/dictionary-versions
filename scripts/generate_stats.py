@@ -27,7 +27,7 @@ import random
 import re
 import sys
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import requests
@@ -1199,13 +1199,28 @@ def main():
     if dropped:
         print(f"Ignored {len(dropped)} added word(s) no longer in the dictionary: {dropped}")
 
-    additions_by_day_all = Counter(a["date"] for a in kept)  # used for cumulative growth
-    additions_by_day = Counter(a["date"] for a in kept if a["date"] > BASELINE_DATE)
+    # --- Every dated word, for the time-based charts ---
+    # Words added after BASELINE_DATE are dated by their commit. Older words get their date from
+    # Word_Dates.json (found in the Discord channel by the bot's !scanhistory, or entered by hand).
+    word_dates = {}
+    dates_path = os.path.join(os.path.dirname(__file__), "..", "Word_Dates.json")
+    if os.path.exists(dates_path):
+        with open(dates_path, encoding="utf-8") as f:
+            word_dates = json.load(f).get("words", {})
+    dated_all = [a for a in kept if a["date"] > BASELINE_DATE]
+    have = {a["term"].strip().lower() for a in dated_all}
+    current_primary = {r["term"].strip().lower() for r in raw_rows if r["primary"]}
+    for term, info in word_dates.items():
+        if info.get("timestamp") and term.strip().lower() not in have and term.strip().lower() in current_primary:
+            dated_all.append({"date": to_central_date(info["timestamp"]), "term": term, "timestamp": info["timestamp"]})
+            have.add(term.strip().lower())
+    dated_all.sort(key=lambda a: a["timestamp"])   # oldest first
+    chart_start = dated_all[0]["date"] if dated_all else BASELINE_DATE
+
+    additions_by_day_all = Counter(a["date"] for a in dated_all)  # used for cumulative growth
+    additions_by_day = additions_by_day_all
     # oldest first, so "last N words" on the page really are the newest N
-    added_terms_timeline = [
-        {"date": a["date"], "term": a["term"]}
-        for a in reversed(kept) if a["date"] > BASELINE_DATE
-    ]
+    added_terms_timeline = [{"date": a["date"], "term": a["term"]} for a in dated_all]
     latest_word_term = kept[0]["term"] if kept else None
     latest_word_timestamp = to_central_datetime_str(kept[0]["timestamp"]) if kept else None
     additions_series = [
@@ -1253,16 +1268,13 @@ def main():
     # --- Cumulative growth series, anchored to the real current total ---
     # (see the long note in git history: the baseline is solved backward
     # from today's real total so the chart always ends on Total Entries)
-    additions_since_baseline = sum(
-        n for d, n in additions_by_day_all.items() if d > BASELINE_DATE
-    )
-    effective_baseline = total_entries - additions_since_baseline
+    # The chart starts the day before the first dated word, with the words that have no date at all.
+    effective_baseline = total_entries - sum(additions_by_day_all.values())
+    start_day = (datetime.fromisoformat(chart_start) - timedelta(days=1)).strftime("%Y-%m-%d")
 
     running_total = effective_baseline
-    cumulative_series = [{"date": BASELINE_DATE, "total": effective_baseline}]
+    cumulative_series = [{"date": start_day, "total": effective_baseline}]
     for d, n in sorted(additions_by_day_all.items()):
-        if d <= BASELINE_DATE:
-            continue
         running_total += n
         cumulative_series.append({"date": d, "total": running_total})
 
@@ -1369,11 +1381,6 @@ def main():
         cats_path = os.path.join(os.path.dirname(__file__), "..", "site", "categories.json")
         with open(cats_path, encoding="utf-8") as f:
             categories = json.load(f).get("categories", [])
-        word_dates = {}
-        dates_path = os.path.join(os.path.dirname(__file__), "..", "Word_Dates.json")   # made by the bot's !scanhistory
-        if os.path.exists(dates_path):
-            with open(dates_path, encoding="utf-8") as f:
-                word_dates = json.load(f).get("words", {})
         wrapped = build_wrapped(kept, raw_rows, commits, total_entries, BASELINE_DATE, categories,
                                 lambda ts: datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(CENTRAL),
                                 word_dates)

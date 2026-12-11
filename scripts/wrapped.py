@@ -4,8 +4,10 @@ generate_stats.py calls build_wrapped() on every run, so all past periods are al
 the full commit history (that's how older months got their Wrapped retroactively), and a new period
 appears the day after it ends. Periods that haven't ended yet are left out.
 
-Word dates only exist from BASELINE_DATE on (everything before that was added in bulk), so the
-first month, semester and year are partial and say so.
+Word dates come from two places: the commit history (every word added after BASELINE_DATE), and
+Word_Dates.json, made by the bot's !scanhistory command from the Discord channel's message history
+(for older words). Words with no date from either count as "already there" before the first dated day,
+and the first month, semester and year after that day are marked partial.
 
 NIU semester dates come from NIU's official undergraduate academic calendar (full-semester dates,
 first day of classes through the last day of finals). ADD NEW SEMESTERS HERE each year once NIU
@@ -80,24 +82,35 @@ def _letters(term):
     return len(re.sub(r"[^A-Za-z]", "", term))
 
 
-def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categories, to_central):
+def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categories, to_central, word_dates=None):
     """adds: [{"date": "YYYY-MM-DD", "term": str, "timestamp": iso}] for words still in the dictionary.
     raw_rows: parsed entries (term, sections, etymology, primary).
     commits: GitHub commit list (for zoog adds and removals).
     categories: [{"name": ..., "words": [...]}] from site/categories.json.
-    to_central: turns a commit timestamp into a Central-time datetime."""
+    to_central: turns a commit timestamp into a Central-time datetime.
+    word_dates: {"term": {"timestamp": iso}} from Word_Dates.json, used for words added before the baseline."""
     today = datetime.now(to_central("2000-01-01T00:00:00Z").tzinfo).date()
-    first_day = _d(baseline_date) + timedelta(days=1)
     entry = {}
     for r in raw_rows:
         entry.setdefault(r["term"].strip().lower(), r)
 
-    dated = []
-    for a in adds:
+    dated, seen = [], set()
+    for a in adds:   # words added after the baseline: the commit date is exact
         if a["date"] > baseline_date:
             dt = to_central(a["timestamp"])
-            dated.append({"term": a["term"], "day": _d(a["date"]), "hour": dt.hour, "ts": a["timestamp"]})
+            dated.append({"term": a["term"], "day": dt.date(), "hour": dt.hour, "ts": a["timestamp"]})
+            seen.add(a["term"].strip().lower())
+    current = {r["term"].strip().lower() for r in raw_rows if r.get("primary")}
+    for term, info in (word_dates or {}).items():   # older words: dates found in the Discord channel
+        if term.strip().lower() in seen or term.strip().lower() not in current or not info.get("timestamp"):
+            continue
+        dt = to_central(info["timestamp"])
+        dated.append({"term": term, "day": dt.date(), "hour": dt.hour, "ts": info["timestamp"]})
+        seen.add(term.strip().lower())
     dated.sort(key=lambda a: a["ts"])
+    if not dated:
+        return {"generated": today.isoformat(), "periods": []}
+    first_day = dated[0]["day"]
     before_baseline = total_entries - len(dated)   # words that were already there when dates begin
 
     zoog_events = []

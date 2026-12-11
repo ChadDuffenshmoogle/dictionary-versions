@@ -152,7 +152,8 @@ def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categor
                 if first:
                     letters["#" if first.isdigit() else first] += 1
                 for name in cat_of.get(a["term"].lower(), []):
-                    cats[name] += 1
+                    if name != "Former Zoogs":   # shown on its own card instead
+                        cats[name] += 1
                 if not e:
                     continue
                 if e.get("etymology"):
@@ -182,6 +183,8 @@ def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categor
                 "top_categories": cats.most_common(3),
                 "with_etymology": with_ety,
                 "terms": [a["term"] for a in words],
+                # words coined this period that had been zoogs first (the "Former Zoogs" category)
+                "former_zoogs": [a["term"] for a in words if "Former Zoogs" in cat_of.get(a["term"].lower(), [])],
             })
         size_start = before_baseline + sum(1 for a in dated if a["day"] < start)
         size_end = size_start + len(words)

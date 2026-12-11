@@ -174,8 +174,7 @@
    "source": "review"
   },
   "bacturqchikchecrois": {
-   "timestamp": "2025-04-24T19:57:29.739000Z",
-   "message_id": "1365054061497290872",
+   "timestamp": "2025-04-24T20:09:00Z",
    "source": "review"
   },
   "Badoompts!": {
@@ -226,7 +225,8 @@
   "blasket": {
    "timestamp": "2024-04-19T12:02:39.655000Z",
    "message_id": "1230851055152271411",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "BMT / B.M.T.": {
    "timestamp": "2024-12-18T06:07:07.327000Z",
@@ -278,7 +278,8 @@
   "bugglegum": {
    "timestamp": "2024-06-01T05:03:34.502000Z",
    "message_id": "1246328266957127680",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "bunch'din": {
    "timestamp": "2024-11-04T03:58:01.535000Z",
@@ -680,7 +681,8 @@
   "dort": {
    "timestamp": "2024-04-17T14:12:16.850000Z",
    "message_id": "1230158899341168640",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "doversquiver": {
    "timestamp": "2024-10-07T02:54:23.259000Z",
@@ -897,8 +899,10 @@
    "message_id": "1296666631275024484"
   },
   "Forkton": {
-   "timestamp": "2024-06-22T15:07:54.295000Z",
-   "message_id": "1254090496729415771"
+   "timestamp": "2024-06-22T03:30:37Z",
+   "message_id": "1253915021381992518",
+   "defined": "2024-06-22T15:07:54Z",
+   "source": "review"
   },
   "Forktonite": {
    "timestamp": "2024-09-01T16:54:00.370000Z",
@@ -1537,8 +1541,7 @@
    "message_id": "1353135204587409519"
   },
   "Patterzone": {
-   "timestamp": "2024-09-01T17:00:51.517000Z",
-   "message_id": "1279848460916363317",
+   "timestamp": "2024-09-01T16:54:00Z",
    "source": "review"
   },
   "peanoot": {
@@ -1583,7 +1586,8 @@
   "perslappage": {
    "timestamp": "2024-10-07T02:54:36.758000Z",
    "message_id": "1292681459303186525",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-10-07T03:04:00Z"
   },
   "phoot": {
    "timestamp": "2025-01-19T19:22:38.348000Z",
@@ -1602,7 +1606,7 @@
    "message_id": "1381026452341919785"
   },
   "pogocycle": {
-   "timestamp": "2025-04-24T21:56:29.944000Z",
+   "timestamp": "2025-04-24T21:56:00Z",
    "message_id": "1365084009687679107",
    "source": "review"
   },
@@ -1802,9 +1806,10 @@
    "message_id": "1290118429524758580"
   },
   "shlumbis": {
-   "timestamp": "2024-08-27T03:47:13.534000Z",
-   "message_id": "1277836797292056629",
-   "source": "review"
+   "timestamp": "2024-08-04T21:45:50Z",
+   "message_id": "1269773319272661033",
+   "source": "review",
+   "defined": "2024-08-27T03:47:13Z"
   },
   "shlurp": {
    "timestamp": "2024-05-01T03:47:24.621000Z",
@@ -1902,7 +1907,8 @@
   "snix": {
    "timestamp": "2024-04-17T14:27:43.543000Z",
    "message_id": "1230162786173194240",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "snodem": {
    "timestamp": "2024-06-10T04:13:09.358000Z",
@@ -1912,7 +1918,8 @@
   "snork": {
    "timestamp": "2024-04-17T14:15:45.300000Z",
    "message_id": "1230159773643702415",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "somatosomatic": {
    "timestamp": "2025-05-18T21:03:03.918000Z",
@@ -1962,7 +1969,8 @@
   "spoot": {
    "timestamp": "2024-05-02T01:32:57.057000Z",
    "message_id": "1235403625703014482",
-   "source": "review"
+   "source": "review",
+   "defined": "2024-06-22T15:07:00Z"
   },
   "spose / s'pose": {
    "timestamp": "2024-09-01T16:54:01.542000Z",
@@ -2118,8 +2126,7 @@
    "message_id": "1356632218960924854"
   },
   "thneedy": {
-   "timestamp": "2024-09-05T00:59:13.796000Z",
-   "message_id": "1281056010597044358",
+   "timestamp": "2024-09-05T04:34:00Z",
    "source": "review"
   },
   "thum": {
@@ -2349,12 +2356,13 @@
   "zoog": {
    "timestamp": "2025-02-05T04:26:57.665000Z",
    "message_id": "1336553631289311232",
-   "source": "review"
+   "source": "review",
+   "defined": "2025-10-22T19:07:00Z"
   },
   "zoogliography": {
    "timestamp": "2025-10-22T19:07:01Z",
    "source": "review"
   }
  },
- "note": "Entries with \"source\": \"review\" were picked by hand from Word_Dates_Review.json. Re-running !scanhistory rebuilds this file and would drop them."
+ "note": "\"timestamp\" is when the word was coined (first posted). \"defined\" is set only for former zoogs: words posted without a definition that got one later. Entries with \"source\": \"review\" were picked by hand and are kept when the scan runs again."
 }

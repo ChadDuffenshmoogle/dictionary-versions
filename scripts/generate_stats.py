@@ -1335,6 +1335,21 @@ def main():
     with open(out_path, "w") as f:
         json.dump(stats, f, indent=2)
 
+    # Wrapped recaps for every finished month, year and NIU semester (see scripts/wrapped.py).
+    # A failure here must never stop the stats from being built.
+    try:
+        from wrapped import build_wrapped
+        cats_path = os.path.join(os.path.dirname(__file__), "..", "site", "categories.json")
+        with open(cats_path, encoding="utf-8") as f:
+            categories = json.load(f).get("categories", [])
+        wrapped = build_wrapped(kept, raw_rows, commits, total_entries, BASELINE_DATE, categories,
+                                lambda ts: datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(CENTRAL))
+        with open(os.path.join(os.path.dirname(__file__), "..", "site", "wrapped.json"), "w", encoding="utf-8") as f:
+            json.dump(wrapped, f, ensure_ascii=False)
+        print(f"Wrapped: {len(wrapped['periods'])} periods")
+    except Exception as e:
+        print(f"Wrapped failed: {e}", file=sys.stderr)
+
     # A dense PDF of the whole dictionary, linked from the bottom of the stats page.
     # A failure here must never stop the stats from being built.
     try:

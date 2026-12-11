@@ -122,6 +122,18 @@ def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categor
         elif msg.startswith(("Remove from Zoogliography:", "De-zoog coined word:")):
             zoog_events.append(("removed", day))
 
+    former_zoog_day = {}
+    coined_day = {a["term"].strip().lower(): a["day"] for a in dated}
+    for c in categories:
+        if c["name"] != "Former Zoogs":
+            continue
+        for w in c.get("words", []):
+            info = next((v for k, v in (word_dates or {}).items() if k.lower() == w.lower()), {})
+            if info.get("defined"):
+                former_zoog_day[w] = to_central(info["defined"]).date()
+            elif w.strip().lower() in coined_day:
+                former_zoog_day[w] = coined_day[w.strip().lower()]
+
     cat_of = {}
     for c in categories:
         for w in c.get("words", []):
@@ -183,13 +195,15 @@ def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categor
                 "top_categories": cats.most_common(3),
                 "with_etymology": with_ety,
                 "terms": [a["term"] for a in words],
-                # words coined this period that had been zoogs first (the "Former Zoogs" category)
-                "former_zoogs": [a["term"] for a in words if "Former Zoogs" in cat_of.get(a["term"].lower(), [])],
+
             })
         size_start = before_baseline + sum(1 for a in dated if a["day"] < start)
         size_end = size_start + len(words)
         stats["size_start"], stats["size_end"] = size_start, size_end
         stats["milestones"] = [m for m in range(100, size_end + 1, 100) if m > size_start]
+        # former zoogs that got their definition this period (by their "defined" date when known,
+        # otherwise the date they were added to the dictionary)
+        stats["former_zoogs"] = [t for t, d in former_zoog_day.items() if start <= d <= end]
         stats["zoogs_added"] = sum(1 for kind, d in zoog_events if kind == "added" and start <= d <= end)
         stats["zoogs_removed"] = sum(1 for kind, d in zoog_events if kind == "removed" and start <= d <= end)
         prev = by_kind_prev.get(p["kind"])

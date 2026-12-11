@@ -1342,8 +1342,14 @@ def main():
         cats_path = os.path.join(os.path.dirname(__file__), "..", "site", "categories.json")
         with open(cats_path, encoding="utf-8") as f:
             categories = json.load(f).get("categories", [])
+        word_dates = {}
+        dates_path = os.path.join(os.path.dirname(__file__), "..", "Word_Dates.json")   # made by the bot's !scanhistory
+        if os.path.exists(dates_path):
+            with open(dates_path, encoding="utf-8") as f:
+                word_dates = json.load(f).get("words", {})
         wrapped = build_wrapped(kept, raw_rows, commits, total_entries, BASELINE_DATE, categories,
-                                lambda ts: datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(CENTRAL))
+                                lambda ts: datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(CENTRAL),
+                                word_dates)
         with open(os.path.join(os.path.dirname(__file__), "..", "site", "wrapped.json"), "w", encoding="utf-8") as f:
             json.dump(wrapped, f, ensure_ascii=False)
         print(f"Wrapped: {len(wrapped['periods'])} periods")

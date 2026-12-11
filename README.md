@@ -75,7 +75,7 @@ When someone coins a word that's in the Zoogliography, the bot removes it automa
 
 **Mini Crossword:** its button appears on the home page once at least one puzzle exists. The site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
 
-**Unicyclist Wrapped:** a recap of every finished month, year and NIU semester (Fall, Spring and Summer, using NIU's official class dates): how many words were coined, the busiest day, longest streak, longest word, top categories, zoogs and more. Watch it as tap-through **Story** slides or read it all on one **Page**. Each recap has its own link, and older ones are in the archive. A new one appears the day after a month, year or semester ends.
+**Unicyclist Wrapped:** a recap of every finished month, year and NIU semester (Fall, Spring and Summer, using NIU's official class dates): how many words were coined, the busiest day, longest streak, longest word, top categories, zoogs and more. Watch it as tap-through **Story** slides or read it all on one **Page**. The last card has a **Copy as image** button that copies a summary picture you can paste anywhere, and on a computer, hovering a word shows its definition. Each recap has its own link, and older ones are in the archive. A new one appears the day after a month, year or semester ends.
 
 **Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
 

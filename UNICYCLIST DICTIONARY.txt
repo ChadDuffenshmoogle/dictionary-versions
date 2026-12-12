@@ -3414,7 +3414,7 @@ toikful (adj.) - thankful and full of turkey
 
 tombplace (n.) - synonym for cemetery or graveyard
 
-tonque-trainer (n.) - a tongue twister that is semantically and grammatically coherent, or even useful
+tongue-trainer (n.) - a tongue twister that is semantically and grammatically coherent, or even useful
 
 torrible (adj) - requiring raised voices in order to have even basic conversation, like a loud dance floor or an indoor stadium
 

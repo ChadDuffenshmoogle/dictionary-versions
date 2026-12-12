@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1616 - December 11, 2026 07:31 PM CT
+UNICYCLIST DICTIONARY v1617 - December 11, 2026 09:02 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2512,6 +2512,8 @@ phisticated (adj.) - 1. somewhat fancy
 ---------------------------------------------
 
 phonehead (n.) - person who is always looking at their phone with headphones on
+
+phonoborne (adj.) - a condition transmissible through sound, such as an earworm or Mulanea
 
 phoot (n.) - a derpy photo
 

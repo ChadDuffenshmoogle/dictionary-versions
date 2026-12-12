@@ -224,6 +224,7 @@
   /* "When Words Get Coined" heatmap: 7 weekday rows x 24 hour columns, darker = more words */
   .heatmap { display:grid; grid-template-columns:2.6em repeat(24, 1fr); gap:2px; font-size:0.7rem; color:var(--muted); }
   .heatmap .hm-cell { aspect-ratio:1; border-radius:3px; background:var(--panel); }
+  .heatmap .hm-cell[style*="background"] { cursor:pointer; }
   .heatmap .hm-day { display:flex; align-items:center; }
   .heatmap .hm-hour { text-align:center; }
   .heatmap.hours .hm-cell { aspect-ratio:auto; height:44px; display:flex; align-items:flex-end; justify-content:center;
@@ -1799,16 +1800,31 @@ async function main() {
   `).join('');
   const entryEls = Array.from(dictEntryList.children);
 
+  // The words coined on a weekday (0 = Monday, or "all") at an hour, from stats.coinage_terms.
+  function coinedTermSet(day, hour) {
+    const out = new Set();
+    const map = stats.coinage_terms || {};
+    for (let d = 0; d < 7; d++) {
+      if (day !== 'all' && +day !== d) continue;
+      (map[`${d},${hour}`] || []).forEach(t => out.add(t.toLowerCase()));
+    }
+    return out;
+  }
+
   function filterDict() {
     const raw = dictSearchInput.value.replace(/^\s+/, '').toLowerCase();
     const startsWithMatch = raw.match(/^startswith:\s*(.*)$/);
     const posMatch = raw.match(/^pos:\s*(.*)$/);
     const dateMatch = raw.match(/^date:\s*(.*)$/);
+    // coined:<weekday 0-6 or "all">,<hour 0-23> -- words coined at that time (from the heatmap)
+    const coinedMatch = raw.match(/^coined:(all|[0-6]),(\d{1,2})$/);
     const funMatch = raw.match(/^fun:\s*(.*)$/);
     const lengthMatch = raw.match(/^length:\s*(.*)$/);
     const usedMatch = raw.match(/^used:(characters|words):(entries|definitions|both):(.*)$/);
     const scrabbleMatch = raw.match(/^scrabble(legal|normalized|illegal|phrase|both):?\s*(.*)$/);
-    const q = startsWithMatch ? startsWithMatch[1]
+    const coinedTerms = coinedMatch ? coinedTermSet(coinedMatch[1], +coinedMatch[2]) : null;
+    const q = coinedMatch ? 'coined'
+            : startsWithMatch ? startsWithMatch[1]
             : posMatch ? posMatch[1]
             : dateMatch ? dateMatch[1]
             : funMatch ? funMatch[1]
@@ -1833,7 +1849,8 @@ async function main() {
       const def = e.definition.toLowerCase();
       const pos = (e.pos || '').toLowerCase() || '(no pos)';
       let match;
-      if (isScrabble) match = e.scrabble === scrabbleMatch[1] && (!q || term.includes(q));
+      if (coinedTerms) match = coinedTerms.has(term);
+      else if (isScrabble) match = e.scrabble === scrabbleMatch[1] && (!q || term.includes(q));
       else if (!q) match = true;
       else if (isUsed) {
         const inText = (text) => usedMatch[1] === 'characters'
@@ -1858,7 +1875,7 @@ async function main() {
       entryEls[i].style.display = match ? '' : 'none';
       if (match) {
         visible++;
-        const noHighlight = isPos || isDate || isLength || isScrabble || isFun;
+        const noHighlight = isPos || isDate || isLength || isScrabble || isFun || !!coinedTerms;
         const highlightTerm = isUsed ? usedMatch[2] !== 'definitions'
           : noHighlight ? false : (q && (isPrefix || searchScope !== 'definition'));
         const highlightDef = isUsed ? usedMatch[2] !== 'entries'
@@ -2660,8 +2677,8 @@ async function main() {
         const best = totals.indexOf(Math.max(...totals));
         box.className = 'heatmap hours';
         box.innerHTML = '<div></div>' + hourLabels() + '<div class="hm-day">All</div>' +
-          totals.map((n, h) => `<div class="hm-cell" style="${shade(n, max)}" title="${hourName(h)}: ${n} word${n === 1 ? '' : 's'}">${n || ''}</div>`).join('');
-        if (cap) cap.textContent = `Busiest hour: ${hourName(best)} (${totals[best]} words), all days added together. All times Central.`;
+          totals.map((n, h) => `<div class="hm-cell" data-q="coined:all,${h}" style="${shade(n, max)}" title="${hourName(h)}: ${n} word${n === 1 ? '' : 's'}">${n || ''}</div>`).join('');
+        if (cap) cap.textContent = `Busiest hour: ${hourName(best)} (${totals[best]} words), all days added together. All times Central. Click a square to see those words.`;
         return;
       }
       const max = Math.max(1, ...grid.flat());
@@ -2671,14 +2688,19 @@ async function main() {
         html += `<div class="hm-day">${days[d]}</div>`;
         row.forEach((n, h) => {
           if (n > best.n) best = { n, d, h };
-          html += `<div class="hm-cell" style="${shade(n, max)}" title="${fullDays[d]}, ${hourName(h)}: ${n} word${n === 1 ? '' : 's'}"></div>`;
+          html += `<div class="hm-cell" data-q="coined:${d},${h}" style="${shade(n, max)}" title="${fullDays[d]}, ${hourName(h)}: ${n} word${n === 1 ? '' : 's'}"></div>`;
         });
       });
       box.className = 'heatmap';
       box.innerHTML = html;
-      if (cap && best.n > 0) cap.textContent = `Busiest time: ${fullDays[best.d]}s at ${hourName(best.h)} (${best.n} words). All times Central. Hover a square for its count.`;
+      if (cap && best.n > 0) cap.textContent = `Busiest time: ${fullDays[best.d]}s at ${hourName(best.h)} (${best.n} words). All times Central. Hover a square for its count, click it to see those words.`;
     };
     if (modeSel) modeSel.onchange = draw;
+    // Clicking a square (with words in it) opens the search list with just those words.
+    box.onclick = (ev) => {
+      const cell = ev.target.closest('.hm-cell[data-q]');
+      if (cell && cell.style.background) openSearchModal(cell.dataset.q);
+    };
     draw();
   }
 

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1620 - December 12, 2026 12:25 PM CT
+UNICYCLIST DICTIONARY v1621 - December 12, 2026 12:37 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2191,6 +2191,11 @@ medianchor (n.) - an anchor that slows a boat or holds it in place with moderate
 medieuchre (n.) - a slow, unexceptional game of euchre
 
 medioke (n.) - mediocre karaoke
+
+---------------------------------------------
+medium kids (n.) - kids about the ages from 8-12 years old
+Etymology: my mom made it up lol
+---------------------------------------------
 
 mega-golf (n.) - golf but big, including 32 par-20 holes. Rocket-boosted drivers are allowed and ATVs substitute typical golf carts.
 

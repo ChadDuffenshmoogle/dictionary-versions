@@ -442,6 +442,7 @@ nkrs
 nlight Spending
 Norahmbus Quarto
 nostumous
+ntucky Illing bangs
 nvistatial L
 o whom of which manoem
 of tennis elbow
@@ -643,6 +644,7 @@ a deater
 a der thee trifiendyste
 a La Kathe in'
 ad friotterst Thung
+adricul
 aeoprowat call Retitup
 affeggche
 aforrood-les
@@ -1170,6 +1172,7 @@ aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
 ashingle | hingle
+asis | Sis
 at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
@@ -1359,6 +1362,7 @@ etter | enter
 euter | deuter
 ewa Lipa | Spewa Lipa
 ewnce | askewnce
+ewska | Skewska
 exicon | xicon
 f laughte | daughte
 f on | fo
@@ -1438,6 +1442,7 @@ incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
+innabeatle | beatle
 iogyundwasposeyeeptunde | spose
 ious | eous
 ip'n'dip | prescrip'n'dip
@@ -1479,6 +1484,7 @@ land Rhode Islands | Island
 larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
+le a dead horse | key dead horse
 leering | spleering
 leeringle Conner
 legster | legsterity
@@ -1489,6 +1495,7 @@ lism | lim
 list | gist
 lives | a watched dead horse never lives
 lize | rlize
+lmaxxing | axxing
 lnion | swellnions
 lobberstoner | clobberstone
 lomobile | allomobile
@@ -1861,4 +1868,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1617|earborne", "than ones", "unfunrecre catble", ["nehead", "mbillness", "beat Americationary", "an Joe", "Dobo", "l cunnelism", "nepping tacoyaki", "ning artile", "sh teeth", "ious", "pose", "raven", "quine", "shmapcornes", "kincomedioke", "wallington", "pasta", "edy hears"]] ---
+--- Seed: ["1617|earborne / phonoborne", "ntucky Illing bangs", "adricul", ["ewska", "le a dead horse", "asis", "lmaxxing", "innabeatle"]] ---

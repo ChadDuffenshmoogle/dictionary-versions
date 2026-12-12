@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1613 - December 11, 2026 07:22 PM CT
+UNICYCLIST DICTIONARY v1614 - December 11, 2026 07:25 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1758,6 +1758,8 @@ hmork (inter.) - an expression of disgust or contempt
 hog maze (n.) - like a corn maze, but made of an ever-shifting mass of live hogs instead of corn. good luck getting out of this one!
 
 hoghouse (n.) - a domicile for swine, often constructed with various planks, stone slabs, wooden squares and triangles, blocks of glass, little boulders, and idyllic, artisanal TNT crates.
+
+hoink (ono.) - goose and pig sound as one
 
 holgunx / holgunck (n.) - a creature with a leg of fowl, two duck wings, claws of a bat, and no other external organs
 

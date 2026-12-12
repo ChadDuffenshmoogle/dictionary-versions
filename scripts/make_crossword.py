@@ -7,7 +7,10 @@ How it works, in plain words:
      of both an across word and a down word, like a real newspaper mini.
   3. It keeps trying random grids until time runs out. The dictionary has few short words, so
      on many days nothing fits, and then there is simply no puzzle for that day.
-  4. If a puzzle was made, it is added to the archive under today's date (Central time).
+  4. Words added to the dictionary since the last run are tried FIRST (in every slot of the right
+     length, and grid sizes that can hold them go first). The archive remembers which answers
+     existed at the last run ("seen_answers"), so "new" means new since then.
+  5. If a puzzle was made, it is added to the archive under today's date (Central time).
      If today already has a puzzle, nothing changes, so running this many times a day is safe.
 
 The archive is saved locally (so this deploy includes it) and, when ZOOG_WRITE_TOKEN is set,
@@ -132,7 +135,7 @@ def random_pattern(n, rand):
     return cells
 
 
-def fill_classic(cells, words_by_len, rand, deadline):
+def fill_classic(cells, words_by_len, rand, deadline, new_words=frozenset()):
     """Fills the open squares with dictionary words so every across and down word is real.
 
     It always works on the word slot with the fewest possible answers first, and backs up
@@ -164,6 +167,7 @@ def fill_classic(cells, words_by_len, rand, deadline):
             if best_options is None or len(options) < len(best_options):
                 best, best_options = slot, options
         rand.shuffle(best_options)
+        best_options.sort(key=lambda w: w not in new_words)   # newly added words first, the rest stay shuffled
         for word in best_options[:60]:
             saved = [grid[r][c] for r, c in best[1]]
             for (r, c), ch in zip(best[1], word):
@@ -182,12 +186,14 @@ def fill_classic(cells, words_by_len, rand, deadline):
     return grid if solve() else None
 
 
-def try_classic(words, rand, deadline):
+def try_classic(words, rand, deadline, new_words=frozenset()):
     words_by_len = {}
     for w in words:
         words_by_len.setdefault(len(w), []).append(w)
     sizes = CLASSIC_SIZES[:]
     rand.shuffle(sizes)
+    new_lengths = {len(w) for w in new_words}
+    sizes.sort(key=lambda n: not any(L <= n for L in new_lengths))   # sizes that can fit a new word first
     while time.time() < deadline:
         for n in sizes:
             pattern = None
@@ -197,7 +203,7 @@ def try_classic(words, rand, deadline):
                     break
             if not pattern:
                 continue
-            grid = fill_classic(pattern, words_by_len, rand, min(deadline, time.time() + 3))
+            grid = fill_classic(pattern, words_by_len, rand, min(deadline, time.time() + 3), new_words)
             if grid:
                 return grid
             if time.time() > deadline:
@@ -236,12 +242,12 @@ def number_grid(grid, words):
     return across, down
 
 
-def save_to_repo(text, sha, day):
+def save_to_repo(text, sha, day, message=None):
     token = os.environ.get("ZOOG_WRITE_TOKEN")
     if not token:
         print("No ZOOG_WRITE_TOKEN, so the archive was only saved for this deploy.")
         return
-    body = {"message": f"Add mini crossword for {day} [skip ci]",
+    body = {"message": f"{message or 'Add mini crossword'} for {day} [skip ci]",
             "content": base64.b64encode(text.encode("utf-8")).decode("ascii"), "branch": BRANCH}
     if sha:
         body["sha"] = sha
@@ -269,23 +275,32 @@ def load_repo_archive():
 def main():
     day = datetime.now(CENTRAL).strftime("%Y-%m-%d")
     archive, sha = load_repo_archive()
-    if any(p["id"] == day for p in archive["puzzles"]):
-        print(f"{day} already has a puzzle.")
-        write_local(archive)
-        return
-
     with open(STATS_PATH, encoding="utf-8") as f:
         words = build_word_list(json.load(f))
+    seen_before = set(archive.get("seen_answers", []))
+    new_words = frozenset(w for w in words if w not in seen_before) if seen_before else frozenset()
+    archive["seen_answers"] = sorted(words)          # next run counts words after this one as new
+    list_changed = set(words) != seen_before
+    if any(p["id"] == day for p in archive["puzzles"]):
+        print(f"{day} already has a puzzle.")
+        text = write_local(archive)
+        if list_changed:
+            save_to_repo(text, sha, day, "Update crossword word memory")
+        return
+    if new_words:
+        print("New since last run, tried first:", ", ".join(sorted(new_words)))
     used_before = {e["answer"] for p in archive["puzzles"][-30:] for e in p["across"] + p["down"]}
     fresh = {w: v for w, v in words.items() if w not in used_before}   # avoid repeating recent answers
     rand = random.Random(day)
     start = time.time()
 
-    style, grid = "classic", try_classic(list(fresh), rand, start + TIME_BUDGET_SECONDS)
+    style, grid = "classic", try_classic(list(fresh), rand, start + TIME_BUDGET_SECONDS, new_words)
     numbered = number_grid(grid, words) if grid else None
     if not numbered:
         print(f"Could not make a crossword for {day}.")
-        write_local(archive)
+        text = write_local(archive)
+        if list_changed:
+            save_to_repo(text, sha, day, "Update crossword word memory")   # so tomorrow knows what's new
         return
 
     across, down = numbered

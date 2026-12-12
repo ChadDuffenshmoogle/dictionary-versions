@@ -65,7 +65,7 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 
 | Page | What's there |
 |---|---|
-| **Stats** (home page) | Word counts, charts, fun facts, a link to the printable PDF dictionary, and buttons for the games |
+| **Stats** (home page) | Word counts, charts (including a heatmap of the days and hours words get coined), fun facts, a link to the printable PDF dictionary, and buttons for the games |
 | **Wiki** | Every entry, like a Wiktionary page. Search, browse by category, and click words inside definitions to jump to them |
 | **Wordle / Connections / Strands / Mini Crossword** | Daily games made from the dictionary's own words |
 

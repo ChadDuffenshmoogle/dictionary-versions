@@ -3,6 +3,7 @@
 # - Zoogliography.txt (same repo, edited by the bot's zoog: / dezoog: commands in main.py and dictionary_manager.py): read for the zoog list, and the predicted, nonsense, and rejected sections are written back here (autozoogs and rejected autozoogs are made in this file).
 # - 178,691 Scrabble Legal Words.txt (same repo): the Scrabble word list used for legal-word checks and the daily word game lists.
 # - site/stats.json and site/wordlist/ (one folder up from this script): output files read by the stats page and the word game page.
+# - site/token_status.json: when ZOOG_WRITE_TOKEN expires, read by the Discord bot to DM a warning before it does.
 # - GitHub Actions workflow (not uploaded): runs this script and provides GITHUB_TOKEN and ZOOG_WRITE_TOKEN.
 """
 Generates site/stats.json for the UNICYCLIST DICTIONARY stats page.
@@ -27,7 +28,7 @@ import random
 import re
 import sys
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import requests
@@ -88,6 +89,25 @@ ZOOG_SEED_RE = re.compile(r"^--- Seed: (\[.*\]) ---[ \t]*$", re.M)
 # A separate token that is allowed to write to the dictionary repo. It comes
 # from a GitHub Actions secret, so it never appears in this file.
 ZOOG_TOKEN = os.environ.get("ZOOG_WRITE_TOKEN")
+
+
+def write_token_status():
+    """Saves when ZOOG_WRITE_TOKEN expires to site/token_status.json, so the Discord bot can
+    DM a warning before it runs out (the bot can't see GitHub secrets itself).
+    GitHub sends the expiry date in a header on every API reply made with a token that has one.
+    "expires": "2027-01-15 06:00:00 UTC", or null if the token never expires,
+    or "invalid" if GitHub rejected the token (already expired or revoked)."""
+    status = {"checked": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "tokens": {}}
+    if ZOOG_TOKEN:
+        try:
+            resp = requests.get("https://api.github.com/repos/ChadDuffenshmoogle/dictionary-versions",
+                                headers={"Authorization": f"token {ZOOG_TOKEN}"}, timeout=30)
+            expires = "invalid" if resp.status_code == 401 else resp.headers.get("github-authentication-token-expiration")
+            status["tokens"]["ZOOG_WRITE_TOKEN"] = expires
+        except Exception as e:
+            print(f"Could not check ZOOG_WRITE_TOKEN: {e}")
+    with open(os.path.join(os.path.dirname(__file__), "..", "site", "token_status.json"), "w") as f:
+        json.dump(status, f, indent=2)
 
 
 def split_spellings(terms):
@@ -1383,6 +1403,11 @@ def main():
     out_path = os.path.join(os.path.dirname(__file__), "..", "site", "stats.json")
     with open(out_path, "w") as f:
         json.dump(stats, f, indent=2)
+
+    try:
+        write_token_status()   # for the bot's token-expiry DM
+    except Exception as e:
+        print(f"Token status check failed: {e}")
 
     # Wrapped recaps for every finished month, year and NIU semester (see scripts/wrapped.py).
     # A failure here must never stop the stats from being built.

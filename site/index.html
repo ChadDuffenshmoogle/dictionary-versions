@@ -223,12 +223,12 @@
   }
   /* "When Words Get Coined" heatmap: 7 weekday rows x 24 hour columns, darker = more words */
   .heatmap { display:grid; grid-template-columns:2.6em repeat(24, 1fr); gap:2px; font-size:0.7rem; color:var(--muted); }
-  .heatmap .hm-cell { aspect-ratio:1; border-radius:3px; background:var(--panel); }
+  .heatmap .hm-cell { aspect-ratio:1; border-radius:3px; background:var(--panel); display:flex; align-items:center; justify-content:center;
+                      font-size:clamp(0.5rem, 1.1vw, 0.7rem); font-weight:700; color:var(--text); }
   .heatmap .hm-cell[style*="background"] { cursor:pointer; }
   .heatmap .hm-day { display:flex; align-items:center; }
   .heatmap .hm-hour { text-align:center; }
-  .heatmap.hours .hm-cell { aspect-ratio:auto; height:44px; display:flex; align-items:flex-end; justify-content:center;
-                            font-size:0.65rem; font-weight:700; padding-bottom:3px; color:var(--text, inherit); }
+  .heatmap.hours .hm-cell { aspect-ratio:auto; height:44px; font-size:0.75rem; }
   #wordCloudCanvas {
     display: block;
     width: 100%;
@@ -2647,7 +2647,7 @@ async function main() {
   });
 
   // "When Words Get Coined": a weekday x hour grid (Central time), or one row of 24 hours with all
-  // days added together (picked in the dropdown in the title). Hover a square for its exact count.
+  // days added together (picked in the dropdown in the title). Each square shows its count.
   // Color strength uses the square root of the count, so quieter hours still look different from
   // each other instead of all fading out next to the one busiest hour.
   function renderHeatmap(grid) {
@@ -2677,7 +2677,7 @@ async function main() {
         const best = totals.indexOf(Math.max(...totals));
         box.className = 'heatmap hours';
         box.innerHTML = '<div></div>' + hourLabels() + '<div class="hm-day">All</div>' +
-          totals.map((n, h) => `<div class="hm-cell" data-q="coined:all,${h}" style="${shade(n, max)}" title="${hourName(h)}: ${n} word${n === 1 ? '' : 's'}">${n || ''}</div>`).join('');
+          totals.map((n, h) => `<div class="hm-cell" data-q="coined:all,${h}" style="${shade(n, max)}">${n || ''}</div>`).join('');
         if (cap) cap.textContent = `Busiest hour: ${hourName(best)} (${totals[best]} words), all days added together. All times Central. Click a square to see those words.`;
         return;
       }
@@ -2688,12 +2688,12 @@ async function main() {
         html += `<div class="hm-day">${days[d]}</div>`;
         row.forEach((n, h) => {
           if (n > best.n) best = { n, d, h };
-          html += `<div class="hm-cell" data-q="coined:${d},${h}" style="${shade(n, max)}" title="${fullDays[d]}, ${hourName(h)}: ${n} word${n === 1 ? '' : 's'}"></div>`;
+          html += `<div class="hm-cell" data-q="coined:${d},${h}" style="${shade(n, max)}">${n || ''}</div>`;
         });
       });
       box.className = 'heatmap';
       box.innerHTML = html;
-      if (cap && best.n > 0) cap.textContent = `Busiest time: ${fullDays[best.d]}s at ${hourName(best.h)} (${best.n} words). All times Central. Hover a square for its count, click it to see those words.`;
+      if (cap && best.n > 0) cap.textContent = `Busiest time: ${fullDays[best.d]}s at ${hourName(best.h)} (${best.n} words). All times Central. Click a square to see those words.`;
     };
     if (modeSel) modeSel.onchange = draw;
     // Clicking a square (with words in it) opens the search list with just those words.

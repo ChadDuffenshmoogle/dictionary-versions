@@ -61,7 +61,7 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 | `!getversion` | Sends the current dictionary file |
 | `!wordcloud`, `!letterheatmap`, `!alphabarchart` | Fun charts |
 
-The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT**, the moment the first word, *forbonk*, was coined in 2024.
+The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT**, the moment the first word, *forbonk*, was coined in 2024. It replies to the original forbonk message with "Happy 3rd birthday unicyclist dictionary!!!!!!" (the number goes up each year).
 
 ## 5. The website
 

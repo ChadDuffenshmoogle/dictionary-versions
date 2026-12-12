@@ -2,7 +2,7 @@
 
 A dictionary of made-up words, built together in Discord. This repo holds the dictionary itself and the website that goes with it.
 
-**Website:** https://chadduffenshmoogle.github.io/dictionary-versions/
+**Website:** https://cyclexicon.is-cool.dev/
 
 ---
 

@@ -1409,7 +1409,7 @@ def main():
     except Exception as e:
         print(f"Token status check failed: {e}")
 
-    # Wrapped recaps for every finished month, year and NIU semester (see scripts/wrapped.py).
+    # Wrapped recaps for every finished year and NIU semester (see scripts/wrapped.py).
     # A failure here must never stop the stats from being built.
     try:
         from wrapped import build_wrapped

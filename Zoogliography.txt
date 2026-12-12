@@ -571,6 +571,7 @@ tempossitude
 tenmental
 tens
 terzoog
+than ones
 the birds beforemost
 the care more
 the chase
@@ -1080,6 +1081,7 @@ uncer
 und horgillimet
 und Mong cing
 unde
+unfunrecre catble
 unioce
 upmefuzza
 ur ey
@@ -1152,6 +1154,7 @@ amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
+an Joe | Mean Joe
 andsLinkedinfluencers | linkedinfluencer
 andwich | dwich
 anes | ones
@@ -1180,6 +1183,7 @@ baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bbler | gibbler
+beat Americationary | beat Americatio
 beatle | meatle
 befungerswärme | hungerswärme
 beral | gliberal
@@ -1276,6 +1280,7 @@ dian arythm | rorcadian arythmia
 didn't ask? | who didn't ask?
 ding
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
+Dobo | A'Dobo
 dobowl | Qdobowl
 dophypad kid | edophypad kid
 dopoly | opoly
@@ -1311,6 +1316,7 @@ edia | adia
 edient | ingredient
 edIndecorous | Indecorous
 edinfluence | linkedinfluencer
+edy hears | f my hears
 eese | feese
 ef wellnionoic cycle | Cycle
 efrentguments | arentgument
@@ -1433,6 +1439,7 @@ indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
 iogyundwasposeyeeptunde | spose
+ious | eous
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
 ircusized | Circusized
@@ -1462,9 +1469,11 @@ Kalbitates | DeKalbitated
 kaspoot | spoot
 Katter | Kit Katter
 kill issue | krill issue
+kincomedioke | omedioke
 king
 Kingitos | pringitos
 klahoma Massalted | ma Massalted
+l cunnelism | cunnelism
 labama Northy
 land Rhode Islands | Island
 larm | flarm
@@ -1503,6 +1512,7 @@ manderstatial | interstatial
 mannequinely | inely
 manner | mander
 Massalted | assalted
+mbillness | cambillness
 mbre | more
 mcrois | carnamcrois
 Mesies | Mesie
@@ -1527,10 +1537,13 @@ ncher | ucher
 nd teef | seef and teef
 ndeed | endeed
 neball | Rorctangle Coneball
+nehead | phonehead
+nepping tacoyaki | tacoyaki
 New Mexicontuer
 nforch | forch
 ngulario | Mozartriangulario
 nillain | dillain
+ning artile | artile
 ning of tens of tens | tens of tens of tens
 nivened | enknivened
 nkspilk | inkspill
@@ -1613,6 +1626,7 @@ ozooger | zooger
 pad kid | dophypad kid
 parcheeburg | cheeburg
 pardy | triple jeopardy
+pasta | pista
 patic | patiche
 peace | wreak peace
 peety | Jeepeety
@@ -1631,6 +1645,7 @@ ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
 poocy spoompah | oompa
 Pop Demon Hunte | Cake-Pop Demon Hunters
+pose | lose
 Poughba | D. P'Doughba
 pourtfolm | Shourtfolm
 pressenge | messenge
@@ -1643,6 +1658,7 @@ quarius | Engiquarius
 quarter | quarter & quarter
 queusilla | queusillanimous
 quill a funeral | I will a funeral
+quine | aquine
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r the La Borbrhombus | J. C. La Borbrhombus
@@ -1652,6 +1668,7 @@ ra's shippi | shippi
 racultured servitudinal | culture
 raint | subsequent restraint
 rating | choperating
+raven | gaven
 rby angry bush | ry bush
 rcovergize | overgize
 rdastinator | crastinator
@@ -1707,8 +1724,10 @@ seggchecrois | eggchecrois
 seggchee-eyes | eggchee'e
 seggches | croiseggchesaus
 seggchevated | eggchesauseggchevated
+sh teeth | foolish teeth
 shippi | Pandora's shipping container
 shmangulariety | shmangulary
+shmapcornes | shmapcorn
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
 sider | K. K. Psider
@@ -1819,6 +1838,7 @@ Vers
 versquip | sesquip
 w Jersey Florida Oregon | jerse
 wagianto | wagiant
+wallington | walling
 wing apple jeopardy | pardy
 wirdplay | bwirdplay
 with one | to kill two birds with one dead horse
@@ -1841,4 +1861,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1616|bittren", "ire Hawaii Iowa Alabama", "michumpbeaficass", ["a day"]] ---
+--- Seed: ["1617|earborne", "than ones", "unfunrecre catble", ["nehead", "mbillness", "beat Americationary", "an Joe", "Dobo", "l cunnelism", "nepping tacoyaki", "ning artile", "sh teeth", "ious", "pose", "raven", "quine", "shmapcornes", "kincomedioke", "wallington", "pasta", "edy hears"]] ---

@@ -81,6 +81,8 @@ The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT
 
 **Unicyclist Wrapped** (`wrapped.html`, not linked from the home page on purpose, so share the link): a recap of every finished month, year and NIU semester (Fall, Spring and Summer, using NIU's official class dates): how many words were coined, the busiest day, longest streak, longest word, top categories, zoogs and more. Watch it as tap-through **Story** slides or read it all on one **Page**. The last card has a **Copy as image** button that copies a summary picture you can paste anywhere, and on a computer, hovering a word shows its definition. Each recap has its own link, and older ones are in the archive. A new one appears the day after a month, year or semester ends.
 
+**Put it on your phone:** the site can be installed like an app, with its own home-screen icon. On iPhone, open it in Safari, tap **Share → Add to Home Screen**. On Android, open it in Chrome, tap **⋮ → Add to Home screen** (or **Install app**). Once you've opened it with internet, the wiki, stats and games still work offline, using the newest data your phone saw.
+
 **Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
 
 ## 6. How long until changes show up?
@@ -96,6 +98,7 @@ The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT
 - `Zoogliography.txt`: the zoogs, plus predicted and rejected words written by the stats script.
 - `site/`: the website. `categories.json` is the custom categories, `puzzle-rules.js` the hidden categories, `picks.json` Editor's Picks, `crosswords.json` the crossword archive.
 - `scripts/generate_stats.py`: builds the site's stats, the PDF, and `site/wrapped.json` (using `scripts/wrapped.py`). **Each year, add NIU's new semester dates to `NIU_SEMESTERS` in `scripts/wrapped.py`.** `scripts/make_crossword.py`: makes the daily crossword.
+- `site/sw.js` + `site/manifest.webmanifest` + `site/icons/`: make the site installable and work offline (every page links them in its `<head>`). New pages need the same `<head>` lines; add a page to `CORE` in `sw.js` if it should work offline before it was ever opened.
 - `.github/workflows/dictionary-stats.yml`: rebuilds and publishes the site on every push to `main`, and runs the crossword once a day.
 - `Word_Dates.json`: the date and time each older word was first posted in Discord, found by the bot's admin-only `!scanhistory` command (it reads the whole channel history). Wrapped uses it for words added before Aug 2025. `Word_Dates_Review.json` lists words that were only mentioned, never posted as an entry, with their earliest mentions, for picking a date by hand.
 - `Missed_Entries.json`: made by the bot's admin-only `!findmissing`. It lists old Discord posts (before Sep 2025) that look like a word being defined, for words that are in neither the dictionary nor the Zoogliography, with the date (CT) and a link to each message.

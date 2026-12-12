@@ -410,7 +410,7 @@ let timerId = null;
 function shareText() {
   const rows = state.guesses.map(g => evaluate(g, targetFor(g)).map((s, i) => s === 'fixed' ? (answer[i] === ' ' ? '\u3000' : '\u2B1C') : ({ correct: '\u{1F7E9}', present: '\u{1F7E8}', absent: '\u2B1B' }[s])).join(''));
   const score = state.status === 'won' ? state.guesses.length : 'X';
-  return `[Unicyclist Wordle](https://chadduffenshmoogle.github.io/dictionary-versions/wordle.html) ${today} (${slots.length} letters) ${score}/${MAX_GUESSES}\n\n${rows.join('\n')}`;
+  return `[Unicyclist Wordle](https://cyclexicon.is-cool.dev/wordle.html) ${today} (${slots.length} letters) ${score}/${MAX_GUESSES}\n\n${rows.join('\n')}`;
 }
 async function copyShare() {
   try { await navigator.clipboard.writeText(shareText()); toast('Copied results to clipboard'); }

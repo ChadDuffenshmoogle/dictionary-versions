@@ -1,13 +1,14 @@
-"""Builds site/wrapped.json: a "Wrapped" recap for every finished month, year and NIU semester.
+"""Builds site/wrapped.json: a "Wrapped" recap for every finished year and NIU semester.
+(Monthly recaps were removed on Dec 11, 2026 by request.)
 
 generate_stats.py calls build_wrapped() on every run, so all past periods are always rebuilt from
-the full commit history (that's how older months got their Wrapped retroactively), and a new period
+the full commit history (that's how older periods got their Wrapped retroactively), and a new period
 appears the day after it ends. Periods that haven't ended yet are left out.
 
 Word dates come from two places: the commit history (every word added after BASELINE_DATE), and
 Word_Dates.json, made by the bot's !scanhistory command from the Discord channel's message history
 (for older words). Words with no date from either count as "already there" before the first dated day,
-and the first month, semester and year after that day are marked partial.
+and the first semester and year after that day are marked partial.
 
 NIU semester dates come from NIU's official undergraduate academic calendar (full-semester dates,
 first day of classes through the last day of finals). ADD NEW SEMESTERS HERE each year once NIU
@@ -28,8 +29,6 @@ NIU_SEMESTERS = [
     ("summer-2027", "Summer 2027", "2027-06-14", "2027-08-08"),
 ]
 
-MONTHS = ["January", "February", "March", "April", "May", "June", "July",
-          "August", "September", "October", "November", "December"]
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 
@@ -38,18 +37,8 @@ def _d(s):
 
 
 def _periods(first_day, today):
-    """Every finished month, year and semester that overlaps the dated history."""
+    """Every finished year and semester that overlaps the dated history."""
     out = []
-    # months
-    y, m = first_day.year, first_day.month
-    while True:
-        start = date(y, m, 1)
-        end = (date(y + (m == 12), m % 12 + 1, 1) - timedelta(days=1))
-        if end >= today:
-            break
-        out.append({"id": f"month-{y}-{m:02d}", "kind": "month", "label": f"{MONTHS[m - 1]} {y}",
-                    "start": start, "end": end})
-        y, m = y + (m == 12), m % 12 + 1
     # years
     for y in range(first_day.year, today.year + 1):
         start, end = date(y, 1, 1), date(y, 12, 31)
@@ -214,7 +203,7 @@ def build_wrapped(adds, raw_rows, commits, total_entries, baseline_date, categor
                   "start": start.isoformat(), "end": end.isoformat(),
                   "partial_from": first_day.isoformat() if start < first_day else None,
                   "stats": stats}
-        by_kind_prev[p["kind"]] = result   # compared with the previous month / year / semester
+        by_kind_prev[p["kind"]] = result   # compared with the previous year / semester
         results.append(result)
     results.sort(key=lambda r: r["end"], reverse=True)
     return {"generated": today.isoformat(), "periods": results}

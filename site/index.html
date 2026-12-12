@@ -221,6 +221,11 @@
     font-size: 0.8rem;
     margin-top: 6px;
   }
+  /* "When Words Get Coined" heatmap: 7 weekday rows x 24 hour columns, darker = more words */
+  .heatmap { display:grid; grid-template-columns:2.6em repeat(24, 1fr); gap:2px; font-size:0.7rem; color:var(--muted); }
+  .heatmap .hm-cell { aspect-ratio:1; border-radius:3px; background:var(--panel); }
+  .heatmap .hm-day { display:flex; align-items:center; }
+  .heatmap .hm-hour { text-align:center; }
   #wordCloudCanvas {
     display: block;
     width: 100%;
@@ -711,6 +716,12 @@
 
     <div class="card wide">
       <div id="funFacts" class="fun-grid"></div>
+    </div>
+
+    <div class="card wide">
+      <h2>When Words Get Coined</h2>
+      <div id="heatmap" class="heatmap"></div>
+      <div id="heatmapCaption" style="color:var(--muted); font-size:0.8rem; margin-top:6px;"></div>
     </div>
 
     <div class="card wide cloud-breakout">
@@ -2210,6 +2221,7 @@ async function main() {
   const projMonthsInput = document.getElementById('projMonths');
   await paint(); // let the browser show what is ready so far
   buildGrowthChart(stats.cumulative_series, clampMonths(projMonthsInput.value));
+  renderHeatmap(stats.coinage_heatmap);
   projMonthsInput.addEventListener('input', () => {
     buildGrowthChart(stats.cumulative_series, clampMonths(projMonthsInput.value));
   });
@@ -2609,6 +2621,32 @@ async function main() {
       },
     },
   });
+
+  // "When Words Get Coined": a weekday x hour grid (Central time). Each square's color strength
+  // shows how many words were coined in that hour; hover a square for the exact count.
+  function renderHeatmap(grid) {
+    const box = document.getElementById('heatmap');
+    if (!box || !grid) return;
+    const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const fullDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+    const hourName = h => (h % 12 || 12) + (h < 12 ? ' AM' : ' PM');
+    const max = Math.max(1, ...grid.flat());
+    let html = '<div></div>';
+    for (let h = 0; h < 24; h++) html += `<div class="hm-hour">${h % 3 === 0 ? (h % 12 || 12) + (h < 12 ? 'a' : 'p') : ''}</div>`;
+    let best = { n: -1 };
+    grid.forEach((row, d) => {
+      html += `<div class="hm-day">${days[d]}</div>`;
+      row.forEach((n, h) => {
+        if (n > best.n) best = { n, d, h };
+        const strength = n ? 0.15 + 0.85 * n / max : 0;
+        const style = n ? `background:color-mix(in srgb, var(--accent) ${Math.round(strength * 100)}%, var(--panel))` : '';
+        html += `<div class="hm-cell" style="${style}" title="${fullDays[d]}, ${hourName(h)}: ${n} word${n === 1 ? '' : 's'}"></div>`;
+      });
+    });
+    box.innerHTML = html;
+    const cap = document.getElementById('heatmapCaption');
+    if (cap && best.n > 0) cap.textContent = `Busiest time: ${fullDays[best.d]}s at ${hourName(best.h)} (${best.n} words). All times Central. Hover a square for its count.`;
+  }
 
   // Word cloud -- pixel-mask collision (real glyph ink, not bounding
   // boxes) combined with skyline placement, wrapped in a rebuildable

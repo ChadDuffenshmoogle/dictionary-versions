@@ -16,6 +16,9 @@ How it works, in plain words:
 The archive is saved locally (so this deploy includes it) and, when ZOOG_WRITE_TOKEN is set,
 also committed to the repo with "[skip ci]" so the commit does not start another deploy.
 
+The workflow runs it only on the daily schedule (06:10 UTC, just after midnight CT).
+The bot checks for a new puzzle at 6 AM CT and announces it in Discord.
+
 Run it with:  python scripts/make_crossword.py
 """
 

@@ -61,6 +61,8 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 | `!getversion` | Sends the current dictionary file |
 | `!wordcloud`, `!letterheatmap`, `!alphabarchart` | Fun charts |
 
+The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT**, the moment the first word, *forbonk*, was coined in 2024.
+
 ## 5. The website
 
 | Page | What's there |

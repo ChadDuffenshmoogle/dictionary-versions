@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1617 - December 11, 2026 09:03 PM CT
+UNICYCLIST DICTIONARY v1618 - December 12, 2026 04:57 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2885,6 +2885,8 @@ Etymology: from saxicolous
 ---------------------------------------------
 
 Scaracus gilbertia (p.n.) - the scientific name of the Gilbertian beetle, an indestructible species of eldritch beetle native to Gilbert Hall
+
+Schlorg (n.) - a word created while sleep deprived
 
 Schpood (p.n.) - a steaming service where the catalog of every movie ever made is all in one video file. Try scrubbing the timeline to rewind a few seconds!
 

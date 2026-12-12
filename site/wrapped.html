@@ -119,8 +119,8 @@
 <script>
 // FILE DEPENDENCIES:
 //  - wrapped.json   made by scripts/wrapped.py (called from generate_stats.py on every deploy). One entry per
-//                   finished month, year and NIU semester, newest first, each with a "stats" object.
-//  - Each Wrapped has its own link: wrapped.html#<id>, e.g. #month-2026-11, #fall-2026, #year-2025.
+//                   finished year and NIU semester, newest first, each with a "stats" object.
+//  - Each Wrapped has its own link: wrapped.html#<id>, e.g. #fall-2026, #year-2025.
 //    With no id, the archive shows. The Story / Page choice is remembered in localStorage 'wrappedView'.
 
 const $ = id => document.getElementById(id);
@@ -149,8 +149,8 @@ function route() {
 
 // ---------- archive ----------
 function showArchive() {
-  const groups = [['semester', 'NIU Semesters'], ['year', 'Years'], ['month', 'Months']];
-  let html = '<div class="arch"><p class="muted">Recaps of every finished month, year and NIU semester. A new one shows up the day after each one ends.</p>';
+  const groups = [['semester', 'NIU Semesters'], ['year', 'Years']];
+  let html = '<div class="arch"><p class="muted">Recaps of every finished year and NIU semester. A new one shows up the day after each one ends.</p>';
   for (const [kind, title] of groups) {
     const list = data.periods.filter(p => p.kind === kind);
     if (!list.length) continue;

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1612 - December 11, 2026 01:35 PM CT
+UNICYCLIST DICTIONARY v1613 - December 11, 2026 07:22 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1912,6 +1912,8 @@ J. C. La Borbrhombus (p.n.) - geometric version of J. C. (the C stands for Cylin
 J. C. La Borgbera (p.n.) - Robo J. C. (The C is short for Cy)
 
 jablesque (adj.) - similar in nature to Jack Black
+
+Jacquelinedaughter (p.n.) - female given name, equivalent to Jackson
 
 jaduteo (n.) - a word or concept that cannot adequately be translated between two languages
 

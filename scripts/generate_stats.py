@@ -1221,6 +1221,12 @@ def main():
     additions_by_day = additions_by_day_all
     # oldest first, so "last N words" on the page really are the newest N
     added_terms_timeline = [{"date": a["date"], "term": a["term"]} for a in dated_all]
+
+    # When words get coined: counts by weekday (Monday first) and hour, in Central time.
+    coinage_heatmap = [[0] * 24 for _ in range(7)]
+    for a in dated_all:
+        dt = datetime.fromisoformat(a["timestamp"].replace("Z", "+00:00")).astimezone(CENTRAL)
+        coinage_heatmap[dt.weekday()][dt.hour] += 1
     latest_word_term = kept[0]["term"] if kept else None
     latest_word_timestamp = to_central_datetime_str(kept[0]["timestamp"]) if kept else None
     additions_series = [
@@ -1357,6 +1363,7 @@ def main():
         "letter_counts": letter_counts,
         "pos_counts": dict(pos_counts),
         "additions_series": additions_series,
+        "coinage_heatmap": coinage_heatmap,
         "cumulative_series": cumulative_series,
         "added_terms_timeline": added_terms_timeline,
         "words_by_length_asc": words_by_length_asc,

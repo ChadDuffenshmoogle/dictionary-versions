@@ -41,8 +41,8 @@ jobs:
         run: python scripts/generate_stats.py
 
       - name: Try to make today's mini crossword
-        # Only on the daily schedule or a manual run: it can take 90 seconds, which slowed down every push.
-        if: github.event_name != 'push'
+        # Only on the daily schedule (just after midnight CT): once a day, never on pushes or manual runs.
+        if: github.event_name == 'schedule'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ZOOG_WRITE_TOKEN: ${{ secrets.ZOOG_WRITE_TOKEN }}

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1614 - December 11, 2026 07:25 PM CT
+UNICYCLIST DICTIONARY v1615 - December 11, 2026 07:30 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3105,6 +3105,11 @@ soul butter / baceggchesoul (n.) - The delicious greasy residue left in the wrap
 sound-sounding (adj.) - describing a statement that appears to both be valid and have true premises
 
 sourcery (n.) - the dark art of backing something up with a source
+
+---------------------------------------------
+souren (v.) - to make sour
+- Example: "He sourened his taco with lime juice."
+---------------------------------------------
 
 spag (n.) - (derogatory) term for one who eats spaghetti annoyingly, such as by loudly slurping, inadvertently (or intentionally??) splattering Ragu on nearby dining companions
 

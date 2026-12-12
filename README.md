@@ -77,7 +77,7 @@ The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT
 
 **Categories:** custom groups of related words, like "Food-Related" or "Law Firms". A new category should have at least 4 words. There are also hidden letter-pattern categories (like "Five Consonants in a Row") that fill themselves in automatically and show up in the puzzles.
 
-**Mini Crossword:** its button appears on the home page once at least one puzzle exists. The site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Past puzzles are in the archive at the bottom of the page.
+**Mini Crossword:** its button appears on the home page once at least one puzzle exists. The site tries to build a new crossword every day just after midnight (Central time). Only full grids count, so some days have no puzzle. Words added since the last try get tried first. Past puzzles are in the archive at the bottom of the page.
 
 **Unicyclist Wrapped** (`wrapped.html`, not linked from the home page on purpose, so share the link): a recap of every finished month, year and NIU semester (Fall, Spring and Summer, using NIU's official class dates): how many words were coined, the busiest day, longest streak, longest word, top categories, zoogs and more. Watch it as tap-through **Story** slides or read it all on one **Page**. The last card has a **Copy as image** button that copies a summary picture you can paste anywhere, and on a computer, hovering a word shows its definition. Each recap has its own link, and older ones are in the archive. A new one appears the day after a month, year or semester ends.
 

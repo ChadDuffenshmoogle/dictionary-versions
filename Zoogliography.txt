@@ -171,6 +171,7 @@ artilling taco
 ator
 attressenger
 avachemicist
+away
 baceggeggcheburg
 bachee
 bacticut the dead horse
@@ -998,6 +999,7 @@ Saniocong
 sasil
 sath-oun
 Schapeater
+scheclarthroitallostany
 Schruing
 sers
 setrany pric
@@ -1231,6 +1233,7 @@ cobble | cobblerstone
 Colorado Oklahoma Maine | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 complain | "The mouse who chooses the trap has no right to complain of the cheese"
 concrasty | crasty
+coneggandachina | china
 contasesquipedanti | sesquip
 copious | copiously hoosted
 cover civcop | over civcop
@@ -1592,10 +1595,13 @@ orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
+ota New Mexicon | exicon
 otten World | en World
 ounce | hunce
 ounge | ounce
+ouphemiclor | hemiclor
 ousin | cousousin
+out-down | shout-down
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 over civilian | undercover civilian
@@ -1661,6 +1667,7 @@ rip'n'dip | prescrip'n'dip
 riscuit | uniscuit
 ritude | recipritude
 rity | -ity
+riving | driving taco
 rkwee | urkwee
 rlize | marlize
 rois | crois
@@ -1754,6 +1761,7 @@ thiever cake | thiever
 Threego Threego and bal | Threego
 thrishting | inchrishting
 throwdee | Schrowdee
+thuania-centric | lithuania-centric
 Thup | thop
 ti bear | anti beard knife
 tion
@@ -1830,4 +1838,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1614|hoink", "ens of the bed", "Cyriproog", ["omba", "ordabesquarehouse"]] ---
+--- Seed: ["1615|souren", "away", "scheclarthroitallostany", ["thuania-centric", "coneggandachina", "out-down", "ota New Mexicon", "ouphemiclor", "riving"]] ---

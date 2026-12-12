@@ -566,6 +566,7 @@ tard
 tempossitude
 tenmental
 tens
+terzoog
 the birds beforemost
 the care more
 the chase
@@ -1063,6 +1064,7 @@ ubialb
 ueuction
 uich
 uipp
+uire a Bay
 ukwuadezoob
 ul C.Y.O.S. Pensagnubcy
 ultheefrig
@@ -1419,6 +1421,7 @@ inator | stinator
 incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
+ing taco | mming taco
 iogyundwasposeyeeptunde | spose
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
@@ -1432,6 +1435,7 @@ istea | Haistea
 isure | sure
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
+itarian | fruitarian
 itic
 itortision | tortision
 itos | ito
@@ -1820,4 +1824,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1612|koshe", "cling and Liste", "erith Dash", ["wing apple jeopardy", "etime", "und fooboo"]] ---
+--- Seed: ["1613|Jacquelinedaughter", "terzoog", "uire a Bay", ["itarian", "ing taco"]] ---

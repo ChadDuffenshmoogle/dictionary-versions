@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1623 - December 13, 2026 03:49 PM CT
+UNICYCLIST DICTIONARY v1624 - December 13, 2026 03:50 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2775,6 +2775,11 @@ rasty (adj.) - describes something rusty and nasty
 rat! (inter.) - when something is bad or frustrating, but only a little bit.
 
 reasonably purple (n.) - a shade of purple that is sensible in every way
+
+---------------------------------------------
+recipent (n.) - a restaurant or bakery patron
+Etymology: recipient of a recipe
+---------------------------------------------
 
 recipritude (n.) - an attitude of polite acceptance in response to gratitude; epitomized by the phrase "You're welcome."
 

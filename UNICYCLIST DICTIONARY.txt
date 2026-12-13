@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1622 - December 13, 2026 02:31 PM CT
+UNICYCLIST DICTIONARY v1623 - December 13, 2026 03:49 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2531,6 +2531,8 @@ Pikmeve (p.n.) - the day before Pikmin Day: October 31st
 pikpikcorpik (n.) - the number 11.1
 
 pikuota (n.) - a target amount of Pikmin content Miyamoto requires Nintendo to reach every quarter or else he releases Mother 3 to the West
+
+Pillo's (p.n.) - restaurant chain famous for its Chicago-style hot dog in puff pastry (based off the Neptune Dining recipe)
 
 pillowcase cake (n.) - a cupcake
 

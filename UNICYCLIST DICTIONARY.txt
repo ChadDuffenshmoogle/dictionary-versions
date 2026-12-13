@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1621 - December 12, 2026 12:37 PM CT
+UNICYCLIST DICTIONARY v1622 - December 13, 2026 02:30 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2966,6 +2966,12 @@ Etymology: ChatGPT
 shellarckish (adj.) - peppy and perky, as one who has just consumed allium cultivars
 
 shift-planking (v.) - a part-time employee (when clocked in late) will stay longer than usual so that a full hour is recorded for a shift, typically endured with struggle
+
+---------------------------------------------
+ship of thesaurus (expr.) - describing written content that has most words replaced with synonyms.
+- Example: "I told bro not to make his copy obvious, but he just turned it into a ship of thesaurus."
+Etymology: named after the ancient Greek hero voyager Thesaurus, who tried to copy a peer's essay by merely replacing all the words with direct synonyms. To the professor, he posited, "Is it truly still the same essay?"
+---------------------------------------------
 
 shlumbis (pron.) - an alternative third-person pronoun, similar to 'one', but with more negative connotation
 

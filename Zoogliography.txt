@@ -568,6 +568,7 @@ supresilaries
 sweating bang
 t around McDonalism
 t know cawyatt
+t make a pet
 Talbotter'zza
 tarade
 taraditu!
@@ -666,6 +667,7 @@ alquesqueurse
 an Peradia
 an riscrushtilin app
 and fre
+anequareaf
 ang annee
 Ange
 apherse
@@ -1168,6 +1170,7 @@ amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
 an Joe | Mean Joe
+and teef | nd teef
 andsLinkedinfluencers | linkedinfluencer
 andwich | dwich
 anes | ones
@@ -1244,6 +1247,7 @@ chun | shun
 chusettaphilosophe | philosophe
 cifer | polief occifer
 cilk | calk
+claudecapote | laudecapote
 clexical Joe | xical Joe
 clexicon the land | exicon
 clock | cloce
@@ -1662,6 +1666,7 @@ pista | pistands
 pistandary alcolade | alcolade
 pizzlerow | izzle
 ployee | loyee
+pmeanik | supmeanik
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
@@ -1712,6 +1717,7 @@ rity | -ity
 riving | driving taco
 rkwee | urkwee
 rlize | marlize
+rogger | brogger
 rois | crois
 rollinow cawyatt | cullinow cawyatt
 rom freements | freement
@@ -1823,6 +1829,7 @@ trish | thrish
 tund
 ture | sure
 turgequerxiscyz | rxiscyz
+uarter | quarter
 uavamole | guavamole
 uavwa | guavwa
 ubius | Ukkubius
@@ -1830,6 +1837,7 @@ ubrizzle | izzle
 ucher | brucher
 udley's Law | Thudley's Law
 uflect | manuflect
+uice | eice
 ular | cular
 ullingmart | Celingmart
 umannealism | uncannealism
@@ -1884,4 +1892,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1622|ship of thesaurus", "drilicop", "mlinglicle", ["n Joe", "n Borgort", "one-percycle", "vitude"]] ---
+--- Seed: ["1623|Pillo's", "t make a pet", "anequareaf", ["uarter", "rogger", "pmeanik", "uice", "and teef", "claudecapote"]] ---

@@ -179,6 +179,7 @@ bachee
 bacticut the dead horse
 Badoompault year
 bartrello
+bcycling Wedness
 beat Americatio
 beerkegchebag
 beevenacity stund
@@ -895,6 +896,7 @@ Kirdearth
 kito-zoone
 koyger
 L + gret
+l pooe
 lary wensm
 leSabotoza
 lexicescrounche no
@@ -1143,6 +1145,7 @@ zoostrainio
 -rot | B.O.T
 . Pough | C. D. Pough
 a day | away
+a pencil in | encil in
 a-cheeburg | cheeburg
 A.M.F | B.A.M.F
 able | arle
@@ -1253,6 +1256,7 @@ claudecapote | laudecapote
 clexical Joe | xical Joe
 clexicon the land | exicon
 clock | cloce
+clopedian Borgabehered | an Borgabehered
 clore | cloce
 cluzzle | clossword cluzzle
 co by
@@ -1522,6 +1526,7 @@ loose | waterloose
 lopedianchor | medianchor
 losh | glosh
 loyee | employee
+lth detrimental | detrimental
 ltimate | heptultimate
 ltra-mod | ultramod
 luncercohsmolio | uncer
@@ -1878,6 +1883,7 @@ wing apple jeopardy | pardy
 wirdplay | bwirdplay
 with one | to kill two birds with one dead horse
 worg | forg
+worm | worg
 x wachinoup | chinoup
 xical Joe
 xicon | Cyclexicon
@@ -1896,4 +1902,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1624|recipent", "Can't look a leg", "ierigitio", ["ree-ender", "giant"]] ---
+--- Seed: ["1625|kitch", "bcycling Wedness", "l pooe", ["clopedian Borgabehered", "a pencil in", "lth detrimental", "worm"]] ---

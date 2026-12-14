@@ -461,6 +461,7 @@ o whom of which manoem
 of tennis elbow
 of which marks
 oirchee
+ois Vermontage
 ol recursive in one way
 oneggandario
 ones
@@ -897,6 +898,7 @@ ioner
 ionicy
 irgilight
 jda burse'e
+junever-doombiogeri tof
 kahft
 kewo cho cage
 khjkhjkhjkhjkast
@@ -1770,6 +1772,7 @@ sault year | sault years
 sBorgborg | orgborg
 scfila | tsscfila
 sconsignifia | signifia
+Scorches | scorchee
 scravenge | scravenger
 scussian | 'scussin'
 se bush | dead horse bush
@@ -1807,6 +1810,7 @@ squares | Cristian Bordabesquares
 stable | crustable
 staint | ncrustaint
 Stands on thanize | hanize
+statial | 's Estatial
 stdecessor | postdecessor
 stein | to be Frankenstein
 stic | stice
@@ -1920,4 +1924,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1627|sog minimizer", "rrel", "o-or thecrot togo", ["annequin"]] ---
+--- Seed: ["1630|sog nozzle", "ois Vermontage", "junever-doombiogeri tof", ["statial", "Scorches"]] ---

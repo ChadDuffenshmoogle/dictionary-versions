@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1627 - December 13, 2026 10:27 PM CT
+UNICYCLIST DICTIONARY v1628 - December 13, 2026 10:28 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3125,6 +3125,8 @@ sog (n.) - an instance of something being made wet
 ---------------------------------------------
 
 sog minimizer (n.) - towel
+
+Sog-Away (p.n.) - popular brand of paper towels
 
 ---------------------------------------------
 somatosomatic (adj.) - when you thought a condition was psychosomatic but turns out it's entirely physical.

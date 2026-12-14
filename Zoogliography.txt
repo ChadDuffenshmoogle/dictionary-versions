@@ -327,6 +327,7 @@ filibernum
 food-look a dead horse
 foof
 forbontaverage bus
+forbontic
 freasonably penappage
 freement
 French billiteral
@@ -950,6 +951,7 @@ ng wa rot
 nomprect
 Noom
 nt Patong ther
+nt: stag
 ntoventud
 o by gunterantima
 o-or thecrot togo
@@ -1201,6 +1203,7 @@ antum | wuantum
 anuflect | manuflect
 aquavacheggle | aquavache
 ard knife | anti beard knife
+are of the bridged | the bridge
 arignak | garignak
 aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
@@ -1345,6 +1348,7 @@ easonablesquirk | squirk
 eat Americal | Great Americal
 eball | Rorctangle Coneball
 eband | mebander
+ecapitates | ecapitated
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 eckleSandwich | dwich
@@ -1469,6 +1473,7 @@ ific | itic
 ightenment | brainlightenment
 igneyonetire | netire
 iGrokPT | ClauminiGrokPT
+ilale | oilale
 ilburg | gilburger
 ilicover civcopcivcop | over civcop
 ill die on it drink, or | drink
@@ -1476,6 +1481,7 @@ illain | dillain
 illowonion | Hallowonion
 imate | duximate
 inator | stinator
+incorn | u candypumpkincorn
 incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
@@ -1708,6 +1714,7 @@ q'de | de
 qchikchecrois | bacturqchikchecrois
 quarius | Engiquarius
 quarter | quarter & quarter
+quesch | squesch
 queusilla | queusillanimous
 quill a funeral | I will a funeral
 quine | aquine
@@ -1732,6 +1739,7 @@ reache | treache
 reak peace | wreak peace
 reakfast-for-dinner | breakfast-for-dinner
 ree-ender | chee-ender
+renroc | egnuol renroc
 repear | disrepear
 rexologist | aeologist
 rgborg | orgborg
@@ -1745,6 +1753,7 @@ rity | -ity
 riving | driving taco
 rkwee | urkwee
 rlize | marlize
+rnamcroissances | mcrois
 rogger | brogger
 rois | crois
 rollinow cawyatt | cullinow cawyatt
@@ -1904,6 +1913,7 @@ wallington | walling
 wing apple jeopardy | pardy
 wirdplay | bwirdplay
 with one | to kill two birds with one dead horse
+wn sogger | lawn sogger
 worg | forg
 worm | worg
 x wachinoup | chinoup
@@ -1924,4 +1934,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1630|sog nozzle", "ois Vermontage", "junever-doombiogeri tof", ["statial", "Scorches"]] ---
+--- Seed: ["1631|lawn sogger", "forbontic", "nt: stag", ["ilale", "incorn", "quesch", "rnamcroissances", "ecapitates", "are of the bridged", "wn sogger", "renroc"]] ---

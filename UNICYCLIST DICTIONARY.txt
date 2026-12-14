@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1631 - December 13, 2026 10:32 PM CT
+UNICYCLIST DICTIONARY v1632 - December 13, 2026 10:33 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3644,6 +3644,8 @@ utleast (adj.) - the least extent or lowest degree
 utwards (adv.) - towards a position of greater importance.
 
 UWEUUi (a.) - consisting of an amount that is uncountable to the user. This can be either because the amount is too numerous, or because the user simply lacks the capacity to count right now.
+
+vanity sogger (n.) - a fountain
 
 vanna (v.) - to reveal a clue
 

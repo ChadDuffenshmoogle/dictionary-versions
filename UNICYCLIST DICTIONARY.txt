@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1637 - December 14, 2026 07:53 AM CT
+UNICYCLIST DICTIONARY v1638 - December 14, 2026 07:58 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3129,6 +3129,8 @@ sog (v.) - to be sopping wet.
 sog (n.) - an instance of something being made wet
 - Example: "The beachgoer wanted all the best for his sandcastle, but it inevitably was the victim of nature's indifferent sog."
 ---------------------------------------------
+
+sog layer (n.) - when all raindrops in a storm fall simultaneously, creating a continuous flat sheet of water that can be up to several inches thick
 
 sog minimizer (n.) - towel
 

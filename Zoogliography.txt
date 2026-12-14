@@ -527,6 +527,7 @@ rned
 rorcadian a dead horse
 Rorctangentiality bias
 Rorctanglez
+rrel
 rse is alive diseased
 rtem
 ry bush
@@ -949,6 +950,7 @@ Noom
 nt Patong ther
 ntoventud
 o by gunterantima
+o-or thecrot togo
 odoogrologesne-hate
 oemat billogle
 of hoiceg
@@ -1191,6 +1193,7 @@ andwich | dwich
 anes | ones
 angles | eyeangles
 ani==bingo | bani==bingo
+annequin | anniquin
 anolineus | anoline
 antum | wuantum
 anuflect | manuflect
@@ -1917,4 +1920,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1626|crothers", "eat traprano", "Wyounch dechathe duxing", ["ailable", "toner", "rd cluzzle", "r & quarter", "asseroke", "isingles"]] ---
+--- Seed: ["1627|sog minimizer", "rrel", "o-or thecrot togo", ["annequin"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1625 - December 13, 2026 04:37 PM CT
+UNICYCLIST DICTIONARY v1626 - December 13, 2026 10:19 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -880,6 +880,11 @@ Pronunciation: /kwah-MO-ray/
 ---------------------------------------------
 
 croissauschecrois (n.) - sausage and a chee in a crois
+
+---------------------------------------------
+crothers (int.) - an old-timey exclamation of misfortune, often with a milquetoast connotation or context
+- Example: "Oh crothers, my ketchup packet collection has been tampered with!"
+---------------------------------------------
 
 ---------------------------------------------
 crots (n.) - carrots

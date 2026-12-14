@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1630 - December 13, 2026 10:29 PM CT
+UNICYCLIST DICTIONARY v1631 - December 13, 2026 10:32 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2042,6 +2042,8 @@ laptoff (n.) - a laptop when you don't know where it is
 lasagnary (n.) - the craft of making lasagna
 
 LASP (n.) - live-action shrimp play
+
+lawn sogger (n.) - water sprinkler
 
 lawye (v.) - to practice law
 

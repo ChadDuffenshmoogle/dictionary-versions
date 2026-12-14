@@ -198,6 +198,7 @@ beignet
 Believer
 Beve
 bilitic
+bilitititition page
 bilitudinal boss
 bles
 bontalarmsday
@@ -1032,6 +1033,7 @@ rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
 readefrof
+reevorg
 remerketis
 ricar
 rie-sify
@@ -1333,6 +1335,7 @@ Dasher | dwasher
 dast | dasty
 dead horse bush | beat around the dead horse bush
 debrorg | Icebrorg
+decalexapress cake | decalexapression
 del major | duel major
 derpatronomy | derpatronic
 despepperer | despepperizer
@@ -1349,6 +1352,7 @@ doura | Qdoura
 dplay | wirdplay
 dra effect | hydra effect
 drink | you can lead a dead horse to water, but you can't make it drink, or live
+dubchemicircle | hemicircle
 dugger | skulldugger
 dull cheeburber | cheeburber
 duximateur | duximate
@@ -1432,6 +1436,7 @@ f tens of nones | tens of ones
 f the certainty | er the certainty
 fang | bang
 ffective | effective annelism
+ffwich | waffwich
 fiction | fictionalism
 final | the final boss
 foobrepploozonioccior | brepp
@@ -1601,6 +1606,7 @@ mming taco | swimming taco
 Monopolyjamorous | polyjamorous
 morous | polyjamorous
 morr | more
+mpault year | compault year
 mpkincorns-on-the-cord | ecord
 mula yawn | formula yawn
 my decapote | ecapote
@@ -1970,4 +1976,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1638|sog layer", "bake Americal Cylindril", "urhythe", ["effective angry worm", "utter"]] ---
+--- Seed: ["1639|cloist", "bilitititition page", "reevorg", ["ffwich", "dubchemicircle", "mpault year", "decalexapress cake"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1636 - December 13, 2026 10:45 PM CT
+UNICYCLIST DICTIONARY v1637 - December 14, 2026 07:53 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3135,6 +3135,8 @@ sog minimizer (n.) - towel
 sog nozzle (n.) - a showerhead or faucet
 
 sog repellant (n.) - hydrophoic coating
+
+sog stratum (n.) - water table
 
 Sog-Away (p.n.) - popular brand of paper towels
 

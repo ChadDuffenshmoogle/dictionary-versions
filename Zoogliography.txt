@@ -155,6 +155,7 @@ zummer
 /gifs/grief-geomething
 a fly with detriment
 a gun
+a leg
 a watchen
 abus
 aceggchee
@@ -780,6 +781,7 @@ dendessasth, dormsdastu
 deniand wing
 dettiomplum
 dishmicantude
+dnyunake
 dobia
 doomforryinespoob
 driniogismand
@@ -1161,12 +1163,14 @@ zoostrainio
 . Pough | C. D. Pough
 a day | away
 a pencil in | encil in
+a space | kaboompa space
 a-cheeburg | cheeburg
 A.M.F | B.A.M.F
 able | arle
 aboompa | kaboompa
 acity | elevenacity
 acontue | racontue
+actic | atic
 ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
@@ -1351,6 +1355,7 @@ eband | mebander
 ecapitates | ecapitated
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
+echerplyrizzler | izzle
 eckleSandwich | dwich
 ecorous | Indecorous
 ecrois'wich | crois
@@ -1560,6 +1565,7 @@ machings | CA-ching
 maekluzaphe | maekluzaphed
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+making | ruckmaking
 mala | MAGA
 manderstatial | interstatial
 mannequinely | inely
@@ -1605,6 +1611,7 @@ nkspilk | inkspill
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
 ntasesquess | sesque
+ntershoob | intershoob
 nteur | neur
 nti-coupon | anti-coupon
 ntial | supressential
@@ -1633,6 +1640,7 @@ omba | bomba
 ombus | dian Borbrhombus
 ombyo | Combyo
 omedioke | medioke
+ommander | JCmander
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
@@ -1657,6 +1665,7 @@ opedian rhythmia | opedia
 opoly | zeldopoly
 optoner | Nooptoner
 or lives
+orahmbus | irambus
 ordabesquarehouse | squarehouse
 ordieding theetricegg | trice
 ordle! | Clordle
@@ -1929,9 +1938,10 @@ ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Me
 yorick | poor yorick
 yrizzito | drizzito
 ys track | dys track
+yunbun | culvstardnyunbun
 zeldopolyplug | zeldopoly
 zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1631|lawn sogger", "forbontic", "nt: stag", ["ilale", "incorn", "quesch", "rnamcroissances", "ecapitates", "are of the bridged", "wn sogger", "renroc"]] ---
+--- Seed: ["1632|vanity sogger", "a leg", "dnyunake", ["yunbun", "orahmbus", "making", "a space", "ntershoob", "actic", "ommander", "echerplyrizzler"]] ---

@@ -287,6 +287,7 @@ earsomethington
 easonably properater
 East Skistatiche
 East Skistatizations
+eat traprano
 eburger
 ecapitated
 editortriate
@@ -1125,6 +1126,7 @@ way thebunce
 wo cung
 worcher
 wraica Boodobonty
+Wyounch dechathe duxing
 Xia Loush
 xolien
 xonetes Cal
@@ -1169,6 +1171,7 @@ aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
 agger | McJagger
+ailable | violable
 ainbow dash | rainbow dash
 aining | elf-sustaining
 aisingle Coneball | eyeangle Coneball
@@ -1199,6 +1202,7 @@ aroosted | hoosted
 aseine | caseine
 ashingle | hingle
 asis | Sis
+asseroke | casseroke
 at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
@@ -1480,6 +1484,7 @@ ircusized | Circusized
 is bad procrasty | crasty
 is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
+isingles | singles
 Island | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ispose | spose
 istea | Haistea
@@ -1703,6 +1708,7 @@ quill a funeral | I will a funeral
 quine | aquine
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
+r & quarter | quarter
 r the La Borbrhombus | J. C. La Borbrhombus
 r wer | er wer
 ra effect | dra effect
@@ -1713,6 +1719,7 @@ rating | choperating
 raven | gaven
 rby angry bush | ry bush
 rcovergize | overgize
+rd cluzzle | cluzzle
 rdastinator | crastinator
 rdier | OneCardier
 re slung tacoyakish | tacoyaki
@@ -1837,6 +1844,7 @@ to kill issue
 todeautogooz | autogooz
 tombplacebogus | placebogus
 tone | tobe
+toner | ioner
 touffe | stouffe
 tradamus | Postradamus
 train | contraindict
@@ -1909,4 +1917,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1625|kitch", "bcycling Wedness", "l pooe", ["clopedian Borgabehered", "a pencil in", "lth detrimental", "worm"]] ---
+--- Seed: ["1626|crothers", "eat traprano", "Wyounch dechathe duxing", ["ailable", "toner", "rd cluzzle", "r & quarter", "asseroke", "isingles"]] ---

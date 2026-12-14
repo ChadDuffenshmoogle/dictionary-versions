@@ -228,6 +228,7 @@ cling and Liste
 clopediacre
 clor
 Clossworde!
+come
 convening
 corn
 corner soup
@@ -916,6 +917,7 @@ king api
 Kirdearth
 kito-zoone
 koyger
+ktodwitaked
 L + gret
 l pooe
 lary wensm
@@ -1963,4 +1965,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1636|sognami", "phus", "ew wilistande", ["ecrois", "phist", "he Unicychronologics", "linguist", "beard knife", "venie", "lorne"]] ---
+--- Seed: ["1637|sog stratum", "come", "ktodwitaked", []] ---

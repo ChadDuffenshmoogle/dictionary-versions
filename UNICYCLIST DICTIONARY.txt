@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1626 - December 13, 2026 10:19 PM CT
+UNICYCLIST DICTIONARY v1627 - December 13, 2026 10:27 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3123,6 +3123,8 @@ sog (v.) - to be sopping wet.
 sog (n.) - an instance of something being made wet
 - Example: "The beachgoer wanted all the best for his sandcastle, but it inevitably was the victim of nature's indifferent sog."
 ---------------------------------------------
+
+sog minimizer (n.) - towel
 
 ---------------------------------------------
 somatosomatic (adj.) - when you thought a condition was psychosomatic but turns out it's entirely physical.

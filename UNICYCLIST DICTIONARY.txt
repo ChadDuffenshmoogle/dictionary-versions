@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1633 - December 13, 2026 10:36 PM CT
+UNICYCLIST DICTIONARY v1634 - December 13, 2026 10:40 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3323,6 +3323,8 @@ sue (v.) - surrender
 Sullabus (n.) - the syllabus for a class taught by Toby Sullivan
 
 sunsk (n.) - slang for sunscreen
+
+super sogger (n.) - power washer
 
 supercycle (n.) - the person who invited you to the Unicyclists
 

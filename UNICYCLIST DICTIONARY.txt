@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1628 - December 13, 2026 10:28 PM CT
+UNICYCLIST DICTIONARY v1629 - December 13, 2026 10:28 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1069,6 +1069,8 @@ descendor (n.) - a machine that moves people to floors of a building by moving d
 desmall (v.) - (transitive) to turn off a sceondary light source of one's domicile.
 	Antonyms: ensmall
 ---------------------------------------------
+
+desog (v.) - to dry, especially by wringing out
 
 despepperizer (n.) - a handheld vacuum cleaner
 

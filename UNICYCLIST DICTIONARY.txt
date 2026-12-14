@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1629 - December 13, 2026 10:28 PM CT
+UNICYCLIST DICTIONARY v1630 - December 13, 2026 10:29 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3127,6 +3127,8 @@ sog (n.) - an instance of something being made wet
 ---------------------------------------------
 
 sog minimizer (n.) - towel
+
+sog nozzle (n.) - a showerhead or faucet
 
 Sog-Away (p.n.) - popular brand of paper towels
 

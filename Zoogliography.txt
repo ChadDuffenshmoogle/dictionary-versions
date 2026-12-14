@@ -491,6 +491,7 @@ perslappapen out of the
 pertainty
 phemics
 philian
+phus
 pict
 pistancers
 pistands
@@ -819,6 +820,7 @@ es L.A.M.T
 esourge
 estichievertaling
 euvre onioniall
+ew wilistande
 eximedis
 exoocobee
 eyes
@@ -1234,6 +1236,7 @@ baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bbler | gibbler
+beard knife | ard knife
 beat Americationary | beat Americatio
 beatle | meatle
 befungerswärme | hungerswärme
@@ -1364,6 +1367,7 @@ echeese | "The mouse who chooses the trap has no right to complain of the cheese
 echerplyrizzler | izzle
 eckleSandwich | dwich
 ecorous | Indecorous
+ecrois | crois
 ecrois'wich | crois
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 edale | skedale
@@ -1452,6 +1456,7 @@ hanize | diaphotothanize
 hardcore | hardcore Frisbee
 he DuS' | the DuS'
 he Forgort | forgort
+he Unicychronologics | logics
 heart | from the top of my heart
 hebag | e bag
 heburger | eburger
@@ -1546,6 +1551,7 @@ leeringle Conner
 legster | legsterity
 libernum | hibernum
 licovergize | rcovergize
+linguist | unicyclinguist
 linkedIndecorous | edIndecorous
 lism | lim
 list | gist
@@ -1559,6 +1565,7 @@ lomobile | allomobile
 longworm | longwormism
 loose | waterloose
 lopedianchor | medianchor
+lorne | forlorner lounge
 losh | glosh
 loyee | employee
 lth detrimental | detrimental
@@ -1709,6 +1716,7 @@ pensatio | pensio
 Perpoundem fordle
 perschen | porschen
 phabrothe | brothe
+phist | phisticated
 phoria | disphoria
 pista | pistands
 pistandary alcolade | alcolade
@@ -1922,6 +1930,7 @@ ursday | FahThursday
 usized | Circusized
 usquonteur | Raquonteur
 utle | butle
+venie | conveniency
 ver criminal | e never criminal boss
 Vers
 versquip | sesquip
@@ -1954,4 +1963,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1636|sog repellant", "ntaverage bush", "r liog th yous", ["llify"]] ---
+--- Seed: ["1636|sognami", "phus", "ew wilistande", ["ecrois", "phist", "he Unicychronologics", "linguist", "beard knife", "venie", "lorne"]] ---

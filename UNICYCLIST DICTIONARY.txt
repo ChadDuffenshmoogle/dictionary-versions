@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1635 - December 13, 2026 10:44 PM CT
+UNICYCLIST DICTIONARY v1636 - December 13, 2026 10:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3137,6 +3137,8 @@ sog nozzle (n.) - a showerhead or faucet
 sog repellant (n.) - hydrophoic coating
 
 Sog-Away (p.n.) - popular brand of paper towels
+
+sognami (n.) - tsunami
 
 ---------------------------------------------
 somatosomatic (adj.) - when you thought a condition was psychosomatic but turns out it's entirely physical.

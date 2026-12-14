@@ -583,6 +583,7 @@ sweating bang
 t around McDonalism
 t know cawyatt
 t make a pet
+taco
 Talbotter'zza
 tarade
 taraditu!
@@ -789,6 +790,7 @@ dubirkey
 dutorcasparilo!
 dy stung
 Dyeanintraphy
+e calsegootiblogle
 e-eyeada
 ead ho candery
 eanche
@@ -1650,6 +1652,7 @@ oner | ioner
 ones of laughte | f laughte
 onkrolling in the DuS' | the DuS'
 onmance rating taco | rating
+onscendor | descendor
 onsign | monsign
 ontraductor | contraductor
 oochie | boochie
@@ -1820,6 +1823,7 @@ sounds | sound-sounding
 South | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 spaghetti | spaghettiquette
 spaghettiquettiqueer | spaghettiquette
+sphoristian Joe | an Joe
 spleering away | spleering
 spose-it-tion | dispose-it-tion
 sproinks | croinks
@@ -1845,6 +1849,7 @@ t grillswitch | krillswitch
 t to compah | s to compah
 tabon | mastabon
 taponymous | ponymous
+tarian | itarian
 tblatt | echatblatt
 tchewstunt quadrad | quadrad
 teef | seef
@@ -1944,4 +1949,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1632|vanity sogger", "a leg", "dnyunake", ["yunbun", "orahmbus", "making", "a space", "ntershoob", "actic", "ommander", "echerplyrizzler"]] ---
+--- Seed: ["1633|skog", "taco", "e calsegootiblogle", ["tarian", "sphoristian Joe", "onscendor"]] ---

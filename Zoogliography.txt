@@ -464,6 +464,7 @@ nlight Spending
 Norahmbus Quarto
 nostumous
 ntaverage bush
+nterstand
 ntucky Illing bangs
 nvistatial L
 o whom of which manoem
@@ -992,6 +993,7 @@ ortickee
 orty
 osiamediplanchemev Joe
 ostullipste
+oteinger
 oushies
 oussouterad fowl
 p'pmpt
@@ -1187,6 +1189,7 @@ able | arle
 aboompa | kaboompa
 acity | elevenacity
 acontue | racontue
+acquelinquorrel | quorrel
 actic | atic
 ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
@@ -1257,6 +1260,7 @@ Boing | Boingby
 bomba | Boomba
 boomparine | oompa
 borge | worge
+bow dash | ainbow dash
 bplace | tombplace
 break a leg | don't break a leg
 breale | breal
@@ -1661,6 +1665,7 @@ ogist | gist
 ogol | pogol
 ogpile | zoogpile
 oilale | pourtnoilale
+ok a leg | Can't look a leg
 oking | food-looking
 olantea | alantea
 ologist | aeologist
@@ -1978,4 +1983,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1640|cloist the sails", "ambillionary", "boosasperacric", []] ---
+--- Seed: ["1641|synexics", "nterstand", "oteinger", ["ok a leg", "bow dash", "acquelinquorrel"]] ---

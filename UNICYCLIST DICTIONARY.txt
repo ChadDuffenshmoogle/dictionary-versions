@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1640 - December 14, 2026 04:39 PM CT
+UNICYCLIST DICTIONARY v1641 - December 15, 2026 10:00 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3376,6 +3376,8 @@ swimming taco (n.) - a walking fish taco
 swineshredder (n.) - a pulled pork sandwich
 
 sxc (abbr.) - abbreviation of sexy
+
+synexics (n.) - the mechanics of materials or continua, continuum mechanics
 
 table tennis elbow (n.) - condition of overuse of the elbow joint, particularly from going sweaty tryhard in casual ping pong
 

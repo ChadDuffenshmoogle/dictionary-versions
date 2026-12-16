@@ -547,6 +547,7 @@ rrel
 rse is alive diseased
 rtem
 ry bush
+s don't Believe
 s of sand
 s to compah
 sadillowcase chase
@@ -1114,6 +1115,7 @@ tato of torserig
 ted haira
 temorn thee
 th Dakirdn't Agacent
+th th maxic
 theer
 themifific
 Thewn
@@ -1576,6 +1578,7 @@ larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
 le a dead horse | key dead horse
+lean Joe | Mean Joe
 leering | spleering
 leeringle Conner
 legster | legsterity
@@ -1690,6 +1693,7 @@ ombus | dian Borbrhombus
 ombyo | Combyo
 omedioke | medioke
 ommander | JCmander
+omparine | boomparine
 on a twinkie
 onaire | Portillionaire
 oncrastinator | concrastinator
@@ -2005,4 +2009,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1644|nand", "nes of theory", "in frun", ["dumbment Day", "wen Botlina Coneball", "or a dead horse never", "like a dead horse", "icon"]] ---
+--- Seed: ["1645|xor", "s don't Believe", "th th maxic", ["lean Joe", "omparine"]] ---

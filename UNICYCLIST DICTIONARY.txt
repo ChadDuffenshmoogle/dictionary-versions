@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1649 - December 16, 2026 09:56 AM CT
+UNICYCLIST DICTIONARY v1650 - December 16, 2026 09:57 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3644,6 +3644,8 @@ uncriminating (adj.) - describing something that indicates you are not guilty of
 ---------------------------------------------
 
 uncrustor (v.) - buying a great multitude of Smucker's Uncrustables Peanut Butter and Jelly Sandwiches for your personal inventory
+
+undead bolt (n.) - a live bolt that has since been repaired + bolts used to resurrect
 
 undercop civilicover (n.) - a civilian dressing as a cop dressing as a cover
 

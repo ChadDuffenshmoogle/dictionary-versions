@@ -324,6 +324,7 @@ equent grillswitcheddar
 er the certainty
 er the La Borgotterzone
 ercover chee
+esio
 esquivaldessert
 ex-expatriangus burg
 exas Missitude
@@ -980,6 +981,7 @@ MuhThum
 n Wiiss
 NahThruthemisien
 Napritianimaeo
+nce Uniss
 ne Flane
 nelpple
 ng wa rot
@@ -1611,6 +1613,7 @@ linguist | unicyclinguist
 linkedIndecorous | edIndecorous
 lism | lim
 list | gist
+lity stunt octuple | stunt octuple
 lives | a watched dead horse never lives
 lize | rlize
 llify | llity
@@ -1724,6 +1727,7 @@ one way to be Frisbee | to be Frisbee
 one-percycle | Cycle
 oner | ioner
 ones of laughte | f laughte
+onger | oner
 onkrolling in the DuS' | the DuS'
 onmance rating taco | rating
 onscendor | descendor
@@ -2037,4 +2041,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1650|undead bolt", "dubu", "ven Hund", ["urgery", "kleSandwich", "ad Cycle", "fs/griece", "Kens"]] ---
+--- Seed: ["1651|back cover", "esio", "nce Uniss", ["onger", "lity stunt octuple"]] ---

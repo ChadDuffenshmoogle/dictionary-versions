@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1650 - December 16, 2026 10:34 AM CT
+UNICYCLIST DICTIONARY v1651 - December 16, 2026 11:28 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -311,6 +311,8 @@ baceggeggchecrois (n.) - bacon egg egg and a chee in a croissant
 baceggJ.C.crois (n.) - bacon egg and a joseph chee on a croissant.
 
 bacheggle (n.) - Cyrilism of baceggchebag
+
+back cover (expr.) - said after a story or situation is complete; book equivalent of "roll credits"
 
 ---------------------------------------------
 baconeggandachee'e (n.) - genecized term for breakfast sandwich

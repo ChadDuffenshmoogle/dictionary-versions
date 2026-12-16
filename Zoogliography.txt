@@ -282,6 +282,7 @@ dover my heart
 drilicop
 drizza
 drizzal
+dubu
 Durr
 dying Grave's
 dys trainer
@@ -1162,6 +1163,7 @@ urifilk
 ut te
 utourg
 ve traverig
+ven Hund
 vigmalt
 vigrus
 vwas sculo
@@ -1211,6 +1213,7 @@ acity | elevenacity
 acontue | racontue
 acquelinquorrel | quorrel
 actic | atic
+ad Cycle | Cycle
 ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
@@ -1476,6 +1479,7 @@ fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
 freeman | freement
+fs/griece | griece
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
 GAGA | gada
@@ -1582,11 +1586,13 @@ kaboompault year | kaboompa
 Kalbitates | DeKalbitated
 kaspoot | spoot
 Katter | Kit Katter
+Kens | tens
 kill issue | krill issue
 kincomedioke | omedioke
 king
 Kingitos | pringitos
 klahoma Massalted | ma Massalted
+kleSandwich | eckleSandwich
 l cunnelism | cunnelism
 labama Northy
 land Rhode Islands | Island
@@ -1989,6 +1995,7 @@ uorrel | quorrel
 uotin' time | It's Quotin' time
 upiary | taupiary
 urger | surger
+urgery | urger
 urkwee | Murkwee
 ursday | FahThursday
 usized | Circusized
@@ -2030,4 +2037,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1649|livebolt", "tupified", "ander Porentratizookle", ["oompts!", "ands", "t's Quotin' up"]] ---
+--- Seed: ["1650|undead bolt", "dubu", "ven Hund", ["urgery", "kleSandwich", "ad Cycle", "fs/griece", "Kens"]] ---

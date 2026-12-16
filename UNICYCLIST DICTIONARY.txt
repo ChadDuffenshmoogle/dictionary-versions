@@ -2319,7 +2319,7 @@ Etymology: NAND and AND, OR and NOR, XOR and XNOR all having the same output of 
 
 ---------------------------------------------
 nandorand / nororor / xnororxor (conjunction) - expressing two elements to be taken in any combination of presence or absence
-- Example: "I'd like shrimp nandorand chocolate" said the person who liked shrimp, chocolate, chocolate-covered shrimp, as well as an empty plate.
+- Example: "I'd like shrimp nandorand chocolate" said the person who liked shrimp, chocolate, shrimp-covered chocolate, as well as an empty plate.
 Etymology: NAND or AND, NOR or OR, XNOR or XOR all having the same output of 1111 in the truth table
 ---------------------------------------------
 

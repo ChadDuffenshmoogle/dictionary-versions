@@ -344,6 +344,7 @@ frobblersationary
 from the Three-ender
 fugerate
 g appraiser
+g togetherology
 garignature
 ggeggchebun
 Gilbert care Washington
@@ -1120,6 +1121,7 @@ tosedayper
 tosous
 tosvert
 totio
+tozar
 trasomego
 tris
 Tsart
@@ -1203,6 +1205,7 @@ aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
+Again | cyndrica Again
 agger | McJagger
 ailable | violable
 ainbow dash | rainbow dash
@@ -1459,12 +1462,14 @@ GAGA | gada
 gaji | Gabi
 garignatured servitude
 geese" | feese
+ggchemuff | eggchemuff
 ggchesaus | croiseggchesaus
 gglegum | bugglegum
 ght from the chase | the chase
 giant | wagiant
 gific | ific
 gler | fler
+golpear | golpear el heno
 goomba | Boomba
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
@@ -1531,6 +1536,7 @@ ircusized | Circusized
 is bad procrasty | crasty
 is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
+isease | stative diseased
 isingles | singles
 Island | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ispose | spose
@@ -1606,6 +1612,7 @@ manderstatial | interstatial
 mannequinely | inely
 manner | mander
 Massalted | assalted
+mate | imate
 mbillness | cambillness
 mbre | more
 mcrois | carnamcrois
@@ -1777,6 +1784,7 @@ racultured servitudinal | culture
 raint | subsequent restraint
 rating | choperating
 raven | gaven
+rbacchebag | hebag
 rby angry bush | ry bush
 rcovergize | overgize
 rd cluzzle | cluzzle
@@ -1784,6 +1792,7 @@ rdastinator | crastinator
 rdier | OneCardier
 re slung tacoyakish | tacoyaki
 reache | treache
+read | dead
 reak peace | wreak peace
 reakfast-for-dinner | breakfast-for-dinner
 ree-ender | chee-ender
@@ -1884,6 +1893,7 @@ syphus | Declisyphus
 t grillswitch | krillswitch
 t to compah | s to compah
 tabon | mastabon
+tamagodacher | tamagodachi
 taponymous | ponymous
 tarian | itarian
 tblatt | echatblatt
@@ -1988,4 +1998,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1642|fake estate", "irby and Montally", "gchannes", ["trigmania", "llioneric"]] ---
+--- Seed: ["1643|xand / xnor", "g togetherology", "tozar", ["ggchemuff", "isease", "mate", "golpear", "tamagodacher", "read", "rbacchebag", "Again"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1647 - December 16, 2026 09:47 AM CT
+UNICYCLIST DICTIONARY v1648 - December 16, 2026 09:53 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3374,6 +3374,11 @@ supmeanik (n.) - someone who goes beyond everyday meanness
 supraessential / supressential (adj.) - not strictly necessary
 
 surger (v.) - /'sɹ̠d̠ʒɹ̠/ to operate upon surgically
+
+---------------------------------------------
+surrect (v.) - to bring something that was never alive to life
+- Example: "It's alive!!!" - Victor Frankenstein, surrector
+---------------------------------------------
 
 sven worde! (inter.) - used as an exclamation for when something is really bad
 

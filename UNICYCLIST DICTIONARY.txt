@@ -3834,8 +3834,7 @@ xor (conjunction) - expressing two mutually exclusive elements, but exactly one 
 Yahtzeeconomy (n.) - the state of luck in a game of Yahtzee as it progresses
 
 ---------------------------------------------
-yakish yaccish (adj.) - characteristic of or resembling a yak
-Pronunciation: / yackish /
+yakish / yackish / yaccish (adj.) - characteristic of or resembling a yak
 ---------------------------------------------
 
 yakotaki (n.) - an octopus-flavored Taki

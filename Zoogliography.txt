@@ -303,6 +303,7 @@ editortriate
 ef occurencher
 eggchee'e
 eggcheebun
+eggcheepictomology
 eggchesauseggchevated
 eing and a dead
 elevellum
@@ -934,6 +935,7 @@ kito-zoone
 koyger
 ktodwitaked
 L + gret
+l der
 l pooe
 lary wensm
 leSabotoza
@@ -1191,6 +1193,7 @@ zoostrainio
 -doba | dobia
 -rot | B.O.T
 . Pough | C. D. Pough
+.A B.A.R.B.E.R.A | C. L.A B.A.R.B.E.R.A
 a day | away
 a pencil in | encil in
 a space | kaboompa space
@@ -1259,6 +1262,7 @@ axxing | willmaxxing
 baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
+bama Northe | labama Northy
 bbler | gibbler
 beard knife | ard knife
 beat Americationary | beat Americatio
@@ -1350,6 +1354,7 @@ d-sounding | sound-sounding
 D. Pough | C. D. Pough
 Dakota Kentultimate | Kentultimate
 Dakota New Jersey Flori | jerse
+dard knife | ard knife
 Dasher | dwasher
 dast | dasty
 dead horse bush | beat around the dead horse bush
@@ -1921,6 +1926,7 @@ the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
 the room | the dead horse in the room
 the-cord | ecord
+theory | die on theory
 thiever cake | thiever
 Threego Threego and bal | Threego
 thrishting | inchrishting
@@ -1980,6 +1986,7 @@ usized | Circusized
 usquonteur | Raquonteur
 utle | butle
 utter | atter
+ve twixt | netive twixt
 venie | conveniency
 ver criminal | e never criminal boss
 Vers
@@ -2014,4 +2021,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1646|nandorand xnororxor", "claudecay", "imed", ["oard", "clopedian Joe", "gliothèque"]] ---
+--- Seed: ["1646|nandorand / nororor / xnororxor", "eggcheepictomology", "l der", ["ve twixt", "bama Northe", "dard knife", ".A B.A.R.B.E.R.A", "theory"]] ---

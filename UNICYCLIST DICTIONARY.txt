@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1648 - December 16, 2026 09:53 AM CT
+UNICYCLIST DICTIONARY v1649 - December 16, 2026 09:56 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2085,6 +2085,11 @@ liquible (adj.) - unable to stick to one cohesive story
 liquific (adj.) - prone to oversharing; overly talkative
 
 lithuania-centric (adj.) - focusing disproportionally on or excessively favorable toward lituania
+
+---------------------------------------------
+livebolt (n.) - 1. a deadbolt lock that is broken
+2. bolts used to surrect, e.g. on Frankenstein's monster
+---------------------------------------------
 
 LMAO (acr.) - Love Myself And Others
 

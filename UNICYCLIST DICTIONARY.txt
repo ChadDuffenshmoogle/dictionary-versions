@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1647 - December 15, 2026 11:40 PM CT
+UNICYCLIST DICTIONARY v1647 - December 16, 2026 09:47 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2308,6 +2308,7 @@ nand (conjunction) - expressing two elements NOT to be taken together, but eithe
 ---------------------------------------------
 nandandand / orandnor / xorandxnor (conjunction) - expressing two elements to be NOT taken in any combination of presence or absence
 - Example: "I'd like shrimp xorandxnor chocolate," said the person who disliked shrimp, disliked chocolate, disliked chocolate-covered shrimp, and disliked an empty plate. Some people you just can't satisfy.
+- Example: "What's my favorite combinatorial conjunction? I'm torn. I'd have to say xnor xorandxnor xnororxor."
 Etymology: NAND and AND, OR and NOR, XOR and XNOR all having the same output of 0000 in the truth table
 ---------------------------------------------
 

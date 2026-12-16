@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1646 - December 15, 2026 11:19 PM CT
+UNICYCLIST DICTIONARY v1647 - December 15, 2026 11:40 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2303,6 +2303,12 @@ Nahll (p.n.) - newhall
 ---------------------------------------------
 nand (conjunction) - expressing two elements NOT to be taken together, but either or neither is fine.
 - Example: "I'd like a peanut butter nand jelly sandwich," said the man who liked peanut butter sandwiches and jelly sandwiches as well as plain bread.
+---------------------------------------------
+
+---------------------------------------------
+nandandand / orandnor / xorandxnor (conjunction) - expressing two elements to be NOT taken in any combination of presence or absence
+- Example: "I'd like shrimp xorandxnor chocolate," said the person who disliked shrimp, disliked chocolate, disliked chocolate-covered shrimp, and disliked an empty plate. Some people you just can't satisfy.
+Etymology: NAND and AND, OR and NOR, XOR and XNOR all having the same output of 0000 in the truth table
 ---------------------------------------------
 
 ---------------------------------------------

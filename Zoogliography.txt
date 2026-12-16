@@ -229,6 +229,7 @@ cinnabeat Again
 cinnamunchable
 cinnamunchin'
 Clabberg
+claudecay
 cling and Liste
 clopediacre
 clor
@@ -911,6 +912,7 @@ ight
 ignescrod
 ilbod
 imatch
+imed
 in frun
 inbeicarqisre?
 ing thlogerpinnakoy
@@ -1312,6 +1314,7 @@ clexical Joe | xical Joe
 clexicon the land | exicon
 clock | cloce
 clopedian Borgabehered | an Borgabehered
+clopedian Joe | glopedian Joe
 clore | cloce
 cluzzle | clossword cluzzle
 co by
@@ -1474,6 +1477,7 @@ ght from the chase | the chase
 giant | wagiant
 gific | ific
 gler | fler
+gliothèque | zoogliothèque
 golpear | golpear el heno
 goomba | Boomba
 goosh kaspoocy | spoocy
@@ -1672,6 +1676,7 @@ nuend | innuend
 nuinely | inely
 o Hong Shoo! | Xiao Hong Shoo!
 oach | coach
+oard | tard
 obiography | biographe
 obs dozen | two robs dozen
 ocessor | word processor
@@ -2009,4 +2014,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1645|xor", "s don't Believe", "th th maxic", ["lean Joe", "omparine"]] ---
+--- Seed: ["1646|nandorand xnororxor", "claudecay", "imed", ["oard", "clopedian Joe", "gliothèque"]] ---

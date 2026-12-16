@@ -636,6 +636,7 @@ triconta is cake
 tricontana Ohio Georgia
 ts Marylander-in-chee
 tuna of my decapitates
+tupified
 two robs dozen
 u candypumpkincorn
 u print
@@ -701,6 +702,7 @@ alquesqueurse
 an Peradia
 an riscrushtilin app
 and fre
+ander Porentratizookle
 anequareaf
 ang annee
 Ange
@@ -1235,6 +1237,7 @@ ameggchebag | baceggchebag
 amiacablesquip | amiacable
 an Joe | Mean Joe
 and teef | nd teef
+ands | anes
 andsLinkedinfluencers | linkedinfluencer
 andwich | dwich
 anes | ones
@@ -1726,6 +1729,7 @@ oogous | zoogous
 ooking | oking
 oompa | kaboompa
 oompault years | compault year
+oompts! | Badoompts!
 oople | Goople
 oozles | anywhoozles
 opedia | clopediacre
@@ -1916,6 +1920,7 @@ sure | sue
 syphus | Declisyphus
 t grillswitch | krillswitch
 t to compah | s to compah
+t's Quotin' up | tin' up
 tabon | mastabon
 tamagodacher | tamagodachi
 taponymous | ponymous
@@ -2025,4 +2030,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1648|surrect", "ctive thoughball", "gertneussage", []] ---
+--- Seed: ["1649|livebolt", "tupified", "ander Porentratizookle", ["oompts!", "ands", "t's Quotin' up"]] ---

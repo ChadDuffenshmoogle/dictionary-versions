@@ -600,6 +600,7 @@ t around McDonalism
 t know cawyatt
 t make a pet
 taco
+take a horse is in of t
 Talbotter'zza
 tarade
 taraditu!
@@ -947,6 +948,7 @@ liong
 liquopot
 lit Alal
 llity
+logethe ey
 logreh-wrowderslesity
 losegina
 Lounulvet
@@ -2021,4 +2023,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1646|nandorand / nororor / xnororxor", "eggcheepictomology", "l der", ["ve twixt", "bama Northe", "dard knife", ".A B.A.R.B.E.R.A", "theory"]] ---
+--- Seed: ["1647|nandandand / orandnor / xorandxnor", "take a horse is in of t", "logethe ey", []] ---

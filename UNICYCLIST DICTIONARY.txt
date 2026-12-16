@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1642 - December 15, 2026 10:28 PM CT
+UNICYCLIST DICTIONARY v1643 - December 15, 2026 10:47 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3802,6 +3802,12 @@ WTF (acr.) - With The Family
 wuantum (adv.) - at one's own convenience.
 
 wujivye (alt.) - hyperfricativancy of 'would it be'
+
+---------------------------------------------
+xand / xnor (conjunction) - expressing two elements to be taken together or neither. But not only one without the other.
+- Example: "I'd like a peanut butter xand jelly sandwich," said the man who liked PB&Js as well as plain bread.
+Pronunciation: /ex-and, ex-nor or zand, z'nor (use both pronunciations or neither)/
+---------------------------------------------
 
 Xiao Hong Shoo! (inter.) - phrase to shout when leaving, particularly after having spouted copious nonsense and flying away face-up
 

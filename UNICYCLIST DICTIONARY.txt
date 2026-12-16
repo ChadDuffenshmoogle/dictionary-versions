@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1645 - December 15, 2026 10:53 PM CT
+UNICYCLIST DICTIONARY v1646 - December 15, 2026 11:08 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2303,6 +2303,13 @@ Nahll (p.n.) - newhall
 ---------------------------------------------
 nand (conjunction) - expressing two elements NOT to be taken together, but either or neither is fine.
 - Example: "I'd like a peanut butter nand jelly sandwich," said the man who liked peanut butter sandwiches and jelly sandwiches as well as plain bread.
+---------------------------------------------
+
+---------------------------------------------
+nandorand xnororxor (conjunction) - expressing two elements to be taken in any combination of presence or absence
+- Example: "I'd like shrimp nandorand chocolate" said the person who liked shrimp, chocolate, shrimp-covered chocolate, as well as an empty plate.
+Etymology: NAND or AND, NOR or OR, XNOR or XOR all having the same output of 1111 in the truth table
+Pronunciation: / nororor /
 ---------------------------------------------
 
 napervillain (n.) - a person from or residing in naperville

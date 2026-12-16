@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1643 - December 15, 2026 10:47 PM CT
+UNICYCLIST DICTIONARY v1644 - December 15, 2026 10:50 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2299,6 +2299,11 @@ Mutewoo (p.n.) - a streaming service in which movies are played completely silen
 myster (v.) - to obfuscate
 
 Nahll (p.n.) - newhall
+
+---------------------------------------------
+nand (conjunction) - expressing two elements NOT to be taken together, but either or neither is fine.
+- Example: "I'd like a peanut butter nand jelly sandwich," said the man who liked peanut butter sandwiches and jelly sandwiches as well as plain bread.
+---------------------------------------------
 
 napervillain (n.) - a person from or residing in naperville
 

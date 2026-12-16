@@ -388,6 +388,7 @@ indiction
 ioke
 ions
 iPhone dead horse
+irby and Montally
 ire Hawaii Iowa Alabama
 Island balangerswärme
 It's pop the bed
@@ -854,6 +855,7 @@ Gabi
 gactis
 gambion
 gamuflallowde
+gchannes
 gchouy
 Gente
 Geoupheen a yousuen
@@ -1576,6 +1578,7 @@ list | gist
 lives | a watched dead horse never lives
 lize | rlize
 llify | llity
+llioneric | ioner
 lmaxxing | axxing
 lnion | swellnions
 lobberstoner | clobberstone
@@ -1912,6 +1915,7 @@ touffe | stouffe
 tradamus | Postradamus
 train | contraindict
 treache | treach
+trigmania | questrigmania
 trish | thrish
 tund
 ture | sure
@@ -1984,4 +1988,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1641|synexics", "nterstand", "oteinger", ["ok a leg", "bow dash", "acquelinquorrel"]] ---
+--- Seed: ["1642|fake estate", "irby and Montally", "gchannes", ["trigmania", "llioneric"]] ---

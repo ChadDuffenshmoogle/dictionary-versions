@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1652 - December 16, 2026 10:37 PM CT
+UNICYCLIST DICTIONARY v1653 - December 16, 2026 10:47 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3737,6 +3737,11 @@ vigific (adj.) - (of a cause or ideal) stirring people to action
 Vigille & Tee (p.n.) - law firm taking courtroom justice into their own hands. They are not lisenced.
 
 vigit (v.) - to vigilantly visit (somewhere, something, or someone)
+
+---------------------------------------------
+vint condition (n.) - 1. state of an object when it becomes considered vintage
+2. the threshold of time at which a particular kind of object becomes vintage
+---------------------------------------------
 
 violable (adj.) - reasonably able to be accompanied by a viola
 

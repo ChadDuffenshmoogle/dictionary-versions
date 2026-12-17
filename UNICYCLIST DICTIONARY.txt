@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1654 - December 16, 2026 11:04 PM CT
+UNICYCLIST DICTIONARY v1655 - December 16, 2026 11:06 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3376,6 +3376,8 @@ sunsk (n.) - slang for sunscreen
 super sogger (n.) - power washer
 
 supercycle (n.) - the person who invited you to the Unicyclists
+
+super-duper-front-form-word (n.) - a front-form word two or more prefixes/suffixes added onto it
 
 supermarine (n.) - a naval vessel that travels *above* the water; a boat
 

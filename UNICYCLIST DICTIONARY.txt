@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1656 - December 17, 2026 08:52 AM CT
+UNICYCLIST DICTIONARY v1657 - December 17, 2026 04:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -479,6 +479,11 @@ breadache (n.) - when the last bit of bread in the bag gets all deformed
 breadche (n.) - a sandwich consisting of bread with a chee (grilled cheese)
 
 Breaders (p.n.) - Brothers of the Bread server
+
+---------------------------------------------
+breadth crumbs (n.) - dinner rolls
+Etymology: really really wide bread crumbs
+---------------------------------------------
 
 breakfast-for-dinner (n.) - a dinner consisting of dishes traditionally considered 'breakfast food'. does not include late-night breakfasts, which are primarily served later.
 

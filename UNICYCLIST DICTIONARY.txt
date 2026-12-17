@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1655 - December 16, 2026 11:06 PM CT
+UNICYCLIST DICTIONARY v1656 - December 17, 2026 08:52 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1193,6 +1193,11 @@ Dye n Dasher (n.) - Someone who dyed their hair, left residue behind, and escape
 dying of laughter at a funeral (expr.) - making light of a serious situation obliviously, foolishly, or carelessly
 
 dys track (n.) - an innovative new strategy for rap beefs where you write bad music on purpose and lose
+
+---------------------------------------------
+dysvibecoding (n.) - the practice of offloading critical thinking so much in one's AI use that you don't even know what to ask it, so you ask it what it should generate next for you, and lowkey you don't even read the response, you just say ok yeah do it
+- Example: "How to improve the app more, claude..." "Absolutely. But there's not anything more to improve. The best course of action is to take a break, since you've been working on this project for 5 hours." "Ugggggghhhh answer shorter.... actually whatever just do whatever to fix it and just push it to github and make no mistakes and whatever and... and...." Then he noticed he ran out of Claude credits and collapsed in exhaustion.
+---------------------------------------------
 
 e uribus plunum (expr.) - out of the multitude, a plum. A Latin phrase used as the motto for America in 1811 after a unanimous legislative vote.
 

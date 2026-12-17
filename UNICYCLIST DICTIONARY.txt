@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1653 - December 16, 2026 10:52 PM CT
+UNICYCLIST DICTIONARY v1654 - December 16, 2026 11:01 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -159,6 +159,11 @@ anti-coupon (n.) - a voucher that increases the price of a good or service. Core
 antifanity (n.) - respectful and edifying language
 
 antifound (adj.) - trivial or shallow
+
+---------------------------------------------
+anti-front-form word (n.) - a word that is based off an existing word but just with a prefix or suffix added onto it
+Etymology: anti-front-form of front-form word
+---------------------------------------------
 
 anti-ironing board (n.) - another word for an oven mitt
 

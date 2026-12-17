@@ -217,6 +217,7 @@ C. D'Poba'Denuckles
 cambient restra
 Can't look a leg
 canoeuvre!
+ch billnessenge
 chatlight from theory
 chchington South
 chemism
@@ -888,6 +889,7 @@ gragiquong cy
 gree
 gretrad
 grid-suares
+gril
 groff
 Gron
 growa Nooda
@@ -1912,6 +1914,7 @@ sificated
 singles | Raisingles
 sion | hion
 sionaire | onaire
+sity | -ity
 skeawnce | askeawnce
 skill issue | quill issue
 small | desmall
@@ -2058,4 +2061,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1654|anti-front-form word", "nes of gab", "killexinite", ["eehee", "le & Tee", "gunckly", "quarter & quaresquarter", "wyatt", "shington"]] ---
+--- Seed: ["1655|super-duper-front-form-word", "ch billnessenge", "gril", ["sity"]] ---

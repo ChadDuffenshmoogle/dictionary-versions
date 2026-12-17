@@ -516,6 +516,7 @@ phus
 pict
 pistancers
 pistands
+pitatizationary
 pmential renroc
 pogocycling
 pogocyclopedia
@@ -1169,6 +1170,7 @@ und Mong cing
 unde
 unfunrecre catble
 unioce
+upize
 upmefuzza
 ur ey
 urhythe
@@ -1522,6 +1524,7 @@ hanize | diaphotothanize
 hardcore | hardcore Frisbee
 he DuS' | the DuS'
 he Forgort | forgort
+he kettle Joe | pot calling the kettle Joe
 he Unicychronologics | logics
 heart | from the top of my heart
 hebag | e bag
@@ -1693,6 +1696,7 @@ nehead | phonehead
 nepping tacoyaki | tacoyaki
 New Mexicontuer
 nforch | forch
+ngerswärme | hungerswärme
 ngulario | Mozartriangulario
 nillain | dillain
 ning artile | artile
@@ -1724,6 +1728,7 @@ ogdra effectic
 ogist | gist
 ogol | pogol
 ogpile | zoogpile
+oiesis | misopoiesis
 oilale | pourtnoilale
 ok a leg | Can't look a leg
 oking | food-looking
@@ -2061,4 +2066,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1655|super-duper-front-form-word", "ch billnessenge", "gril", ["sity"]] ---
+--- Seed: ["1656|dysvibecoding", "pitatizationary", "upize", ["ngerswärme", "he kettle Joe", "oiesis"]] ---

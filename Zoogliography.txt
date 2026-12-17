@@ -401,6 +401,7 @@ ions
 iPhone dead horse
 irby and Montally
 ire Hawaii Iowa Alabama
+is bad press cake
 Island balangerswärme
 It's pop the bed
 J. C. D. Poughball
@@ -827,6 +828,7 @@ e-eyeada
 ead ho candery
 eanche
 egne
+eicard
 el a se untead
 el conectalphawger
 elliussedeijkhkjaw
@@ -1573,6 +1575,7 @@ indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
 innabeatle | beatle
+inoup | chinoup
 iogyundwasposeyeeptunde | spose
 ious | eous
 ip'n'dip | prescrip'n'dip
@@ -1696,6 +1699,7 @@ nehead | phonehead
 nepping tacoyaki | tacoyaki
 New Mexicontuer
 nforch | forch
+ngelo | Yalangelo
 ngerswärme | hungerswärme
 ngulario | Mozartriangulario
 nillain | dillain
@@ -1794,6 +1798,7 @@ owave | meh-crowave
 ozooger | zooger
 ozzle | izzle
 pad kid | dophypad kid
+papppen | penappapppen
 parcheeburg | cheeburg
 pardy | triple jeopardy
 pasta | pista
@@ -1939,6 +1944,7 @@ squares | Cristian Bordabesquares
 stable | crustable
 staint | ncrustaint
 Stands on thanize | hanize
+stashington | shington
 statial | 's Estatial
 stdecessor | postdecessor
 stein | to be Frankenstein
@@ -1968,6 +1974,7 @@ the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
 the room | the dead horse in the room
+the stack | the stack on a twinkie
 the-cord | ecord
 theory | die on theory
 thiever cake | thiever
@@ -2066,4 +2073,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1656|dysvibecoding", "pitatizationary", "upize", ["ngerswärme", "he kettle Joe", "oiesis"]] ---
+--- Seed: ["1657|breadth crumbs", "is bad press cake", "eicard", ["stashington", "the stack", "papppen", "ngelo", "inoup"]] ---

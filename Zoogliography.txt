@@ -466,6 +466,7 @@ ndre
 nepping artia
 neppingles
 nerbontaverbous
+nes of gab
 nes of theory
 netive twixt
 nicychrowing Gravenge
@@ -942,6 +943,7 @@ junever-doombiogeri tof
 kahft
 kewo cho cage
 khjkhjkhjkhjkast
+killexinite
 king api
 Kirdearth
 kito-zoone
@@ -1429,6 +1431,7 @@ edient | ingredient
 edIndecorous | Indecorous
 edinfluence | linkedinfluencer
 edy hears | f my hears
+eehee | ehee
 eese | feese
 ef wellnionoic cycle | Cycle
 effective angry worm | ffective
@@ -1510,6 +1513,7 @@ goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
 grorkirkenuine | grork
 guation | ambiguation page
+gunckly | chunckly
 h on | xon
 h yaccish | yakish yaccish
 hanize | diaphotothanize
@@ -1609,6 +1613,7 @@ land Rhode Islands | Island
 larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
+le & Tee | Vigille & Tee
 le a dead horse | key dead horse
 lean Joe | Mean Joe
 leering | spleering
@@ -1816,6 +1821,7 @@ q'de | de
 qchikchecrois | bacturqchikchecrois
 quarius | Engiquarius
 quarter | quarter & quarter
+quarter & quaresquarter | s Quarter
 quesch | squesch
 queusilla | queusillanimous
 quill a funeral | I will a funeral
@@ -1895,6 +1901,7 @@ seggchee-eyes | eggchee'e
 seggches | croiseggchesaus
 seggchevated | eggchesauseggchevated
 sh teeth | foolish teeth
+shington | Gilbert care Washington
 shippi | Pandora's shipping container
 shmangulariety | shmangulary
 shmapcornes | shmapcorn
@@ -2031,6 +2038,7 @@ with one | to kill two birds with one dead horse
 wn sogger | lawn sogger
 worg | forg
 worm | worg
+wyatt | t know cawyatt
 x wachinoup | chinoup
 xical Joe
 xicon | Cyclexicon
@@ -2050,4 +2058,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1653|vint condition", "ugets the light Spewser", "nnecon fler", []] ---
+--- Seed: ["1654|anti-front-form word", "nes of gab", "killexinite", ["eehee", "le & Tee", "gunckly", "quarter & quaresquarter", "wyatt", "shington"]] ---

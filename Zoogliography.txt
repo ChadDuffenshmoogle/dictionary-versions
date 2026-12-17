@@ -359,6 +359,7 @@ Gilbert care Washington
 gilburgequent Day
 gilburgmate
 gist
+gJ.C. L.A B.A.M.F
 glopedian Joe
 goostening and McDonald
 Great Americal
@@ -835,6 +836,7 @@ eniamer
 ens bunge
 entarooball al
 er's thre
+EREGRETIONSNALLY Amer
 erith Dash
 erpall
 erperscresquoter
@@ -1491,6 +1493,7 @@ GAGA | gada
 gaji | Gabi
 garignatured servitude
 geese" | feese
+ggchee | eggchee'e
 ggchemuff | eggchemuff
 ggchesaus | croiseggchesaus
 gglegum | bugglegum
@@ -1775,6 +1778,7 @@ over civcopcivcop | ilicover civcopcivcop
 over civilian | undercover civilian
 owave | meh-crowave
 ozooger | zooger
+ozzle | izzle
 pad kid | dophypad kid
 parcheeburg | cheeburg
 pardy | triple jeopardy
@@ -2044,4 +2048,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1651|back cover", "esio", "nce Uniss", ["onger", "lity stunt octuple"]] ---
+--- Seed: ["1652|front-form word", "gJ.C. L.A B.A.M.F", "EREGRETIONSNALLY Amer", ["ggchee", "ozzle"]] ---

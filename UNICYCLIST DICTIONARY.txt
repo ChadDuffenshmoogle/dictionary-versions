@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1651 - December 16, 2026 11:28 AM CT
+UNICYCLIST DICTIONARY v1652 - December 16, 2026 10:37 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1502,6 +1502,8 @@ froip (n.) - French onion dip
 from the top of my heart (expr.) - with little sincerity or thought
 
 frong (adj.) - wrong in french
+
+front-form word (n.) - a word that is based off an existing word but just with a prefix or suffix added onto it, e.g. proconcrastinator adds pro- to contrastinator
 
 --------------------------------------------- 
 froop juice (n.) - the milk left behind after consuming froot loops 

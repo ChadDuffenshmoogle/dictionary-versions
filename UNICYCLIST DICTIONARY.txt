@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1657 - December 17, 2026 04:45 PM CT
+UNICYCLIST DICTIONARY v1658 - December 17, 2026 11:44 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2689,6 +2689,8 @@ pre-credit montage (n.) - a movie
 pre-credits scene (n.) - the ending of a movie
 
 prehumous (adj.) - (of writing) published before the author is alive
+
+pre-post-credit scene (n.) - the post-credit scene at the tail end of the screening that plays just before the screening you came to watch. Get the end spoiled before the beginning!
 
 pre-pre-credit-montage montage (n.) - previews before a movie; the montage that's before the montage that's before the credits
 

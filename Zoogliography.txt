@@ -548,6 +548,7 @@ Raisingles
 rbontalarm
 re's Estative
 remove thoughba
+rgmateur
 rgument octuple
 rick
 rink, or liver
@@ -930,6 +931,7 @@ icounta
 ierigitio
 ight
 ignescrod
+ilberinule
 ilbod
 imatch
 imed
@@ -1967,6 +1969,7 @@ taponymous | ponymous
 tarian | itarian
 tblatt | echatblatt
 tchewstunt quadrad | quadrad
+tdecessor | stdecessor
 teef | seef
 teerer | temperer
 ter at Fredder
@@ -2020,6 +2023,7 @@ umpst | dumpst
 uncharcaner | charcane
 unchartmonger | chartmonger
 und fooboo | Fooboo
+under criminal boss | e never criminal boss
 under the traprano | erthe
 unforcine | forcine
 unge
@@ -2037,6 +2041,7 @@ usized | Circusized
 usquonteur | Raquonteur
 utle | butle
 utter | atter
+utter ther | erthe
 ve twixt | netive twixt
 venie | conveniency
 ver criminal | e never criminal boss
@@ -2073,4 +2078,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1657|breadth crumbs", "is bad press cake", "eicard", ["stashington", "the stack", "papppen", "ngelo", "inoup"]] ---
+--- Seed: ["1658|pre-post-credit scene", "rgmateur", "ilberinule", ["under criminal boss", "tdecessor", "utter ther"]] ---

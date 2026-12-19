@@ -864,7 +864,8 @@ def scrabble_status(term, scrabble_set):
 def build_dictionary_pdf(rows, out_path, version_label):
     """Writes the whole dictionary as a printed-book style PDF: a cover page, a "How to Use This
     Dictionary" page (explains the entry formatting with a real entry as the example), then two columns
-    of small serif type with a guide word in each top corner and a page number."""
+    of small serif type with a guide word in each top corner and a page number, then a back cover.
+    The PDF viewer's sidebar gets an A-Z list of bookmarks (not printed on the pages)."""
     from xml.sax.saxutils import escape
     from reportlab.lib.pagesizes import letter
     from reportlab.lib.units import inch
@@ -874,7 +875,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
     from reportlab.pdfbase.pdfmetrics import stringWidth
-    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, NextPageTemplate, PageBreak
+    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, NextPageTemplate, PageBreak, Spacer
 
     # A serif font with plain, bold and italic looks, like a printed dictionary. The first one found
     # is used; the built-in Times is the backup (it cannot show some special letters).
@@ -1064,6 +1065,22 @@ def build_dictionary_pdf(rows, out_path, version_label):
         spaced(canvas, 90, "THE UNICYCLIST DICTIONARY", font, 10, 3)
         canvas.restoreState()
 
+    # ---- back cover: same burgundy and gold border, with only the founding date ----
+    def draw_back_cover(canvas, doc):
+        canvas.saveState()
+        canvas.scale(page_w / cover_w, page_h / cover_h)
+        canvas.setFillColor(cover_bg)
+        canvas.rect(0, 0, cover_w, cover_h, stroke=0, fill=1)
+        canvas.setStrokeColor(gold)
+        canvas.setFillColor(gold)
+        canvas.setLineWidth(3)
+        canvas.rect(28, 28, cover_w - 56, cover_h - 56, stroke=1, fill=0)
+        canvas.setLineWidth(1)
+        canvas.rect(38, 38, cover_w - 76, cover_h - 76, stroke=1, fill=0)
+        canvas.setFont(italic, 16)
+        canvas.drawCentredString(cover_w / 2, cover_h / 2 - 6, "Established April 17, 2024")
+        canvas.restoreState()
+
     # ---- inside pages: thin lines between columns, guide words and page number at the top ----
     def draw_rules(canvas, doc):
         canvas.saveState()
@@ -1092,6 +1109,12 @@ def build_dictionary_pdf(rows, out_path, version_label):
             self.page_terms = {}   # page number -> the words on that page, in order
 
         def afterFlowable(self, flowable):
+            letter_mark = getattr(flowable, "letter_mark", None)
+            if letter_mark:   # A-Z bookmarks in the PDF viewer's sidebar (nothing is printed)
+                key = "letter-" + letter_mark
+                self.canv.bookmarkPage(key)
+                self.canv.addOutlineEntry(letter_mark, key, level=0)
+                self.canv.showOutline()   # open the sidebar when the PDF is opened
             term = getattr(flowable, "term", None)
             if term:
                 self.page_terms.setdefault(self.page, []).append(term)
@@ -1145,6 +1168,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
         PageTemplate(id="cover", frames=[cover_frame], onPage=draw_cover),
         PageTemplate(id="howto", frames=[Frame(side + 18, bottom, page_w - 2 * side - 36, page_h - top - bottom)]),
         PageTemplate(id="cols", frames=col_frames, onPage=draw_rules, onPageEnd=draw_header),
+        PageTemplate(id="back", frames=[Frame(0, 0, page_w, page_h)], onPage=draw_back_cover),
     ])
 
     story = howto_story + [NextPageTemplate("cols"), PageBreak()]
@@ -1154,10 +1178,13 @@ def build_dictionary_pdf(rows, out_path, version_label):
         first = first if first.isalpha() else "#"
         if first != current:
             current = first
-            story.append(Paragraph(escape(first), letter_style))
+            heading = Paragraph(escape(first), letter_style)
+            heading.letter_mark = first
+            story.append(heading)
         para = Paragraph(entry_markup(r), body)
         para.term = r["term"]
         story.append(para)
+    story += [NextPageTemplate("back"), PageBreak(), Spacer(1, 1)]   # the Spacer makes the back page exist
     doc.build(story)
 
 

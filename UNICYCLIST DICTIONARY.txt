@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1660 - December 18, 2026 10:12 PM CT
+UNICYCLIST DICTIONARY v1661 - December 18, 2026 10:12 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -649,6 +649,8 @@ cheeburg / cheeburber / burgcheebun (n.) - a cheeseburger
 cheeburgmaterpicktchupstardnyunbun (n.) - Whopper
 
 chee-ender (n.) - a diet devoid of chee, such as lactose-free, paleo, or vegan
+
+cheesable (adj.) - easily fooled
 
 chemiclore / chemiclor / kemiklor (n.) - knowledge of chemistry or chemical properties, especially obscure minutia of individual chemicals or materials
 

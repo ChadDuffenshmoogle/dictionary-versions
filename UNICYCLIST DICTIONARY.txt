@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1659 - December 18, 2026 10:01 PM CT
+UNICYCLIST DICTIONARY v1660 - December 18, 2026 10:12 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -21,6 +21,8 @@ acarrangement (n.) - an arrangement of a song for a cappella
 acaseine (adj.) - /ɐ'keisain/ marked by an absence of cheese, or of dairy more generally 
 
 Achilles heels (expr.) - vulnerability of something otherwise strong when it has specifically two distinct weaknesses
+
+acroblat (n.) - a gymnastics incident
 
 ---------------------------------------------
 action-figuring (n.) - falling over with completely rigid joints. As opposed to ragdolling.

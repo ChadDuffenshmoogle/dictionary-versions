@@ -864,7 +864,8 @@ def scrabble_status(term, scrabble_set):
 def build_dictionary_pdf(rows, out_path, version_label):
     """Writes the whole dictionary as a printed-book style PDF: a cover page, a "How to Use This
     Dictionary" page (explains the entry formatting with a real entry as the example), then two columns
-    of small serif type with a book-style guide word (left pages: first word, right pages: last word) and a page number, then a back cover.
+    of small serif type with a book-style guide word (left pages: first word, right pages: last word), a page number
+    and gutter margins (wider toward the spine), then a back cover. Page 1 = the how-to page (a right-hand page).
     The PDF viewer's sidebar gets an A-Z list of bookmarks (not printed on the pages)."""
     from xml.sax.saxutils import escape
     from reportlab.lib.pagesizes import letter
@@ -1006,6 +1007,15 @@ def build_dictionary_pdf(rows, out_path, version_label):
     page_w, page_h = 7 * inch, 9.5 * inch
     side, gap, bottom, top = 36, 16, 36, 48
     col_w = (page_w - 2 * side - gap) / 2
+    # Gutter margins for binding: the inner edge (toward the spine) is wider than the outer edge.
+    # Page numbers count from the first page inside the cover (the inside of the front cover is blank
+    # when printed), so page 1 is the how-to page, a right-hand page: odd pages are right-hand pages.
+    inner, outer = 44, 2 * side - 44      # same total as before, so the columns keep their width
+    FRONT_PAGES = 1                       # only the cover comes before page 1
+
+    def left_margin(page_number):
+        """Right-hand (odd) pages have the spine on their left, left-hand (even) pages on their right."""
+        return inner if page_number % 2 else outer
     # The cover was designed on a letter-size page, so it is drawn at letter size and shrunk to fit.
     cover_w, cover_h = letter
 
@@ -1085,7 +1095,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
     def draw_rules(canvas, doc):
         canvas.saveState()
         canvas.setLineWidth(0.3)
-        x = side + col_w + gap / 2   # the line between the two columns
+        x = left_margin(doc.page - FRONT_PAGES) + col_w + gap / 2   # the line between the two columns
         canvas.line(x, bottom, x, page_h - top)
         canvas.restoreState()
 
@@ -1097,15 +1107,18 @@ def build_dictionary_pdf(rows, out_path, version_label):
         # Book style, like a printed dictionary: left-hand (even) pages show their first word at the
         # top left, right-hand (odd) pages show their last word at the top right. Dictionary page 1
         # comes after the cover and how-to page, so it is a right-hand page.
+        n = doc.page - FRONT_PAGES
+        lm = left_margin(n)
+        rm = page_w - (2 * side - lm)       # x of the right edge of the text area
         if terms:
-            if (doc.page - FRONT_PAGES) % 2 == 0:
-                canvas.drawString(side, y, terms[0])
+            if n % 2 == 0:
+                canvas.drawString(lm, y, terms[0])
             else:
-                canvas.drawRightString(page_w - side, y, terms[-1])
+                canvas.drawRightString(rm, y, terms[-1])
         canvas.setFont(font, 8.5)
-        canvas.drawCentredString(page_w / 2, y, str(doc.page - FRONT_PAGES))   # dictionary pages start at 1
+        canvas.drawCentredString((lm + rm) / 2, y, str(n))
         canvas.setLineWidth(0.4)
-        canvas.line(side, y - 4, page_w - side, y - 4)
+        canvas.line(lm, y - 4, rm, y - 4)
         canvas.restoreState()
 
     class DictDoc(BaseDocTemplate):
@@ -1125,7 +1138,6 @@ def build_dictionary_pdf(rows, out_path, version_label):
                 self.page_terms.setdefault(self.page, []).append(term)
 
     # ---- "How to Use This Dictionary" page, between the cover and the dictionary ----
-    FRONT_PAGES = 2   # cover + how-to page; page numbers in the header start after these
 
     def example_score(r):
         """Higher = shows off more of the formatting. Used to pick the sample entry on the how-to page."""
@@ -1152,7 +1164,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
         "<b>1</b>, <b>2</b>, ...: numbers in bold separate the different meanings of a word.",
         "&lt;<i>Angle brackets</i>&gt;: an example sentence in italics, with the headword in bold.",
         "&mdash; <b>A long dash</b>: starts the next part of speech when a word can be used more than one way.",
-        "<b>Guide words</b> at the top of each page: the first and last entries on that page.",
+        "<b>Guide words</b> at the top of each page: the first entry on a left-hand page, the last entry on a right-hand page.",
         "<b>Mentions of other entries</b> inside a definition can be clicked to jump to that entry. They look like normal text.",
     ]
     howto_story = [
@@ -1167,16 +1179,22 @@ def build_dictionary_pdf(rows, out_path, version_label):
 
     doc = DictDoc(out_path, pagesize=(page_w, page_h), title="Gilbert's Unabridged Dictionary", author="Gilbert")
     cover_frame = Frame(0, 0, 10, 10)
-    col_frames = [Frame(side + i * (col_w + gap), bottom, col_w, page_h - top - bottom,
-                        leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0) for i in range(2)]
+    def col_frames(left):
+        return [Frame(left + i * (col_w + gap), bottom, col_w, page_h - top - bottom,
+                      leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0) for i in range(2)]
     doc.addPageTemplates([
         PageTemplate(id="cover", frames=[cover_frame], onPage=draw_cover),
-        PageTemplate(id="howto", frames=[Frame(side + 18, bottom, page_w - 2 * side - 36, page_h - top - bottom)]),
-        PageTemplate(id="cols", frames=col_frames, onPage=draw_rules, onPageEnd=draw_header),
+        # page 1 (right-hand page), so its wider margin is on the left
+        PageTemplate(id="howto", frames=[Frame(left_margin(1) + 18, bottom, page_w - 2 * side - 36, page_h - top - bottom)]),
+        # dictionary pages alternate left-hand (even) and right-hand (odd), starting on page 2 (left)
+        PageTemplate(id="cols_left", frames=col_frames(left_margin(2)), onPage=draw_rules, onPageEnd=draw_header,
+                     autoNextPageTemplate="cols_right"),
+        PageTemplate(id="cols_right", frames=col_frames(left_margin(1)), onPage=draw_rules, onPageEnd=draw_header,
+                     autoNextPageTemplate="cols_left"),
         PageTemplate(id="back", frames=[Frame(0, 0, page_w, page_h)], onPage=draw_back_cover),
     ])
 
-    story = howto_story + [NextPageTemplate("cols"), PageBreak()]
+    story = howto_story + [NextPageTemplate("cols_left"), PageBreak()]
     current = None
     for r in entries:
         first = sort_key_ignore_punct(r["term"])[:1].upper()

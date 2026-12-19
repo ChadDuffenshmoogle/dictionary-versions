@@ -862,8 +862,9 @@ def scrabble_status(term, scrabble_set):
 
 
 def build_dictionary_pdf(rows, out_path, version_label):
-    """Writes the whole dictionary as a printed-book style PDF: a cover page, then three columns of
-    small serif type with a guide word in each top corner and a page number."""
+    """Writes the whole dictionary as a printed-book style PDF: a cover page, a "How to Use This
+    Dictionary" page (explains the entry formatting with a real entry as the example), then two columns
+    of small serif type with a guide word in each top corner and a page number."""
     from xml.sax.saxutils import escape
     from reportlab.lib.pagesizes import letter
     from reportlab.lib.units import inch
@@ -1080,7 +1081,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
             canvas.drawString(side, y, terms[0])
             canvas.drawRightString(page_w - side, y, terms[-1])
         canvas.setFont(font, 8.5)
-        canvas.drawCentredString(page_w / 2, y, str(doc.page - 1))
+        canvas.drawCentredString(page_w / 2, y, str(doc.page - FRONT_PAGES))   # dictionary pages start at 1
         canvas.setLineWidth(0.4)
         canvas.line(side, y - 4, page_w - side, y - 4)
         canvas.restoreState()
@@ -1095,16 +1096,58 @@ def build_dictionary_pdf(rows, out_path, version_label):
             if term:
                 self.page_terms.setdefault(self.page, []).append(term)
 
+    # ---- "How to Use This Dictionary" page, between the cover and the dictionary ----
+    FRONT_PAGES = 2   # cover + how-to page; page numbers in the header start after these
+
+    def example_score(r):
+        """Higher = shows off more of the formatting. Used to pick the sample entry on the how-to page."""
+        senses = [d for sec in r["sections"] for d in sec["defs"] if d["text"]]
+        return (bool((r.get("pronunciation") or "").strip()) + bool((r.get("etymology") or "").strip())
+                + any(d.get("examples") for d in senses) + (len(senses) > 1))
+
+    # Same entry every build (best score, then shortest, then alphabetical), short enough to read easily.
+    candidates = [r for r in entries if len(entry_markup(r)) < 700] or entries
+    sample = min(candidates, key=lambda r: (-example_score(r), len(entry_markup(r)), r["term"].lower()))
+    sample_markup = re.sub(r'<a name="[^"]*"/>', "", entry_markup(sample))   # its bookmark stays on the real entry only
+
+    howto_title = ParagraphStyle("howto_title", fontName=bold, fontSize=17, leading=21, alignment=TA_CENTER, spaceAfter=10)
+    howto_text = ParagraphStyle("howto_text", fontName=font, fontSize=10.5, leading=14, spaceAfter=6)
+    howto_sample = ParagraphStyle("howto_sample", parent=body, fontSize=11.5, leading=14.5,
+                                  leftIndent=24, rightIndent=18, firstLineIndent=-6, spaceBefore=4, spaceAfter=12)
+    howto_item = ParagraphStyle("howto_item", parent=howto_text, leftIndent=14, firstLineIndent=-10, spaceAfter=4)
+    howto_items = [
+        "<b>Bold word</b> at the start: the headword, the word being defined. Other spellings are separated by a slash (/).",
+        "\\<b>Backslashes</b>\\: how the word is pronounced.",
+        "<i>Italics</i> after the headword: the part of speech (<i>n.</i> noun, <i>v.</i> verb, <i>adj.</i> adjective, "
+        "<i>adv.</i> adverb, <i>p.n.</i> proper noun, <i>inter.</i> interjection, and so on).",
+        "[<b>Square brackets</b>]: where the word came from (its etymology).",
+        "<b>1</b>, <b>2</b>, ...: numbers in bold separate the different meanings of a word.",
+        "&lt;<i>Angle brackets</i>&gt;: an example sentence in italics, with the headword in bold.",
+        "&mdash; <b>A long dash</b>: starts the next part of speech when a word can be used more than one way.",
+        "<b>Guide words</b> at the top of each page: the first and last entries on that page.",
+        "<b>Mentions of other entries</b> inside a definition can be clicked to jump to that entry. They look like normal text.",
+    ]
+    howto_story = [
+        NextPageTemplate("howto"), PageBreak(),
+        Paragraph("How to Use This Dictionary", howto_title),
+        Paragraph("Each entry follows the same layout. For example:", howto_text),
+        Paragraph(sample_markup, howto_sample),
+        Paragraph("What each part means:", howto_text),
+    ] + [Paragraph("&bull; " + t, howto_item) for t in howto_items] + [
+        Paragraph("Not every entry has every part. Many have only a headword, a part of speech and a meaning.", howto_text),
+    ]
+
     doc = DictDoc(out_path, pagesize=(page_w, page_h), title="Gilbert's Unabridged Dictionary", author="Gilbert")
     cover_frame = Frame(0, 0, 10, 10)
     col_frames = [Frame(side + i * (col_w + gap), bottom, col_w, page_h - top - bottom,
                         leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0) for i in range(2)]
     doc.addPageTemplates([
         PageTemplate(id="cover", frames=[cover_frame], onPage=draw_cover),
+        PageTemplate(id="howto", frames=[Frame(side + 18, bottom, page_w - 2 * side - 36, page_h - top - bottom)]),
         PageTemplate(id="cols", frames=col_frames, onPage=draw_rules, onPageEnd=draw_header),
     ])
 
-    story = [NextPageTemplate("cols"), PageBreak()]
+    story = howto_story + [NextPageTemplate("cols"), PageBreak()]
     current = None
     for r in entries:
         first = sort_key_ignore_punct(r["term"])[:1].upper()

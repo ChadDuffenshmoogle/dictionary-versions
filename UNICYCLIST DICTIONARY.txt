@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1658 - December 17, 2026 11:44 PM CT
+UNICYCLIST DICTIONARY v1659 - December 18, 2026 10:01 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3849,6 +3849,8 @@ word processor (n.) - the part of the brain that coins new words. It is honed by
 word-blindness (n.) - the occasional inability of the dictionary bot to parse a word, either by not identifying what should be a word, or by misidentifying a non-word as a word
 
 wordery (n.) - excessive verboity
+
+Wordify (n.) - to make up a word Attestation: my family, ~2016
 
 wordmonger (n.) - (derogatory) a person who coins new dictionary words for purely self-serving or artificial reasons
 

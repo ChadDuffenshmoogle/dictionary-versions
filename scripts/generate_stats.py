@@ -1131,7 +1131,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
             if letter_mark:   # A-Z bookmarks in the PDF viewer's sidebar (nothing is printed)
                 key = "letter-" + letter_mark
                 self.canv.bookmarkPage(key)
-                self.canv.addOutlineEntry(letter_mark, key, level=0)
+                self.canv.addOutlineEntry(getattr(flowable, "letter_label", letter_mark), key, level=0)
                 self.canv.showOutline()   # open the sidebar when the PDF is opened
             term = getattr(flowable, "term", None)
             if term:
@@ -1195,14 +1195,18 @@ def build_dictionary_pdf(rows, out_path, version_label):
     ])
 
     story = howto_story + [NextPageTemplate("cols_left"), PageBreak()]
+    def first_letter(r):
+        first = sort_key_ignore_punct(r["term"])[:1].upper()
+        return first if first.isalpha() else "#"
+    letter_counts = Counter(first_letter(r) for r in entries)   # shown in the sidebar, e.g. "S (212)"
     current = None
     for r in entries:
-        first = sort_key_ignore_punct(r["term"])[:1].upper()
-        first = first if first.isalpha() else "#"
+        first = first_letter(r)
         if first != current:
             current = first
             heading = Paragraph(escape(first), letter_style)
             heading.letter_mark = first
+            heading.letter_label = f"{first} ({letter_counts[first]:,})"
             story.append(heading)
         para = Paragraph(entry_markup(r), body)
         para.term = r["term"]

@@ -1187,14 +1187,13 @@ def build_dictionary_pdf(rows, out_path, version_label):
         # page 1 (right-hand page), so its wider margin is on the left
         PageTemplate(id="howto", frames=[Frame(left_margin(1) + 18, bottom, page_w - 2 * side - 36, page_h - top - bottom)]),
         # dictionary pages alternate left-hand (even) and right-hand (odd), starting on page 2 (left)
-        PageTemplate(id="cols_left", frames=col_frames(left_margin(2)), onPage=draw_rules, onPageEnd=draw_header,
-                     autoNextPageTemplate="cols_right"),
-        PageTemplate(id="cols_right", frames=col_frames(left_margin(1)), onPage=draw_rules, onPageEnd=draw_header,
-                     autoNextPageTemplate="cols_left"),
+        # (switched with a NextPageTemplate cycle below; autoNextPageTemplate repeats a side every other page)
+        PageTemplate(id="cols_left", frames=col_frames(left_margin(2)), onPage=draw_rules, onPageEnd=draw_header),
+        PageTemplate(id="cols_right", frames=col_frames(left_margin(1)), onPage=draw_rules, onPageEnd=draw_header),
         PageTemplate(id="back", frames=[Frame(0, 0, page_w, page_h)], onPage=draw_back_cover),
     ])
 
-    story = howto_story + [NextPageTemplate("cols_left"), PageBreak()]
+    story = howto_story + [NextPageTemplate(["cols_left", "cols_right"]), PageBreak()]
     def first_letter(r):
         first = sort_key_ignore_punct(r["term"])[:1].upper()
         return first if first.isalpha() else "#"

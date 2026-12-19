@@ -864,7 +864,7 @@ def scrabble_status(term, scrabble_set):
 def build_dictionary_pdf(rows, out_path, version_label):
     """Writes the whole dictionary as a printed-book style PDF: a cover page, a "How to Use This
     Dictionary" page (explains the entry formatting with a real entry as the example), then two columns
-    of small serif type with a guide word in each top corner and a page number, then a back cover.
+    of small serif type with a book-style guide word (left pages: first word, right pages: last word) and a page number, then a back cover.
     The PDF viewer's sidebar gets an A-Z list of bookmarks (not printed on the pages)."""
     from xml.sax.saxutils import escape
     from reportlab.lib.pagesizes import letter
@@ -1094,9 +1094,14 @@ def build_dictionary_pdf(rows, out_path, version_label):
         y = page_h - top + 14
         canvas.saveState()
         canvas.setFont(bold, 8.5)
+        # Book style, like a printed dictionary: left-hand (even) pages show their first word at the
+        # top left, right-hand (odd) pages show their last word at the top right. Dictionary page 1
+        # comes after the cover and how-to page, so it is a right-hand page.
         if terms:
-            canvas.drawString(side, y, terms[0])
-            canvas.drawRightString(page_w - side, y, terms[-1])
+            if (doc.page - FRONT_PAGES) % 2 == 0:
+                canvas.drawString(side, y, terms[0])
+            else:
+                canvas.drawRightString(page_w - side, y, terms[-1])
         canvas.setFont(font, 8.5)
         canvas.drawCentredString(page_w / 2, y, str(doc.page - FRONT_PAGES))   # dictionary pages start at 1
         canvas.setLineWidth(0.4)

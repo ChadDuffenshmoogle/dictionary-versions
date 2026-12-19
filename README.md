@@ -83,7 +83,7 @@ The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT
 
 **Put it on your phone:** the site can be installed like an app, with its own home-screen icon. On iPhone, open it in Safari, tap **Share → Add to Home Screen**. On Android, open it in Chrome, tap **⋮ → Add to Home screen** (or **Install app**). Once you've opened it with internet, the wiki, stats and games still work offline, using the newest data your phone saw. On Android (and installed in desktop Chrome), long-press (or right-click) the icon for shortcuts: Random word, Wordle, Connections, Strands.
 
-**Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry.
+**Printable dictionary (PDF):** linked from the home page. It's laid out like a Merriam-Webster's: two columns, with pronunciations, etymologies and examples. Words mentioned in a definition are clickable and jump to their own entry. A "How to Use This Dictionary" page after the cover explains the entry layout with a real entry as the example.
 
 ## 6. How long until changes show up?
 

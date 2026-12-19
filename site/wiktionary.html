@@ -1835,6 +1835,10 @@ async function openEditor(entry) {
 function route() {
   const hash = location.hash.replace(/^#/, '');
   if (hash === 'hidden') return showHiddenCategories();
+  if (hash === 'random' && entries.length) {   // the app icon's "Random word" shortcut opens wiktionary.html#random
+    const pick = entries[Math.floor(Math.random() * entries.length)];
+    return location.replace('#w=' + encodeURIComponent(pick.term));
+  }
   if (hash.startsWith('w=')) return showEntry(decodeURIComponent(hash.slice(2)));
   if (hash.startsWith('c=')) { const k = decodeURIComponent(hash.slice(2)); return k ? showCategory(k) : showCategoryIndex(); }
   if (hash.startsWith('p=')) return showPick(decodeURIComponent(hash.slice(2)));

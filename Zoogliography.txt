@@ -247,6 +247,7 @@ corner soup
 cornes
 cousousousousousin
 crisbee
+cter
 ctive thoughball
 cunicychronomy
 curse dead horse
@@ -1159,6 +1160,7 @@ totio
 tozar
 trasomego
 tris
+Triverstwictions
 Tsart
 tten
 twilin't of mand tha
@@ -1336,6 +1338,7 @@ cheesi | Scorcheesi
 chemen | avachement
 chemuff | dubchemuff
 china | deus ex wachina
+ching | china
 chlortem | post-perschlortem
 choost of the royal Wii | the royal Wii
 Chrishting | inchrishting
@@ -2080,4 +2083,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1658|pre-post-credit scene", "rgmateur", "ilberinule", ["under criminal boss", "tdecessor", "utter ther"]] ---
+--- Seed: ["1659|Wordify", "cter", "Triverstwictions", ["ching"]] ---

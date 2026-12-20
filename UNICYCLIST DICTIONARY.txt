@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1670 - December 20, 2026 12:22 AM CT
+UNICYCLIST DICTIONARY v1670 - December 20, 2026 12:28 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -389,8 +389,10 @@ berthday (n.) - 1. celebratory day when a local sports team secures a playoff sp
 ---------------------------------------------
 
 ---------------------------------------------
-berthright (n.) - a sports team's seeming inevitability to secure a playoff spot
+berthright (n.) - 1. a sports team's seeming inevitability to secure a playoff spot
 - Example: "With the Dodger's berthright, there is little doubt they will fail to inherit a spot in the NLDS."
+2. a ship's reservation to use a particular docking spot
+3. a captain's authority to call dibs on his ship's sleeping quarters
 ---------------------------------------------
 
 Bethsque (adj.) - similar to/reminiscent of The Beths

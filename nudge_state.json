@@ -3,5 +3,10 @@
   "last_nudge_date": "2026-12-18",
   "recent_zoogs": [
     "cheesable"
-  ]
+  ],
+  "nudge_plan": {
+    "date": "2026-12-19",
+    "at": "21:44",
+    "done": false
+  }
 }

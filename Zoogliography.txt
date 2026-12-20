@@ -518,6 +518,7 @@ pershlapontaverbous
 perslappapen out of the
 pertainty
 phemics
+phew
 philian
 phus
 pict
@@ -1147,6 +1148,7 @@ swer stitual rovs
 swixt
 t befy
 t kentuprokee
+t-tenash
 talistibilia Gre
 TAMAKEAMAGA
 tarpluzzle
@@ -1253,6 +1255,7 @@ aerkeley | aerkey
 aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
+aesthesaus | aesthesis
 Again | cyndrica Again
 agger | McJagger
 ailable | violable
@@ -1299,7 +1302,9 @@ atio | atic
 atle | arle
 atter | etter
 ault yearm | sault years
+avcailable purple | avcailable
 axxing | willmaxxing
+B.O.S. | B.O.T
 baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
@@ -1385,6 +1390,7 @@ cunicycle | cunicule
 cunnelism | nnelism
 Cyborg | cyberg
 Cycle | subcycle
+cyndrica | cyndrica Again
 Cyril | Cybril
 d chee | chee
 d Cyclexicalism | cyclexicalism
@@ -1433,6 +1439,7 @@ e horse never civcop | horse never
 e Qually penappapppen | penappapppen
 e Spweemster | Spweemster
 e-pers
+e-side | Pside
 eace | eice
 eakeep a leg | keep a leg
 easonablesquirk | squirk
@@ -1477,6 +1484,7 @@ encil in | mentally pencil in
 enness | cut Tennesser
 ental | tenmental
 enter | enters
+entia | dumbmentia
 eous | ROUS
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
 er cake | comforter cake
@@ -1533,6 +1541,7 @@ gler | fler
 gliothèque | zoogliothèque
 golpear | golpear el heno
 goomba | Boomba
+goombafy | degoombafy
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
 grorkirkenuine | grork
@@ -1689,6 +1698,7 @@ manner | mander
 Massalted | assalted
 mate | imate
 mbillness | cambillness
+mbplacebox | bplace
 mbre | more
 mcrois | carnamcrois
 Mesies | Mesie
@@ -1701,6 +1711,7 @@ morous | polyjamorous
 morr | more
 mpault year | compault year
 mpkincorns-on-the-cord | ecord
+mployee | employee
 mula yawn | formula yawn
 my decapote | ecapote
 my heart | f my hears
@@ -1749,7 +1760,9 @@ ocessor | word processor
 ocycle | Cycle
 of averbous | erbous
 of tens | tens of tens
+of the chee | "The mouse who chooses the trap has no right to complain of the cheese"
 of-age | going-of-age
+og-Away | Sog-Away
 ogdra effectic
 ogist | gist
 ogol | pogol
@@ -1760,6 +1773,7 @@ ok a leg | Can't look a leg
 oking | food-looking
 olantea | alantea
 ologist | aeologist
+omatosomatiche | osomatosomatiche
 omba | bomba
 ombus | dian Borbrhombus
 ombyo | Combyo
@@ -1768,6 +1782,7 @@ ommander | JCmander
 omparine | boomparine
 on a twinkie
 onaire | Portillionaire
+onary | addictionary
 oncrastinator | concrastinator
 one way to be Frisbee | to be Frisbee
 one-percycle | Cycle
@@ -1868,6 +1883,7 @@ r wer | er wer
 ra effect | dra effect
 ra's shippi | shippi
 racultured servitudinal | culture
+rahmbus Qually | bus Quall
 raint | subsequent restraint
 rating | choperating
 raven | gaven
@@ -1908,6 +1924,7 @@ rrible | torrible
 rschbease | rschbeased
 rschbeased | perschbeased
 rschbeast | rschbeased
+rse always land | a dead horse always lands on it back
 rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtchânteau | portchânteau
@@ -1921,6 +1938,7 @@ s inter | fifth-round McDonald's interview
 s ous | ROUS
 s Quarter | quarter
 s Univer | Northern Illinois University mattress cake
+saspiración | esaspiración
 sault year | sault years
 sBorgborg | orgborg
 scfila | tsscfila
@@ -2001,7 +2019,9 @@ the room | the dead horse in the room
 the stack | the stack on a twinkie
 the-cord | ecord
 theory | die on theory
+thesian rhythmia | opedian rhythmia
 thiever cake | thiever
+thlon | claudecathlon
 Threego Threego and bal | Threego
 thrishting | inchrishting
 throwdee | Schrowdee
@@ -2059,6 +2079,7 @@ urger | surger
 urgery | urger
 urkwee | Murkwee
 ursday | FahThursday
+useggches | seggches
 usized | Circusized
 usquonteur | Raquonteur
 utle | butle
@@ -2102,4 +2123,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1663|water in the rough", "nditions", "g thmbogord hoounnetts!", ["butler", "doba stach'o'clock", "herica Again", "minimania-center", "ingles", "k in"]] ---
+--- Seed: ["1664|crock pocklate", "phew", "t-tenash", ["entia", "cyndrica", "of the chee", "goombafy", "thlon", "mployee", "og-Away", "onary", "avcailable purple", "rahmbus Qually", "thesian rhythmia", "aesthesaus", "e-side", "rse always land", "mbplacebox", "saspiración", "omatosomatiche", "useggches", "B.O.S."]] ---

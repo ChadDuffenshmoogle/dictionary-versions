@@ -507,6 +507,7 @@ nvistatial L
 o whom of which manoem
 of tennis elbow
 of which marks
+ogus
 oirchee
 ois Vermontage
 ol recursive in one way
@@ -1105,6 +1106,7 @@ rbreak thsmanda hord
 readefrof
 reevorg
 remerketis
+rgolf
 ricar
 rie-sify
 rievamble
@@ -2078,6 +2080,7 @@ ucher | brucher
 udley's Law | Thudley's Law
 uflect | manuflect
 uice | eice
+uiscycle | Unicycle
 ular | cular
 ullingmart | Celingmart
 ult yearm | ault yearm
@@ -2147,4 +2150,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1668|Shkack", "merica Make Inferiohs", "peninal", ["dale", "ribus Quotin' time", "cawyatt", "tupific"]] ---
+--- Seed: ["1669|berthday", "ogus", "rgolf", ["uiscycle"]] ---

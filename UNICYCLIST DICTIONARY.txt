@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1663 - December 19, 2026 08:07 PM CT
+UNICYCLIST DICTIONARY v1664 - December 19, 2026 09:13 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -887,6 +887,8 @@ cretific (adj.) - pompously confident
 crisbordovering (n.) - when Cristian travels internationally
 
 Cristian Bordabesquares (p.n.) - geometric version of Cristian
+
+crock pocklate (n.) - hot chocolate heated in a crock pot
 
 ---------------------------------------------
 croinks (n.) - the current market trend for crois

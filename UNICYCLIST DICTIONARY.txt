@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1670 - December 20, 2026 12:28 AM CT
+UNICYCLIST DICTIONARY v1671 - December 20, 2026 12:37 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1141,6 +1141,8 @@ digital parsimony (n.) - the philosophy that one should produce less digital dat
 Dill Bar (p.n.) - beloved Dairy Queen ice cream bar made with pickle juice ice cream and a dill-infused chocolate coating
 
 dillain (n.) - a person who does bad or nefarious deeds at giltune
+
+dinner reservation (n.) - feeling of misgiving regarding evening meals
 
 disgustard (n.) - the watery mustard residue that comes out the old mustard bottle before the actual mustard paste and makes your food all soggy 
 

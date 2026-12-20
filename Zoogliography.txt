@@ -458,6 +458,7 @@ ment
 mentative
 mentatizatio
 merica Americalient
+merica Make Inferiohs
 MERICASIMPLICATIONALLY
 merito beatle
 methingo
@@ -1061,6 +1062,7 @@ oussouterad fowl
 p'pmpt
 Parmentranoisse"
 Pary Wyons elire
+peninal
 pensio
 penti
 pery Fah
@@ -1355,6 +1357,7 @@ cal Joe | Radical Joe
 calism | cyclexicalism
 carpe | carper
 case cake | pillowcase cake
+cawyatt | wyatt
 ceggchebag | eggchebag
 cette | et cetter
 ch billiterate | skilliterate
@@ -1419,6 +1422,7 @@ d-sounding | sound-sounding
 D. Pough | C. D. Pough
 Dakota Kentultimate | Kentultimate
 Dakota New Jersey Flori | jerse
+dale | ddle
 dard knife | ard knife
 Dasher | dwasher
 dast | dasty
@@ -1920,6 +1924,7 @@ renroc | egnuol renroc
 repear | disrepear
 rexologist | aeologist
 rgborg | orgborg
+ribus Quotin' time | It's Quotin' time
 riery | dairiery
 ring | aing
 rior | erior
@@ -2060,6 +2065,7 @@ treache | treach
 trigmania | questrigmania
 trish | thrish
 tund
+tupific | stupific
 ture | sure
 turgequerxiscyz | rxiscyz
 uarter | quarter
@@ -2140,4 +2146,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1667|crockler", "ilosophft", "cfit miaokPT", []] ---
+--- Seed: ["1668|Shkack", "merica Make Inferiohs", "peninal", ["dale", "ribus Quotin' time", "cawyatt", "tupific"]] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1668 - December 19, 2026 09:33 PM CT
+UNICYCLIST DICTIONARY v1669 - December 19, 2026 11:11 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -381,6 +381,12 @@ belps (n.) - bell peppers
 benefit of the certainty (expr.) - acceptance and trust benevolently offered to someone after knowing for a fact that they are trustworthy, such as after performing a detailed and thorough legal background check
 
 Bep! (p.n.) - a popular soda brand that is pure carbonation, just CO2
+
+---------------------------------------------
+berthday (n.) - 1. celebratory day when a local sports team secures a playoff spot
+2. celebratory day when a dock is first used by a ship
+3. celebratory day when a cabin's quarters are first resided in
+---------------------------------------------
 
 Bethsque (adj.) - similar to/reminiscent of The Beths
 

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1669 - December 19, 2026 11:11 PM CT
+UNICYCLIST DICTIONARY v1670 - December 20, 2026 12:22 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -386,6 +386,11 @@ Bep! (p.n.) - a popular soda brand that is pure carbonation, just CO2
 berthday (n.) - 1. celebratory day when a local sports team secures a playoff spot
 2. celebratory day when a dock is first used by a ship
 3. celebratory day when a cabin's quarters are first resided in
+---------------------------------------------
+
+---------------------------------------------
+berthright (n.) - a sports team's seeming inevitability to secure a playoff spot
+- Example: "With the Dodger's berthright, there is little doubt they will fail to inherit a spot in the NLDS."
 ---------------------------------------------
 
 Bethsque (adj.) - similar to/reminiscent of The Beths

@@ -610,6 +610,7 @@ skill a funeral
 skill die on the land
 smesquesadian
 snarodoobie
+sog repellarckish
 somaticate
 somatiche
 Spewser Spweemen fries
@@ -768,6 +769,7 @@ Barse
 batiron
 becomache a prowaling o
 bee cultimour
+behes
 berse
 Bet's
 bilkinalch'dis
@@ -1361,6 +1363,7 @@ calism | cyclexicalism
 carpe | carper
 case cake | pillowcase cake
 cawyatt | wyatt
+cDonalism | t around McDonalism
 ceggchebag | eggchebag
 cette | et cetter
 ch billiterate | skilliterate
@@ -1582,6 +1585,7 @@ he Unicychronologics | logics
 heart | from the top of my heart
 hebag | e bag
 heburger | eburger
+hecheecrois | Frencheecrois
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
 heeburber | cheeburber
@@ -1601,6 +1605,7 @@ hoot | hoott
 horse never | a watched dead horse never lives
 hreego bunder cake | er cake
 hris | tris
+hrowdee | throwdee
 hsque | Bethsque
 ia-center | enter
 ible | able
@@ -1669,6 +1674,7 @@ king
 Kingitos | pringitos
 klahoma Massalted | ma Massalted
 kleSandwich | eckleSandwich
+kota Kentured chee | d chee
 l cunnelism | cunnelism
 labama Northy
 land Rhode Islands | Island
@@ -1962,6 +1968,7 @@ rylandsLinkedIndecord | ecord
 s inter | fifth-round McDonald's interview
 s ous | ROUS
 s Quarter | quarter
+s the dead a twig | the dead
 s Univer | Northern Illinois University mattress cake
 saspiración | esaspiración
 sault year | sault years
@@ -2031,6 +2038,7 @@ tabon | mastabon
 tamagodacher | tamagodachi
 taponymous | ponymous
 tarian | itarian
+tate | mate
 tblatt | echatblatt
 tchewstunt quadrad | quadrad
 tdecessor | stdecessor
@@ -2068,6 +2076,7 @@ treache | treach
 trigmania | questrigmania
 trish | thrish
 tund
+tupidity | argument from stupidity
 tupific | stupific
 ture | sure
 turgequerxiscyz | rxiscyz
@@ -2150,4 +2159,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1669|berthday", "ogus", "rgolf", ["uiscycle"]] ---
+--- Seed: ["1670|berthright", "sog repellarckish", "behes", ["kota Kentured chee", "s the dead a twig", "hrowdee", "hecheecrois", "cDonalism", "tupidity", "tate"]] ---

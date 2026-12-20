@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1666 - December 19, 2026 09:14 PM CT
+UNICYCLIST DICTIONARY v1667 - December 19, 2026 09:16 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -891,6 +891,8 @@ Cristian Bordabesquares (p.n.) - geometric version of Cristian
 crock pocklate (n.) - hot chocolate heated in a crock pot
 
 crockle (v.) - to cook or prepare in a crock pot
+
+crockler (n.) - someone who uses a crock pot
 
 ---------------------------------------------
 croinks (n.) - the current market trend for crois

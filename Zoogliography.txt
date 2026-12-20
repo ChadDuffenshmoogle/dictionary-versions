@@ -691,6 +691,7 @@ unreasonably penappapen
 unum
 useggchecroingby
 ut of gab
+valdessenge
 viality
 walling
 water are Washing
@@ -1052,6 +1053,7 @@ oncivill
 One C. quott
 onesifs
 oniothmant
+oomand Min
 oomprecrorktche
 oosoultard clunlyphelf
 oreggaillane-che fuble
@@ -1599,6 +1601,7 @@ hesauseggchebisc | sauseggchebisc
 hesis | esthesis
 hingle | chchingles
 hingo | methingo
+hode Island teef | and teef
 hoo-out | shoo-out
 hoodel | choodel
 hoot | hoott
@@ -1631,6 +1634,7 @@ incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
+ing taki | walking taki
 ingles | angles
 innabeatle | beatle
 inoup | chinoup
@@ -1825,6 +1829,7 @@ onscendor | descendor
 onsign | monsign
 ontraductor | contraductor
 oochie | boochie
+oocy | ooey
 oocy spoocy | spoocy
 oogous | zoogous
 ooking | oking
@@ -2062,6 +2067,7 @@ thuania-centric | lithuania-centric
 Thup | thop
 ti bear | anti beard knife
 tion
+tiplier | multiplier
 titodezoog | de-zoog
 tlina Louisian Joe | Louisian
 to kill issue
@@ -2159,4 +2165,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1670|berthright", "sog repellarckish", "behes", ["kota Kentured chee", "s the dead a twig", "hrowdee", "hecheecrois", "cDonalism", "tupidity", "tate"]] ---
+--- Seed: ["1671|dinner reservation", "valdessenge", "oomand Min", ["oocy", "ing taki", "hode Island teef", "tiplier"]] ---

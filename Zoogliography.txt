@@ -469,6 +469,7 @@ nbun
 ncriminal boss
 ncrustaint
 nd teeth
+nditions
 ndre
 nepping artia
 neppingles
@@ -880,6 +881,7 @@ Frowick aw
 Frundralqucktcherne
 ftianic
 g ch
+g thmbogord hoounnetts!
 Gabi
 gactis
 gambion
@@ -1324,6 +1326,7 @@ brother | brothe
 brunch'din | bunch'din
 bsequesch | squesch
 bus Quall | Norahmbus Qualldrilateral
+butler | butle
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
 C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
 cadian rythm | rorcadian rythm
@@ -1408,6 +1411,7 @@ dian arythm | rorcadian arythmia
 didn't ask? | who didn't ask?
 ding
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
+doba stach'o'clock | stach'o'clock
 Dobo | A'Dobo
 dobowl | Qdobowl
 dophypad kid | edophypad kid
@@ -1552,6 +1556,7 @@ heedy | heedy howdy heimlich manoeuvre!
 hemed-lor | hemiclor
 hemiclor | chemiclor
 hemuff | chemuff
+herica Again | Again
 hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
 hesis | esthesis
@@ -1588,6 +1593,7 @@ incubator | bactincubator
 indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
+ingles | angles
 innabeatle | beatle
 inoup | chinoup
 iogyundwasposeyeeptunde | spose
@@ -1616,6 +1622,7 @@ izzle | mizzle
 J. C. D. P'Dough | C. D. Pough
 J. C. D. Pough | C. D. Pough
 JCmander | mander
+k in | king
 k, or live | rink, or liver
 kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
@@ -1687,6 +1694,7 @@ mcrois | carnamcrois
 Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
+minimania-center | ia-center
 mming taco | swimming taco
 Monopolyjamorous | polyjamorous
 morous | polyjamorous
@@ -2094,4 +2102,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1662|topaz in the rough", "rsupermactuall", "Quarm", ["weathern Illing"]] ---
+--- Seed: ["1663|water in the rough", "nditions", "g thmbogord hoounnetts!", ["butler", "doba stach'o'clock", "herica Again", "minimania-center", "ingles", "k in"]] ---

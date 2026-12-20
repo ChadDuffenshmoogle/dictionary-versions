@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1662 - December 19, 2026 08:05 PM CT
+UNICYCLIST DICTIONARY v1663 - December 19, 2026 08:07 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3800,6 +3800,8 @@ walking taki (n.) - one of those big takis that has a real grip to it
 wallify (v.) - to pin, tape, or otherwise affix something to the wall 
 
 Walmeijarget (p.n.) - monopolistic gigastore resulting from the anti-anti-trust merger of Walmart Inc., Meijer Companies LTD., and Target Corporation.
+
+water in the rough (expr.) - something found that is completely boring and unhelpful... unless you're in the situation you desperately need it
 
 ---------------------------------------------
 water over the bridge (expr.) - 1. a problem that is still of relevance

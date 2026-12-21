@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1671 - December 20, 2026 12:37 AM CT
+UNICYCLIST DICTIONARY v1672 - December 20, 2026 10:52 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3504,6 +3504,8 @@ tens of tens of tens of tens (expr.) - tens of thousands.
 tepor (n.) - a slight warmth
 
 thalque (v.) - odenocomize at an exorbitant rate, to odenocomize exorbitantly
+
+that ship has docked (n.) - an opportunity that was previously too late to benefit from is now available again
 
 there's more than one way to bake a horse (exp.) - alt. of 'there's more than one way to skin a cat'
 

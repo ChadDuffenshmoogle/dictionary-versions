@@ -184,6 +184,7 @@ ad horsitis
 aduo
 agno
 ain of a kaboomph on it
+ain of the kettle a gun
 ain't care mouth
 air pansophft
 ambientes
@@ -953,6 +954,7 @@ hoott
 howorgs
 hript
 hroklor cate
+huarsert oce
 hunce
 hundes
 I casst
@@ -1310,6 +1312,7 @@ ands | anes
 andsLinkedinfluencers | linkedinfluencer
 andwich | dwich
 anes | ones
+anet | anes
 angles | eyeangles
 ani==bingo | bani==bingo
 annequin | anniquin
@@ -1471,6 +1474,7 @@ dull cheeburber | cheeburber
 dumbment Day | dumbmentia
 duximateur | duximate
 dwich | McKnuckleSandwich
+e 'thsma | the 'thsma
 e Alaskewnce | askewnce
 e certangle Conner
 e early angry bush | ry bush
@@ -1515,6 +1519,7 @@ eine | egne
 eishun | Comp & Seishun
 el heno | golpear el heno
 Elpharice | alpharice
+emonopoly-opoly | Monopoly-opoly
 employee | undercover employee
 emportchântea | portchânteau
 en fries
@@ -1565,6 +1570,7 @@ forth-of-age | of-age
 frame-advances | frame-advancer
 freeman | freement
 fs/griece | griece
+g Botlina | Trevorg Botlina
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
 GAGA | gada
@@ -1611,6 +1617,7 @@ herica Again | Again
 hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
 hesis | esthesis
+hing | aing
 hingle | chchingles
 hingo | methingo
 hode Island teef | and teef
@@ -1701,6 +1708,7 @@ layer | sixty-seven-layer dip
 le & Tee | Vigille & Tee
 le a dead horse | key dead horse
 lean Joe | Mean Joe
+least | utleast
 leering | spleering
 leeringle Conner
 legster | legsterity
@@ -1732,7 +1740,9 @@ ltra-mod | ultramod
 luncercohsmolio | uncer
 luncharade | rancharade
 ly with a gooberism | gooberism
+lypse | apastalypse
 ma Massalted | assalted
+ma North-of-age | forth-of-age
 machings | CA-ching
 maekluzaphe | maekluzaphed
 make Great America Mass | Make Great America Again
@@ -1891,12 +1901,14 @@ pardy | triple jeopardy
 pasta | pista
 patic | patiche
 pcivcop | undercop civcop
+pe cat out on thesis | hesis
 peace | wreak peace
 peety | Jeepeety
 penappapppen | penpinappapppen
 pensatio | pensio
 Perpoundem fordle
 perschen | porschen
+perschlort | post-perschlortem
 phabrothe | brothe
 phist | phisticated
 phoria | disphoria
@@ -1974,6 +1986,7 @@ rollinow cawyatt | cullinow cawyatt
 rom freements | freement
 rom the dead horse | the dead
 rorg | forg
+rothe | brothe
 rrible | torrible
 rschbease | rschbeased
 rschbeased | perschbeased
@@ -2187,4 +2200,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1674|sinpunction", "sser", "oom way", ["d cluzzle", "pcivcop"]] ---
+--- Seed: ["1675|Jace E", "ain of the kettle a gun", "huarsert oce", ["e 'thsma", "lypse", "emonopoly-opoly", "g Botlina", "perschlort", "rothe", "pe cat out on thesis", "ma North-of-age", "least", "anet", "hing"]] ---

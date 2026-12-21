@@ -650,6 +650,7 @@ than ones
 the birds beforemost
 the care more
 the chase
+the Cunicial
 the die on a tooth for
 the final apprecessor
 the land a dead horse
@@ -1104,6 +1105,7 @@ r liog th yous
 Rad upic
 radia gus
 Raing temunitupingunx
+ranueuetreakeggerchmwa
 rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
@@ -1251,6 +1253,7 @@ zoostrainio
 --- Rejected Predictions (too similar to an existing word) ---
 & que | q'de
 & Scell | n & Scell
+'Dough | D. Pough
 't look a dead horse | Don't look a dead horse in the mouth
 -chine | wachine
 -coupon | anti-coupon
@@ -1317,6 +1320,7 @@ aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
 ashingle | hingle
+ASIMPLICATIONALLY | MERICASIMPLICATIONALLY
 asis | Sis
 asseroke | casseroke
 at around | beat around the dead horse bush
@@ -1340,6 +1344,7 @@ beat Americationary | beat Americatio
 beatle | meatle
 befungerswärme | hungerswärme
 beral | gliberal
+bertia | bertian
 bertian | Gilbertian
 blaskeawnce | askeawnce
 body Explosenge | explose
@@ -1643,6 +1648,7 @@ ious | eous
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
 ircusized | Circusized
+irds with detriments | friends with detriments
 is bad procrasty | crasty
 is Banorg | Louis Banorg
 iscyz | bidvefowghijaklimnaptioquerxiscyz
@@ -1913,6 +1919,7 @@ quine | aquine
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r & quarter | quarter
+r guitarian | fruitarian
 r the La Borbrhombus | J. C. La Borbrhombus
 r wer | er wer
 ra effect | dra effect
@@ -1936,6 +1943,7 @@ reakfast-for-dinner | breakfast-for-dinner
 ree-ender | chee-ender
 renroc | egnuol renroc
 repear | disrepear
+retid | cretid
 rexologist | aeologist
 rgborg | orgborg
 ribus Quotin' time | It's Quotin' time
@@ -2006,6 +2014,7 @@ sity | -ity
 skeawnce | askeawnce
 skill issue | quill issue
 small | desmall
+smarmaquin | smarmaquinimania
 sobrescalient | sobrescalientes
 socrong | socrongles
 sound | sound-sounding
@@ -2023,6 +2032,7 @@ stable | crustable
 staint | ncrustaint
 Stands on thanize | hanize
 stashington | shington
+state | tate
 statial | 's Estatial
 stdecessor | postdecessor
 stein | to be Frankenstein
@@ -2087,6 +2097,7 @@ tupific | stupific
 ture | sure
 turgequerxiscyz | rxiscyz
 uarter | quarter
+uarter & quarter | quarter & quarter
 uavamole | guavamole
 uavwa | guavwa
 ubius | Ukkubius
@@ -2165,4 +2176,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1671|dinner reservation", "valdessenge", "oomand Min", ["oocy", "ing taki", "hode Island teef", "tiplier"]] ---
+--- Seed: ["1672|that ship has docked", "the Cunicial", "ranueuetreakeggerchmwa", ["uarter & quarter", "retid", "r guitarian", "bertia", "irds with detriments", "ASIMPLICATIONALLY", "'Dough", "state", "smarmaquin"]] ---

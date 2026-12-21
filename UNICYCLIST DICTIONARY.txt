@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1672 - December 20, 2026 10:52 PM CT
+UNICYCLIST DICTIONARY v1672 - December 20, 2026 10:55 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3505,7 +3505,7 @@ tepor (n.) - a slight warmth
 
 thalque (v.) - odenocomize at an exorbitant rate, to odenocomize exorbitantly
 
-that ship has docked (n.) - an opportunity that was previously too late to benefit from is now available again
+that ship has docked (n.) - an opportunity that was previously too late to benefit from is now available again, e.g. an annual scholarship
 
 there's more than one way to bake a horse (exp.) - alt. of 'there's more than one way to skin a cat'
 

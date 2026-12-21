@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1672 - December 20, 2026 10:55 PM CT
+UNICYCLIST DICTIONARY v1673 - December 21, 2026 05:50 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2755,6 +2755,8 @@ ptint (v.) - to tint something in a particular way, comparable to "print"
 publicity stunt double (n.) - a small startup company that gets paid to do a publicity stunt for a large company, agreeing to tell the media it was their own stunt if it is not publicly perceived well
 
 pulver (n.) - one who crushes something
+
+punction (n.) - punctuality
 
 pussyfooted / pussytoed (adj.) - tending to euphemisms and circumlocution
 

@@ -191,6 +191,7 @@ ambillionary
 America Mainer
 an Borgabehered
 an eye for sound
+and breadth crum
 angry birds on hoosten
 anniquific
 anti
@@ -991,6 +992,7 @@ L + gret
 l der
 l pooe
 lary wensm
+lburrex ano thsme
 leSabotoza
 lexicescrounche no
 lin' urertheme
@@ -1367,6 +1369,7 @@ C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
 calism | cyclexicalism
+Can't know way | ain't know way
 carpe | carper
 case cake | pillowcase cake
 cawyatt | wyatt
@@ -1521,6 +1524,7 @@ entia | dumbmentia
 eous | ROUS
 epellanimous | animous
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
+er & Seishun | eishun
 er cake | comforter cake
 er civilic | undercover civilicop
 er noun | choper noun
@@ -1782,6 +1786,7 @@ nivened | enknivened
 nkspilk | inkspill
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
+ntalarm | antalarm
 ntasesquess | sesque
 ntershoob | intershoob
 nteur | neur
@@ -1831,6 +1836,7 @@ ones of laughte | f laughte
 onger | oner
 onkrolling in the DuS' | the DuS'
 onmance rating taco | rating
+onnectarmoon | nectarmoon
 onscendor | descendor
 onsign | monsign
 ontraductor | contraductor
@@ -2168,6 +2174,7 @@ yal Wii | the royal Wii
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 yorick | poor yorick
+yphus | phus
 yrizzito | drizzito
 ys track | dys track
 yunbun | culvstardnyunbun
@@ -2176,4 +2183,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1672|that ship has docked", "the Cunicial", "ranueuetreakeggerchmwa", ["uarter & quarter", "retid", "r guitarian", "bertia", "irds with detriments", "ASIMPLICATIONALLY", "'Dough", "state", "smarmaquin"]] ---
+--- Seed: ["1673|punction", "and breadth crum", "lburrex ano thsme", ["yphus", "er & Seishun", "onnectarmoon", "ntalarm", "Can't know way"]] ---

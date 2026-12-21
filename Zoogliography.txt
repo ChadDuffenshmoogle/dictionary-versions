@@ -247,6 +247,7 @@ chillexiamate
 choccheburber
 choper noun
 Chronome
+cide
 cinnabeat Again
 cinnamunchable
 cinnamunchin'
@@ -1175,6 +1176,7 @@ subilbentult yorcon
 Sulti Mexaxxin
 sunag
 supary
+superb
 suplamuff
 Swel
 swer stitual rovs
@@ -1465,6 +1467,7 @@ dobowl | Qdobowl
 dophypad kid | edophypad kid
 dopoly | opoly
 doura | Qdoura
+doverbous | erbous
 dplay | wirdplay
 dra effect | hydra effect
 drink | you can lead a dead horse to water, but you can't make it drink, or live
@@ -1551,6 +1554,7 @@ etime | zonetime
 etriment | detrimental
 etter | enter
 euter | deuter
+evorg Botlina | Trevorg Botlina
 ewa Lipa | Spewa Lipa
 ewnce | askewnce
 ewska | Skewska
@@ -1620,12 +1624,14 @@ hesis | esthesis
 hing | aing
 hingle | chchingles
 hingo | methingo
+hmetic Meanhook | Meanhook
 hode Island teef | and teef
 hoo-out | shoo-out
 hoodel | choodel
 hoot | hoott
 horse never | a watched dead horse never lives
 hreego bunder cake | er cake
+hrim | hris
 hris | tris
 hrowdee | throwdee
 hsque | Bethsque
@@ -1647,6 +1653,7 @@ ill die on it drink, or | drink
 illain | dillain
 illowonion | Hallowonion
 imate | duximate
+imony | irony
 inator | stinator
 incorn | u candypumpkincorn
 incubator | bactincubator
@@ -1830,6 +1837,7 @@ oilale | pourtnoilale
 ok a leg | Can't look a leg
 oking | food-looking
 olantea | alantea
+olina | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ologist | aeologist
 omatosomatiche | osomatosomatiche
 omba | bomba
@@ -1892,6 +1900,7 @@ over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 over civilian | undercover civilian
 owave | meh-crowave
+ozoogenate | rezoogenate
 ozooger | zooger
 ozzle | izzle
 pad kid | dophypad kid
@@ -2200,4 +2209,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1675|Jace E", "ain of the kettle a gun", "huarsert oce", ["e 'thsma", "lypse", "emonopoly-opoly", "g Botlina", "perschlort", "rothe", "pe cat out on thesis", "ma North-of-age", "least", "anet", "hing"]] ---
+--- Seed: ["1676|Ror E", "cide", "superb", ["imony", "evorg Botlina", "ozoogenate", "hrim", "olina", "hmetic Meanhook", "doverbous"]] ---

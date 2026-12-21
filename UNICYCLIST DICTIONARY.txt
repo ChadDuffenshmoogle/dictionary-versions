@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1673 - December 21, 2026 05:50 PM CT
+UNICYCLIST DICTIONARY v1674 - December 21, 2026 05:55 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3128,6 +3128,11 @@ single entendre (n.) - a pun where the two concepts being combined have NOTHING 
 - Example: "200 years from the final buffalo roundup, we will celebrate the bison-tennial."
 - Example: "The dirty motel shaped like a fiddle was a vile inn."
 - Example: "You can't sing with a mouthful of garbanzo beans? Then at least hummus a tune!"
+---------------------------------------------
+
+---------------------------------------------
+sinpunction (n.) - 1. tardiness, lateness
+2. a light feeling of carefreeness and no regret
 ---------------------------------------------
 
 ---------------------------------------------

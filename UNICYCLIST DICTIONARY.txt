@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1685 - December 21, 2026 09:33 PM CT
+UNICYCLIST DICTIONARY v1686 - December 21, 2026 11:40 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2810,6 +2810,11 @@ quadrad (n.) - alt. of square
 quadricate (v.) - to duximate twice
 
 quadriscuit (n.) - charcoal
+
+---------------------------------------------
+quadrithorpe (n.) - a plus sign (+)
+Etymology: half an octothorpe (#)
+---------------------------------------------
 
 qualateral (n.) - loaning a quarter in exchange for borrowing something (e.g. a cart at Aldi)
 

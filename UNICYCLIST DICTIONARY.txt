@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1689 - December 22, 2026 11:51 AM CT
+UNICYCLIST DICTIONARY v1689 - December 22, 2026 01:37 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3385,7 +3385,10 @@ starkitch (n.) - a cooking room used on a space ship or station (my Dad made thi
 
 Starkitch (n.) - a knock-off brand of Sunkist
 
+---------------------------------------------
 status quor (n.) - a normal state mixed with an expected amount of weirdness, such as on Quora
+- Example: "When I saw everyone asking normal questions that normal people ask, I knew we had deviated from the status quor."
+---------------------------------------------
 
 stchewstund (n.) - /'stʃustʊnd/ an institutional manifesto, a published policy plan for an organization
 

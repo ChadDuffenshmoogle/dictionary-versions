@@ -317,6 +317,7 @@ e bed
 e dead horse build
 e never criminal boss
 e pot callify
+eaking the rough
 early joe
 ears
 earsomethington
@@ -1105,6 +1106,7 @@ preatin
 preetteylicles
 prion
 proistuph of try wa Com
+ptijader
 pumkid
 Qdoogy
 qiblombi
@@ -1280,6 +1282,7 @@ zoostrainio
 a day | away
 a pencil in | encil in
 a space | kaboompa space
+a'DenuckleSandwich | McKnuckleSandwich
 a-cheeburg | cheeburg
 A.M.F | B.A.M.F
 able | arle
@@ -1385,6 +1388,7 @@ C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
 calism | cyclexicalism
+callify | wallify
 Can't know way | ain't know way
 carpe | carper
 case cake | pillowcase cake
@@ -1539,6 +1543,7 @@ emportchântea | portchânteau
 en fries
 en World | Kirby and the Forgotten World
 encil in | mentally pencil in
+ending | conscending
 enness | cut Tennesser
 ental | tenmental
 enter | enters
@@ -1585,6 +1590,7 @@ fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
 freeman | freement
+fries | frees
 fs/griece | griece
 g Botlina | Trevorg Botlina
 g mineshreddy's | hreddy's
@@ -1813,6 +1819,7 @@ New Mexicontuer
 nforch | forch
 ngelo | Yalangelo
 ngerswärme | hungerswärme
+ngradveringequetry | ering
 ngulario | Mozartriangulario
 nillain | dillain
 ning artile | artile
@@ -1886,6 +1893,7 @@ ooking | oking
 oompa | kaboompa
 oompault years | compault year
 oompts! | Badoompts!
+oonmancer | oonmances
 oople | Goople
 oozles | anywhoozles
 opedia | clopediacre
@@ -1907,6 +1915,7 @@ orthdoors | forthdoors
 osomatosomatiche | somatosomatic
 ostwards | utwards
 ota New Mexicon | exicon
+otissert | rotisser
 otten World | en World
 ounce | hunce
 ounge | ounce
@@ -2041,6 +2050,7 @@ sconsignifia | signifia
 Scorches | scorchee
 scravenge | scravenger
 scussian | 'scussin'
+scyz | iscyz
 se bush | dead horse bush
 se-it-tion | spose-it-tion
 seggchebisc | baceggchebisc
@@ -2223,6 +2233,7 @@ Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
+ynexicon | exicon
 yorick | poor yorick
 yphus | phus
 yrizzito | drizzito
@@ -2233,4 +2244,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1677|Lou S / Lou E", "use who didn't know way", "Med witandampkitonefrom", ["of a kettle Joe", "ication", "& Cefrod", "aptoff", "y howdy hearsy", "warr", "wordle", "'t know way"]] ---
+--- Seed: ["1678|hoc chocotate", "eaking the rough", "ptijader", ["otissert", "a'DenuckleSandwich", "oonmancer", "scyz", "ending", "ynexicon", "callify", "fries", "ngradveringequetry"]] ---

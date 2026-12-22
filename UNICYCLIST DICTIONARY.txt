@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1678 - December 21, 2026 06:45 PM CT
+UNICYCLIST DICTIONARY v1679 - December 21, 2026 06:47 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1847,6 +1847,8 @@ the horse dilemma (expr.) - when you wish you could be horse because, then you w
 hoss (v.) - to dance and bounce about arm in arm
 
 hot chock pot (n.) - crock pot that heats hot chocolate
+
+hot chocket (n.) - hot chocolate hot pocket
 
 hot cilk (n.) - /kilk/ hot chocolate mixed with milk in equal proportion.
 

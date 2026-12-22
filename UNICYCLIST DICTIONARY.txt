@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1677 - December 21, 2026 06:02 PM CT
+UNICYCLIST DICTIONARY v1678 - December 21, 2026 06:44 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1821,6 +1821,8 @@ hipshake (n.) - a handshake varient where you grab each other's hand like a norm
 hit that hide (expr.) - slang for mounting a surfboard that is an alligator 🤙
 
 hmork (inter.) - an expression of disgust or contempt
+
+hoc chocotate (n.) - warm, chocolatey beverage from the planet Hocotate, with a hint of Pikpik carrot flavor. Beloved by Pikmin.
 
 hog maze (n.) - like a corn maze, but made of an ever-shifting mass of live hogs instead of corn. good luck getting out of this one!
 

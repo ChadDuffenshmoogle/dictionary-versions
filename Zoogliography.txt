@@ -538,6 +538,7 @@ orus Banorg
 out of a kaboosific
 over twyxt
 ow and Seeing in ones
+p has no righte
 pal cunnelism
 pear
 pen out of theory
@@ -1080,6 +1081,7 @@ of morshilluntent mos
 Ohing aphebi
 oied te
 okPT
+olayliverborsc
 om Millnes
 omensaitund
 oncivill
@@ -1298,6 +1300,7 @@ zoostrainio
 -chine | wachine
 -coupon | anti-coupon
 -crowave-distreakeeper | streakeeper
+-dayer | Daker
 -doba | dobia
 -rot | B.O.T
 . Pough | C. D. Pough
@@ -1345,6 +1348,7 @@ amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
 amiacablesquip | amiacable
+amun | a gun
 an Joe | Mean Joe
 and teef | nd teef
 ands | anes
@@ -1693,6 +1697,7 @@ hrim | hris
 hris | tris
 hrowdee | throwdee
 hsque | Bethsque
+hThursday | FahThursday
 ia-center | enter
 ible | able
 ication | caboosification
@@ -1713,6 +1718,7 @@ ill die on it drink, or | drink
 illain | dillain
 illowonion | Hallowonion
 imate | duximate
+imential renroc | pmential renroc
 imony | irony
 inator | stinator
 incorn | u candypumpkincorn
@@ -1839,6 +1845,7 @@ mming taco | swimming taco
 Monopolyjamorous | polyjamorous
 morous | polyjamorous
 morr | more
+mous | eous
 mpault year | compault year
 mpkincorns-on-the-cord | ecord
 mployee | employee
@@ -1962,6 +1969,7 @@ orgbera | orgberg
 orick | rick
 oring | ering
 ormula yawn | formula yawn
+ornes | cornes
 orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
@@ -2111,6 +2119,7 @@ Scorches | scorchee
 scravenge | scravenger
 scussian | 'scussin'
 scyz | iscyz
+sday | a day
 se bush | dead horse bush
 se-it-tion | spose-it-tion
 seggchebisc | baceggchebisc
@@ -2125,6 +2134,7 @@ shmangulariety | shmangulary
 shmapcornes | shmapcorn
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
+Shull | Finn & Shull
 sider | K. K. Psider
 sificated
 singles | Raisingles
@@ -2310,4 +2320,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1688|tagonist", "rian", "rchakintaver", ["rview", "ullche", "oyee"]] ---
+--- Seed: ["1689|status quor", "p has no righte", "olayliverborsc", ["sday", "-dayer", "imential renroc", "mous", "Shull", "ornes", "hThursday", "amun"]] ---

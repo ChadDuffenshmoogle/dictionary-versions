@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1690 - December 22, 2026 01:51 PM CT
+UNICYCLIST DICTIONARY v1691 - December 22, 2026 01:54 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3386,6 +3386,11 @@ Standard Deviation Joe (expr.) - One who differs from the Average Joe but only t
 starkitch (n.) - a cooking room used on a space ship or station (my Dad made this one lol)
 
 Starkitch (n.) - a knock-off brand of Sunkist
+
+---------------------------------------------
+status qdo (n.) - the usual state of Qdoba
+- Example: "The removal of meal swipes at 7pm greatly affected the status qdo."
+---------------------------------------------
 
 ---------------------------------------------
 status quor (n.) - a normal state mixed with an expected amount of weirdness, such as on Quora

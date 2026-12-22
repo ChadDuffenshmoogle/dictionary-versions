@@ -351,6 +351,7 @@ equent grillswitcheddar
 er the certainty
 er the La Borgotterzone
 ercover chee
+ermontapontage
 esio
 esquivaldessert
 every crook and Joe
@@ -743,6 +744,7 @@ aeoprowat call Retitup
 affeggche
 aforrood-les
 aftost
+ahfkjdkasty
 aightinum
 ainalich
 aing
@@ -1291,6 +1293,7 @@ zoostrainio
 . Pough | C. D. Pough
 .A B.A.R.B.E.R.A | C. L.A B.A.R.B.E.R.A
 a day | away
+a Indian Joe | an Joe
 a pencil in | encil in
 a space | kaboompa space
 a'DenuckleSandwich | McKnuckleSandwich
@@ -1946,6 +1949,7 @@ otten World | en World
 ounce | hunce
 ounge | ounce
 ouphemiclor | hemiclor
+ourtfolm | pourtfolm
 ousin | cousousin
 out-down | shout-down
 over civcop | overcover undercover civcopcivcop
@@ -2156,6 +2160,7 @@ ter at Fredder
 the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
+the final | final
 the room | the dead horse in the room
 the stack | the stack on a twinkie
 the-cord | ecord
@@ -2276,4 +2281,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1683|crot hocket", "nicychroning Wedness", "n off", ["arly joe", "nacity sogger"]] ---
+--- Seed: ["1684|frutrition", "ermontapontage", "ahfkjdkasty", ["the final", "a Indian Joe", "ourtfolm"]] ---

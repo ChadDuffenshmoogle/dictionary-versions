@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1686 - December 21, 2026 11:40 PM CT
+UNICYCLIST DICTIONARY v1687 - December 22, 2026 08:06 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2765,6 +2765,8 @@ Projoeotics (n.) - Injected medication administered to promote the onset of Joe.
 prolificate (v.) - to write in great quantity or with great speed
 
 prone-accident-prone (adj.) - tending to be involved in accidents often, specifically ones in which you somehow end up lying face-down on the ground (e.g. tripping)
+
+protagon (v.) - to exude main-character energy
 
 protode (n.) - a substance that supplements the effects of health supplements
 

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1680 - December 21, 2026 06:48 PM CT
+UNICYCLIST DICTIONARY v1681 - December 21, 2026 06:51 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -713,6 +713,8 @@ chipical (adj.) - able to be chipped
 chiplets (n.) - the small colorful chocolate sprinkle things on top of Cosmic Brownies or the dining hall cookies
 
 chiron (n.) - a needless or cluttersome widget or ticker
+
+choc pock (n.) - a pocket used to store chocolate
 
 choc pocklate (n.) - the saucy chocolate in a hot chocolate hot pocket (hot chocket)
 

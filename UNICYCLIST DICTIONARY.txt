@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1688 - December 22, 2026 08:07 AM CT
+UNICYCLIST DICTIONARY v1689 - December 22, 2026 11:51 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3384,6 +3384,8 @@ Standard Deviation Joe (expr.) - One who differs from the Average Joe but only t
 starkitch (n.) - a cooking room used on a space ship or station (my Dad made this one lol)
 
 Starkitch (n.) - a knock-off brand of Sunkist
+
+status quor (n.) - a normal state mixed with an expected amount of weirdness, such as on Quora
 
 stchewstund (n.) - /'stʃustʊnd/ an institutional manifesto, a published policy plan for an organization
 

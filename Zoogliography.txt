@@ -583,6 +583,7 @@ rgument octuple
 rick
 rink, or liver
 rkegches
+rm word-blindnesday
 rned
 rorcadian a dead horse
 Rorctangentiality bias
@@ -985,6 +986,7 @@ ing thlogerpinnakoy
 inglinsm
 ingto ca
 inin
+INKILY
 Ins mand knourg
 ioner
 ionicy
@@ -1306,6 +1308,7 @@ aerosta | aerostatic
 aerostated | aerostatic
 aerquinultimater are of | quinultimate
 aesthesaus | aesthesis
+afied | Elphafied
 Again | cyndrica Again
 agger | McJagger
 agnesio | Magnesio
@@ -1976,6 +1979,7 @@ pose | lose
 Poughba | D. P'Doughba
 pourtfolm | Shourtfolm
 pressenge | messenge
+proink | sproinks
 protozooglio | protozoog
 Pside | K. K. Psider
 purello | spurello
@@ -2020,6 +2024,7 @@ repear | disrepear
 retid | cretid
 rexologist | aeologist
 rgborg | orgborg
+rible | ible
 ribus Quotin' time | It's Quotin' time
 riery | dairiery
 ring | aing
@@ -2262,4 +2267,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1680|choc pocklate", "t yearsomethings", "nchew wi", ["ericalient", "oog miniGrokPT", "ickey", "opcivcopcivcop", "rceste", "lanea", "khasia", "oop juice", "Aspweemy", "bunchee", "rbosity", "ll & Quincy"]] ---
+--- Seed: ["1682|choc pock", "rm word-blindnesday", "INKILY", ["afied", "proink", "rible"]] ---

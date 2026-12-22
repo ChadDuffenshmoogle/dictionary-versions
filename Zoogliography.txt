@@ -192,6 +192,7 @@ ain't care mouth
 air pansophft
 ambientes
 ambillionary
+America America Make es
 America Mainer
 an Borgabehered
 an eye for sound
@@ -971,6 +972,7 @@ homy
 hoobirdn'dog
 hoobort's
 hoott
+horspaphatize
 howorgs
 hript
 hroklor cate
@@ -1554,6 +1556,7 @@ edinfluence | linkedinfluencer
 edy hears | f my hears
 eehee | ehee
 eese | feese
+ef and balances | chex and balances
 ef wellnionoic cycle | Cycle
 effective angry worm | ffective
 efrentguments | arentgument
@@ -1567,6 +1570,7 @@ eine | egne
 eishun | Comp & Seishun
 el heno | golpear el heno
 Elpharice | alpharice
+elpp | yelpp
 emonopoly-opoly | Monopoly-opoly
 employee | undercover employee
 emportchântea | portchânteau
@@ -1788,6 +1792,7 @@ lity stunt octuple | stunt octuple
 lives | a watched dead horse never lives
 lize | rlize
 ll & Quincy | Dell & Quincy
+ll issue | kill issue
 llify | llity
 llioneric | ioner
 lmaxxing | axxing
@@ -2206,6 +2211,7 @@ train | contraindict
 treache | treach
 trigmania | questrigmania
 trish | thrish
+tude | ture
 tund
 tupidity | argument from stupidity
 tupific | stupific
@@ -2299,4 +2305,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1686|quadrithorpe", "ry bias", "ping che", ["& quarehouse", "ninining taki", "tization", "bble", "GrokPT", "kaspoocy spooge n' smoo", "of that shippi Northern", "ealth detriment", "cial", "for tozarkle"]] ---
+--- Seed: ["1688|protagon", "America America Make es", "horspaphatize", ["ll issue", "tude", "ef and balances", "elpp"]] ---

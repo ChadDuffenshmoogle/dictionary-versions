@@ -562,6 +562,7 @@ pitatizationary
 pmential renroc
 pogocycling
 pogocyclopedia
+pop the certaint
 Portile
 Portillexeme
 post-perschbeast
@@ -784,6 +785,7 @@ astaperpook
 at yes
 atherawget
 atongalphar E
+aulespotion
 ausus
 avan ef mod
 Ayn Dassis of thebus
@@ -1372,6 +1374,7 @@ aptoff | laptoff
 aquavacheggle | aquavache
 ard knife | anti beard knife
 are of the bridged | the bridge
+arget | Walmeijarget
 arignak | garignak
 arly joe | early joe
 aroosan | Paroosan Caroost of Noop juice
@@ -1893,6 +1896,7 @@ nillain | dillain
 ning artile | artile
 ning of tens of tens | tens of tens of tens
 ninining taki | ing taki
+nipurpose-it-tions | se-it-tion
 nivened | enknivened
 nkspilk | inkspill
 nnelism | pal cunnelism
@@ -1916,6 +1920,7 @@ ocessor | word processor
 ocycle | Cycle
 of a kettle Joe | he kettle Joe
 of averbous | erbous
+of nones | f tens of nones
 of tens | tens of tens
 of that shippi Northern | shippi
 of the chee | "The mouse who chooses the trap has no right to complain of the cheese"
@@ -2029,6 +2034,7 @@ pistandary alcolade | alcolade
 pizzlerow | izzle
 ployee | loyee
 pmeanik | supmeanik
+pocket cetter | et cetter
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
@@ -2093,6 +2099,7 @@ riscuit | uniscuit
 ritude | recipritude
 rity | -ity
 riving | driving taco
+rkules | Turkules
 rkwee | urkwee
 rlize | marlize
 rnamcroissances | mcrois
@@ -2113,6 +2120,7 @@ rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtchânteau | portchânteau
 rth Dakotaki | ma North Dakotaki
+rthright | berthright
 rtile | artile
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
@@ -2290,6 +2298,7 @@ usized | Circusized
 usquonteur | Raquonteur
 utle | butle
 utobiographe | autobiographe
+utodezooger | autodezooger
 utter | atter
 utter ther | erthe
 ve twixt | netive twixt
@@ -2323,6 +2332,7 @@ y howdy hearsy | hearsy
 y mattress | Northern Illinois University mattress cake
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
+yfooted | pussyfooted
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ynexicon | exicon
@@ -2336,4 +2346,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1691|status qdo", "oomph one Quall", "ellswickle diary", ["kota New Jersey Florida", "mbiguation"]] ---
+--- Seed: ["1692|your opulence", "pop the certaint", "aulespotion", ["pocket cetter", "of nones", "rkules", "rthright", "yfooted", "nipurpose-it-tions", "utodezooger", "arget"]] ---

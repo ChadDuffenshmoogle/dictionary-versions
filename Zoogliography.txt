@@ -409,6 +409,7 @@ I'mpress cast is cake
 I'mpressert
 icer
 iche
+icon the table
 ie on hooses the car
 illswitchen
 ilosophft
@@ -774,6 +775,7 @@ bankres worse whoog
 barpertret of of
 Barse
 batiron
+bbird
 becomache a prowaling o
 bee cultimour
 behes
@@ -1295,6 +1297,7 @@ aerquinultimater are of | quinultimate
 aesthesaus | aesthesis
 Again | cyndrica Again
 agger | McJagger
+agnesio | Magnesio
 ailable | violable
 ainbow dash | rainbow dash
 aining | elf-sustaining
@@ -1382,6 +1385,7 @@ carpe | carper
 case cake | pillowcase cake
 cawyatt | wyatt
 cDonalism | t around McDonalism
+cebogus | placebogus
 ceggchebag | eggchebag
 cette | et cetter
 ch billiterate | skilliterate
@@ -1461,6 +1465,7 @@ detriments | detrimental
 dian arythm | rorcadian arythmia
 didn't ask? | who didn't ask?
 ding
+disease | isease
 ditar | ditarozitortrigmanimospagemacavatappililitititininininini
 doba stach'o'clock | stach'o'clock
 Dobo | A'Dobo
@@ -1549,6 +1554,7 @@ ertangeroo | angeroo
 erthe | werthe
 es ce | eice
 esn't brealism | breal
+esog | desog
 essis | any press is bad press
 essuous | distressuous
 etime | zonetime
@@ -1725,6 +1731,7 @@ licovergize | rcovergize
 like a dead horse | le a dead horse
 linguist | unicyclinguist
 linkedIndecorous | edIndecorous
+liothèque | gliothèque
 lism | lim
 list | gist
 lity stunt octuple | stunt octuple
@@ -1785,6 +1792,7 @@ n Borgort | forgort
 n Joe | an Joe
 n one | zone
 n twixt | chicken twixt
+n-ascend | con-ascending
 nal apprecessor
 nappapen out onestic | onest
 nauschecroismore | croismore
@@ -1848,6 +1856,7 @@ omedioke | medioke
 ommander | JCmander
 omparine | boomparine
 on a twinkie
+on Hunte | Pop Demon Hunte
 onaire | Portillionaire
 onary | addictionary
 oncrastinator | concrastinator
@@ -2005,6 +2014,7 @@ rse always land | a dead horse always lands on it back
 rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtchânteau | portchânteau
+rth Dakotaki | ma North Dakotaki
 rtile | artile
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
@@ -2058,6 +2068,7 @@ spaghettiquettiqueer | spaghettiquette
 sphoristian Joe | an Joe
 spleering away | spleering
 spose-it-tion | dispose-it-tion
+sproingby | sproing
 sproinks | croinks
 Spweem SheckleSandwich | Spweem Sheckles
 squares | Cristian Bordabesquares
@@ -2084,6 +2095,7 @@ t to compah | s to compah
 t's Quotin' up | tin' up
 tabon | mastabon
 tamagodacher | tamagodachi
+tapontaverage bus | forbontaverage bus
 taponymous | ponymous
 tarian | itarian
 tate | mate
@@ -2169,6 +2181,7 @@ useggches | seggches
 usized | Circusized
 usquonteur | Raquonteur
 utle | butle
+utobiographe | autobiographe
 utter | atter
 utter ther | erthe
 ve twixt | netive twixt
@@ -2210,4 +2223,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1676|Ror E", "cide", "superb", ["imony", "evorg Botlina", "ozoogenate", "hrim", "olina", "hmetic Meanhook", "doverbous"]] ---
+--- Seed: ["1677|Lou E", "icon the table", "bbird", ["agnesio", "tapontaverage bus", "esog", "liothèque", "on Hunte", "cebogus", "n-ascend", "utobiographe", "rth Dakotaki", "disease", "sproingby"]] ---

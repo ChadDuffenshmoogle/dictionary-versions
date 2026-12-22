@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1689 - December 22, 2026 01:48 PM CT
+UNICYCLIST DICTIONARY v1690 - December 22, 2026 01:49 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -140,6 +140,8 @@ anoline (adj.) - /ænɐlȧɪn/ empty
   - (by extension, of containers) open, not fully enclosed, characterized by the absence of a traditional enclosed space.
 - barren; waste (esp. of locations)
 ---------------------------------------------
+
+antagish (adj.) - Displaying villainous tendencies
 
 antalarm (n.) - a device that makes a sound that causes you to fall asleep
 

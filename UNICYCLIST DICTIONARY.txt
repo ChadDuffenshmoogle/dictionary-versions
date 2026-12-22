@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1682 - December 21, 2026 06:52 PM CT
+UNICYCLIST DICTIONARY v1683 - December 21, 2026 06:55 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -926,6 +926,8 @@ Pronunciation: /kwah-MO-ray/
 ---------------------------------------------
 
 croissauschecrois (n.) - sausage and a chee in a crois
+
+crot hocket (n.) - hot pocket cooked in a crock pot
 
 ---------------------------------------------
 crothers (int.) - an old-timey exclamation of misfortune, often with a milquetoast connotation or context

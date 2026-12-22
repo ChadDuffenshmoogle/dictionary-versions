@@ -598,6 +598,7 @@ rrel
 rse is alive diseased
 rsupermactuall
 rtem
+ry bias
 ry bush
 s don't Believe
 s of sand
@@ -1106,6 +1107,7 @@ pewortfoomby
 phortic
 pic Millaght
 picanie
+ping che
 pinlimnachette
 pionash
 plaphikmatiom thyton
@@ -1283,6 +1285,7 @@ zoostrainio
 
 --- Rejected Predictions (too similar to an existing word) ---
 & Cefrod | butter & Cefrod
+& quarehouse | squarehouse
 & que | q'de
 & Scell | n & Scell
 'Dough | D. Pough
@@ -1380,6 +1383,7 @@ baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bama Northe | labama Northy
+bble | able
 bbler | gibbler
 beard knife | ard knife
 beat Americationary | beat Americatio
@@ -1437,6 +1441,7 @@ Chrishting | inchrishting
 chrowing taco | throwing taco
 chun | shun
 chusettaphilosophe | philosophe
+cial | C.I.A
 cifer | polief occifer
 cilk | calk
 claudecapote | laudecapote
@@ -1527,6 +1532,7 @@ e-pers
 e-side | Pside
 eace | eice
 eakeep a leg | keep a leg
+ealth detriment | health detriments
 easonablesquirk | squirk
 eat Americal | Great Americal
 eball | Rorctangle Coneball
@@ -1612,6 +1618,7 @@ ffwich | waffwich
 fiction | fictionalism
 final | the final boss
 foobrepploozonioccior | brepp
+for tozarkle | tozar
 fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
@@ -1639,6 +1646,7 @@ goomba | Boomba
 goombafy | degoombafy
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
+GrokPT | iGrokPT
 grorkirkenuine | grork
 guation | ambiguation page
 gunckly | chunckly
@@ -1742,6 +1750,7 @@ k, or live | rink, or liver
 kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
 Kalbitates | DeKalbitated
+kaspoocy spooge n' smoo | spoocy
 kaspoot | spoot
 Katter | Kit Katter
 Kens | tens
@@ -1855,6 +1864,7 @@ ngulario | Mozartriangulario
 nillain | dillain
 ning artile | artile
 ning of tens of tens | tens of tens of tens
+ninining taki | ing taki
 nivened | enknivened
 nkspilk | inkspill
 nnelism | pal cunnelism
@@ -1879,6 +1889,7 @@ ocycle | Cycle
 of a kettle Joe | he kettle Joe
 of averbous | erbous
 of tens | tens of tens
+of that shippi Northern | shippi
 of the chee | "The mouse who chooses the trap has no right to complain of the cheese"
 of-age | going-of-age
 og-Away | Sog-Away
@@ -2182,6 +2193,7 @@ ti bear | anti beard knife
 tion
 tiplier | multiplier
 titodezoog | de-zoog
+tization | ication
 tlina Louisian Joe | Louisian
 to kill issue
 todeautogooz | autogooz
@@ -2287,4 +2299,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1685|lowercaseism", "ewoo", "heshrui", ["ens of tens of laughte", "which manoeuvre!", "e's more"]] ---
+--- Seed: ["1686|quadrithorpe", "ry bias", "ping che", ["& quarehouse", "ninining taki", "tization", "bble", "GrokPT", "kaspoocy spooge n' smoo", "of that shippi Northern", "ealth detriment", "cial", "for tozarkle"]] ---

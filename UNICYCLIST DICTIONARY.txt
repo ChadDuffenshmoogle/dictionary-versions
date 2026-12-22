@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1687 - December 22, 2026 08:06 AM CT
+UNICYCLIST DICTIONARY v1688 - December 22, 2026 08:07 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3500,6 +3500,8 @@ synexics (n.) - the mechanics of materials or continua, continuum mechanics
 table tennis elbow (n.) - condition of overuse of the elbow joint, particularly from going sweaty tryhard in casual ping pong
 
 tacoyaki (n) - taco flavored octopus ball
+
+tagonist (n.) - a side character; one who "tags on"
 
 Taking Wednesday (p.n.) - the day after Giving Tuesday, when organizations get mad at people who splurged on Black Friday and Cyber Monday (and overindulged on Thanksgiving) by robin-hooding money out of their possession
 

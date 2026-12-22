@@ -644,6 +644,7 @@ sweating bang
 t around McDonalism
 t know cawyatt
 t make a pet
+t yearsomethings
 taco
 take a horse is in of t
 Talbotter'zza
@@ -1042,6 +1043,7 @@ n Wiiss
 NahThruthemisien
 Napritianimaeo
 nce Uniss
+nchew wi
 ne Flane
 nelpple
 ng wa rot
@@ -1345,6 +1347,7 @@ aseine | caseine
 ashingle | hingle
 ASIMPLICATIONALLY | MERICASIMPLICATIONALLY
 asis | Sis
+Aspweemy | Spweemy
 asseroke | casseroke
 at around | beat around the dead horse bush
 atblatt | tblatt
@@ -1383,6 +1386,7 @@ brogger | brogler
 brother | brothe
 brunch'din | bunch'din
 bsequesch | squesch
+bunchee | bruncher
 bus Quall | Norahmbus Qualldrilateral
 butler | butle
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
@@ -1560,6 +1564,7 @@ er civilic | undercover civilicop
 er noun | choper noun
 er sound the land
 erbous | nerbous
+ericalient | merica Americalient
 ering | duffering
 erior | serior
 erkey | aerkey
@@ -1660,6 +1665,7 @@ ia-center | enter
 ible | able
 ication | caboosification
 icha | iche
+ickey | chickey del mickey
 iclor | clor
 icon | xicon
 idia | adia
@@ -1721,6 +1727,7 @@ Kalbitates | DeKalbitated
 kaspoot | spoot
 Katter | Kit Katter
 Kens | tens
+khasia | carkhasia
 kill issue | krill issue
 kincomedioke | omedioke
 king
@@ -1731,6 +1738,7 @@ kota Kentured chee | d chee
 l cunnelism | cunnelism
 labama Northy
 land Rhode Islands | Island
+lanea | Mulanea
 larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
@@ -1752,6 +1760,7 @@ list | gist
 lity stunt octuple | stunt octuple
 lives | a watched dead horse never lives
 lize | rlize
+ll & Quincy | Dell & Quincy
 llify | llity
 llioneric | ioner
 lmaxxing | axxing
@@ -1891,14 +1900,17 @@ ontraductor | contraductor
 oochie | boochie
 oocy | ooey
 oocy spoocy | spoocy
+oog miniGrokPT | iGrokPT
 oogous | zoogous
 ooking | oking
 oompa | kaboompa
 oompault years | compault year
 oompts! | Badoompts!
 oonmancer | oonmances
+oop juice | froop juice
 oople | Goople
 oozles | anywhoozles
+opcivcopcivcop | over civcopcivcop
 opedia | clopediacre
 opedian rhythmia | opedia
 opoly | zeldopoly
@@ -1990,7 +2002,9 @@ raint | subsequent restraint
 rating | choperating
 raven | gaven
 rbacchebag | hebag
+rbosity | barbosity
 rby angry bush | ry bush
+rceste | worceste
 rcovergize | overgize
 rd cluzzle | cluzzle
 rdastinator | crastinator
@@ -2248,4 +2262,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1679|hot chocket", "every crook and Joe", "eeficcebuser", ["urgmate", "driscuit"]] ---
+--- Seed: ["1680|choc pocklate", "t yearsomethings", "nchew wi", ["ericalient", "oog miniGrokPT", "ickey", "opcivcopcivcop", "rceste", "lanea", "khasia", "oop juice", "Aspweemy", "bunchee", "rbosity", "ll & Quincy"]] ---

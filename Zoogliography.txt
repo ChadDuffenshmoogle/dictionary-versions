@@ -451,6 +451,7 @@ Lake Great Americated
 ld's in the bed
 lexicolantea
 lexicontraverbous
+lighter & Durr & Durr
 lliteraterate
 loan of ones
 loan of which of tens
@@ -1288,6 +1289,7 @@ zeematerys pron
 Zilion
 zonyuni
 zoostrainio
+złotautent
 
 --- Rejected Predictions (too similar to an existing word) ---
 & Cefrod | butter & Cefrod
@@ -1344,6 +1346,7 @@ alancer | calander
 alcoholism | secondary alcoholism
 alcolant | alcolade
 alma pater at Fredder | ter at Fredder
+alphafied | Elphafied
 amatchee
 amborg | Connor Lamborg
 ameggchebag | baceggchebag
@@ -1384,6 +1387,7 @@ atio | atic
 atle | arle
 atter | etter
 ault yearm | sault years
+auseggchevator | sauseggchevator
 avcailable purple | avcailable
 axxing | willmaxxing
 B.O.S. | B.O.T
@@ -1524,6 +1528,7 @@ drink | you can lead a dead horse to water, but you can't make it drink, or live
 driscuit | riscuit
 dubchemicircle | hemicircle
 dugger | skulldugger
+dulce dead horse | curse dead horse
 dull cheeburber | cheeburber
 dumbment Day | dumbmentia
 duximateur | duximate
@@ -1546,6 +1551,7 @@ eat Americal | Great Americal
 eball | Rorctangle Coneball
 eband | mebander
 ecapitates | ecapitated
+ecessor | ocessor
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 echerplyrizzler | izzle
@@ -1668,6 +1674,7 @@ he DuS' | the DuS'
 he Forgort | forgort
 he kettle Joe | pot calling the kettle Joe
 he Unicychronologics | logics
+he zoog | de-zoog
 heart | from the top of my heart
 hebag | e bag
 heburger | eburger
@@ -1756,6 +1763,7 @@ ivieve | Genievivieve
 izzle | mizzle
 J. C. D. P'Dough | C. D. Pough
 J. C. D. Pough | C. D. Pough
+jable | able
 JCmander | mander
 k in | king
 k, or live | rink, or liver
@@ -1833,6 +1841,7 @@ mannequinely | inely
 manner | mander
 Massalted | assalted
 mate | imate
+matic | atic
 mbillness | cambillness
 mbplacebox | bplace
 mbre | more
@@ -1986,6 +1995,7 @@ out-down | shout-down
 over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 over civilian | undercover civilian
+over criminal | ver criminal
 owave | meh-crowave
 oyee | loyee
 ozoogenate | rezoogenate
@@ -2176,6 +2186,7 @@ stund | stchewstund
 stunt double | publicity stunt double
 sturgequere | burgequere
 sure | sue
+Sweem Machi | Spweem Machine
 syphus | Declisyphus
 t grillswitch | krillswitch
 t to compah | s to compah
@@ -2320,4 +2331,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1689|status quor", "p has no righte", "olayliverborsc", ["sday", "-dayer", "imential renroc", "mous", "Shull", "ornes", "hThursday", "amun"]] ---
+--- Seed: ["1690|antagish", "lighter & Durr & Durr", "złotautent", ["auseggchevator", "dulce dead horse", "jable", "ecessor", "matic", "he zoog", "alphafied", "over criminal", "Sweem Machi"]] ---

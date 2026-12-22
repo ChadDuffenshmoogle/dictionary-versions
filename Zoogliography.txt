@@ -352,6 +352,7 @@ er the La Borgotterzone
 ercover chee
 esio
 esquivaldessert
+every crook and Joe
 ex-expatriangus burg
 exas Missitude
 eyeangle Coneball
@@ -866,6 +867,7 @@ e calsegootiblogle
 e-eyeada
 ead ho candery
 eanche
+eeficcebuser
 egne
 eicard
 el a se untead
@@ -1486,6 +1488,7 @@ doverbous | erbous
 dplay | wirdplay
 dra effect | hydra effect
 drink | you can lead a dead horse to water, but you can't make it drink, or live
+driscuit | riscuit
 dubchemicircle | hemicircle
 dugger | skulldugger
 dull cheeburber | cheeburber
@@ -2192,6 +2195,7 @@ uotin' time | It's Quotin' time
 upiary | taupiary
 urger | surger
 urgery | urger
+urgmate | gilburgmate
 urkwee | Murkwee
 ursday | FahThursday
 useggches | seggches
@@ -2244,4 +2248,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1678|hoc chocotate", "eaking the rough", "ptijader", ["otissert", "a'DenuckleSandwich", "oonmancer", "scyz", "ending", "ynexicon", "callify", "fries", "ngradveringequetry"]] ---
+--- Seed: ["1679|hot chocket", "every crook and Joe", "eeficcebuser", ["urgmate", "driscuit"]] ---

@@ -587,6 +587,7 @@ re's Estative
 remove thoughba
 rgmateur
 rgument octuple
+rian
 rick
 rink, or liver
 rkegches
@@ -1143,6 +1144,7 @@ ranueuetreakeggerchmwa
 rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
+rchakintaver
 readefrof
 reevorg
 remerketis
@@ -1977,6 +1979,7 @@ over civcop | overcover undercover civcopcivcop
 over civcopcivcop | ilicover civcopcivcop
 over civilian | undercover civilian
 owave | meh-crowave
+oyee | loyee
 ozoogenate | rezoogenate
 ozooger | zooger
 ozzle | izzle
@@ -2091,6 +2094,7 @@ rtile | artile
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
 rus Banet | Torus Banet
+rview | naperview
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
 rylandsLinkedIndecord | ecord
 s inter | fifth-round McDonald's interview
@@ -2229,6 +2233,7 @@ uflect | manuflect
 uice | eice
 uiscycle | Unicycle
 ular | cular
+ullche | dull cheddar
 ullingmart | Celingmart
 ult yearm | ault yearm
 umannealism | uncannealism
@@ -2305,4 +2310,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1688|protagon", "America America Make es", "horspaphatize", ["ll issue", "tude", "ef and balances", "elpp"]] ---
+--- Seed: ["1688|tagonist", "rian", "rchakintaver", ["rview", "ullche", "oyee"]] ---

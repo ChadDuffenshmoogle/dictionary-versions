@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1684 - December 21, 2026 08:25 PM CT
+UNICYCLIST DICTIONARY v1685 - December 21, 2026 09:33 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2182,6 +2182,8 @@ Louis Banorg (p.n.) - A robo Louis
 Louisian (adj.) - of Louis
 
 loup (n.) - someone who is in the server but never posts messages or engages in unicyclist business, only lurks.
+
+lowercaseism (n.) - an economic system where all businesses are non-profits, and everyone runs them simply for the love of the game
 
 ---------------------------------------------
 lowrorkirkenuinely (adv.) - really and sincerely to an uncomfortable degree - a combination of “low key,” Rory,” “Charlie Kirk,” and “genuinely” put together.

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1681 - December 21, 2026 06:51 PM CT
+UNICYCLIST DICTIONARY v1682 - December 21, 2026 06:52 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2650,6 +2650,8 @@ plaC-bo (n.) - a facsimile of Cristian used to compare interactions with the rea
 placebogus (adj.) - describing a placebo that is clearly the placebo
 
 plast (v.) - to cover or wrap something in plastic
+
+pocket choc (n.) - chocolate that has melted from being in one's pocket too long (notoriously little time)
 
 pogocycle (n.) - a combination of a pogo stick and a unicycle
 

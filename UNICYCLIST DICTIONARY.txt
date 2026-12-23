@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1692 - December 22, 2026 03:16 PM CT
+UNICYCLIST DICTIONARY v1693 - December 23, 2026 02:56 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2773,6 +2773,8 @@ protagon (v.) - to exude main-character energy
 protode (n.) - a substance that supplements the effects of health supplements
 
 protozoog (n.) - the first zoog in a language or dialect. In the Unicyclist dialect, it was "dort". In English, it was probably "ooga booga" or "the" or somethin'.
+
+psuedo-weezer (n.) - a poster, image, or scene of four people/objects standing in a straight line next to each other, blue background is optional.
 
 ptint (v.) - to tint something in a particular way, comparable to "print"
 

@@ -209,6 +209,7 @@ arsy
 artilling taco
 ator
 attressenger
+auschen
 avachemicist
 away
 baceggeggcheburg
@@ -803,6 +804,7 @@ bee cultimour
 behes
 berse
 Bet's
+bidy a K. quarthrain
 bilkinalch'dis
 bireeparine
 ble fic
@@ -1630,6 +1632,7 @@ ewa Lipa | Spewa Lipa
 ewnce | askewnce
 ewska | Skewska
 exicon | xicon
+expatrian | ex-expatriangus burg
 f laughte | daughte
 f on | fo
 f tens of nones | tens of ones
@@ -1866,6 +1869,7 @@ mous | eous
 mpault year | compault year
 mpkincorns-on-the-cord | ecord
 mployee | employee
+MSGENERATEDRATHEREASILY | MAKEAMERICAKILLEVERYONEAGAINMAKINGEVERYBODYREGRETINSCRIBINGCOPIUSACRONYMSGENERATEDRATHEREASILY AFTERTHINKINGABOUTGREATAMERICASIMPLICATIONSNATIONALLY
 mula yawn | formula yawn
 my decapote | ecapote
 my heart | f my hears
@@ -1899,6 +1903,7 @@ ninining taki | ing taki
 nipurpose-it-tions | se-it-tion
 nivened | enknivened
 nkspilk | inkspill
+nlighting taco | lifting taco
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
 ntalarm | antalarm
@@ -1979,6 +1984,7 @@ opedian rhythmia | opedia
 opoly | zeldopoly
 optoner | Nooptoner
 or a dead horse never | horse never
+or cheeni | cheeni
 or lives
 orahmbus | irambus
 ordabesquarehouse | squarehouse
@@ -2111,6 +2117,7 @@ rom freements | freement
 rom the dead horse | the dead
 rorg | forg
 rothe | brothe
+rpicktchupstarkitch | Starkitch
 rrible | torrible
 rschbease | rschbeased
 rschbeased | perschbeased
@@ -2346,4 +2353,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1692|your opulence", "pop the certaint", "aulespotion", ["pocket cetter", "of nones", "rkules", "rthright", "yfooted", "nipurpose-it-tions", "utodezooger", "arget"]] ---
+--- Seed: ["1693|psuedo-weezer", "auschen", "bidy a K. quarthrain", ["rpicktchupstarkitch", "or cheeni", "MSGENERATEDRATHEREASILY", "nlighting taco", "expatrian"]] ---

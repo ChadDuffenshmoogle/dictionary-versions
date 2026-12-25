@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1703 - December 25, 2026 05:07 PM CT
+UNICYCLIST DICTIONARY v1704 - December 25, 2026 05:08 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1046,6 +1046,8 @@ Cyrorg (p.n.) - Robo Rory
 Cyvril (p.n.) - virtual Cyril; Cyril in derpatronic form
 
 D. P'Doughba (p.n.) - a Mexican-Italian restaurant franchise, home of the BurritoZone
+
+d wordify/dt (v.) - creating a definition which is derivative of another definition
 
 dairiery (n.) - a commercial establishment that sells dairy products, such as Oberweis
 

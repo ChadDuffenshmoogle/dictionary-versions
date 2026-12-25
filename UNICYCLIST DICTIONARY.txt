@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1704 - December 25, 2026 05:09 PM CT
+UNICYCLIST DICTIONARY v1705 - December 25, 2026 05:13 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2157,6 +2157,8 @@ lilypoid (n.) - a stylized depiction of a lilypad, especially in two dimensions.
 lim (n.) - /lɪm/ 'etymologically correct' spelling of "limb." 
 
 limon (n.) - the flavor of lemon-lime. Coined by soda companies to save ink by printing five fewer characters.
+
+lindorb (n.) - basketball-sized chocolate ball
 
 linkedinfluencer (n.) - one who impacts workplace synergy by posting generic, wide-appeal posts on LinkedIn about work ethic, what most people miss, they one thing they don't tell you, etc.
 

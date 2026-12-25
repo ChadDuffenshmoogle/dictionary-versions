@@ -457,6 +457,7 @@ ld's in the bed
 lexicolantea
 lexicontraverbous
 lighter & Durr & Durr
+llinois Vermontagish
 lliteraterate
 loan of ones
 loan of which of tens
@@ -1101,6 +1102,7 @@ oemat billogle
 of hoiceg
 of morshilluntent mos
 Ohing aphebi
+Ohiniesm
 oied te
 okPT
 olayliverborsc
@@ -1322,6 +1324,7 @@ złotautent
 & Scell | n & Scell
 'd up | q-d up
 'Dough | D. Pough
+'s mous | mous
 't know way | ain't know way
 't look a dead horse | Don't look a dead horse in the mouth
 -chine | wachine
@@ -1812,6 +1815,7 @@ itic
 itortision | tortision
 itos | ito
 itudinal apprecessor | the final apprecessor
+ives | lives
 ivieve | Genievivieve
 izzle | mizzle
 J. C. D. P'Dough | C. D. Pough
@@ -2432,4 +2436,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1702|jump ender", "al Cylindrilism", "lppiand anesty", ["upersuperschbeased"]] ---
+--- Seed: ["1703|Emergency fix", "llinois Vermontagish", "Ohiniesm", ["'s mous", "ives"]] ---

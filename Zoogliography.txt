@@ -449,6 +449,7 @@ kaboosificated
 ke a pencil grainlight
 kermesquipedale
 key dead horse
+know way to candypumpki
 l Joe
 lage
 Lake Great Again
@@ -1044,6 +1045,7 @@ lary wensm
 lburrex ano thsme
 leSabotoza
 lexicescrounche no
+lifs/girds da Kena
 lin' urertheme
 linics
 linuenimer cirti
@@ -1447,6 +1449,7 @@ borge | worge
 bow dash | ainbow dash
 bplace | tombplace
 break a leg | don't break a leg
+break it | If it ain't fixed, don't break it
 breale | breal
 brentgue | Brent
 brogger | brogler
@@ -1576,6 +1579,7 @@ e 'thsma | the 'thsma
 e Alaskewnce | askewnce
 e certangle Conner
 e early angry bush | ry bush
+e final | final
 e horse never civcop | horse never
 e Qually penappapppen | penappapppen
 e Spweemster | Spweemster
@@ -1621,6 +1625,7 @@ eggcheeburgchevated | eggchesauseggchevated
 ego bundle | the Threego Threego bundle
 ehee | chee
 ehumouse | humous
+eigne | egne
 eine | egne
 eishun | Comp & Seishun
 el heno | golpear el heno
@@ -1849,6 +1854,7 @@ lanes | anes
 larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
+layer dip | layer
 le & Tee | Vigille & Tee
 le a dead horse | key dead horse
 lean Joe | Mean Joe
@@ -2137,6 +2143,7 @@ r cheeburber | cheeburber
 r guitarian | fruitarian
 r the La Borbrhombus | J. C. La Borbrhombus
 r wer | er wer
+r-dinner | reakfast-for-dinner
 ra effect | dra effect
 ra's shippi | shippi
 racultured servitudinal | culture
@@ -2152,6 +2159,7 @@ rcovergize | overgize
 rd cluzzle | cluzzle
 rdastinator | crastinator
 rdier | OneCardier
+rdify | Wordify
 re slung tacoyakish | tacoyaki
 reache | treache
 read | dead
@@ -2414,6 +2422,7 @@ wyatt | t know cawyatt
 x wachinoup | chinoup
 xical Joe
 xicon | Cyclexicon
+xpatronologist | derpatronologist
 xplose | explose
 y bush | ry bush
 y howdy hearsy | hearsy
@@ -2436,4 +2445,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1703|Emergency fix", "llinois Vermontagish", "Ohiniesm", ["'s mous", "ives"]] ---
+--- Seed: ["1704|d wordify/dt", "know way to candypumpki", "lifs/girds da Kena", ["rdify", "e final", "eigne", "layer dip", "xpatronologist", "break it", "r-dinner"]] ---

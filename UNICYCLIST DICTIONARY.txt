@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1705 - December 25, 2026 05:13 PM CT
+UNICYCLIST DICTIONARY v1706 - December 25, 2026 05:41 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -823,6 +823,8 @@ comparing apples to candypumpkincorn (n.) - an unbalanced comparison
 compault year (n.) - sault year with complex numbers, occurs every 67 onionoic cycles
 
 computer soup (n.) - any malfunctioning or broken electronic device
+
+conclivity (n.) - a tendency to avoid a particular thing or action
 
 concrastinator (n.) - one who does not put off work, but is responsible to an amateur degree
 

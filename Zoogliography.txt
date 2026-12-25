@@ -344,6 +344,7 @@ eley
 Elphaphiliptic
 Elphaphilopoiesis
 empossitude
+en worm
 enaissauseggchee
 enefit of gab
 enieviviever my decay
@@ -1167,6 +1168,7 @@ rmead hot
 rmod
 rof grish
 rotterima Greebrus
+rros
 rsety
 s Vigde
 S. Law
@@ -1769,6 +1771,7 @@ isure | sure
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itarian | fruitarian
+itch | kitch
 itic
 itortision | tortision
 itos | ito
@@ -1880,6 +1883,7 @@ mula yawn | formula yawn
 my decapote | ecapote
 my heart | f my hears
 mysterizer | masterize
+n beat America Again | Again
 n Borgort | forgort
 n Joe | an Joe
 n one | zone
@@ -2005,6 +2009,7 @@ ornes | cornes
 orrel | rrel
 orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
+osity mattression | y mattress
 osomatosomatiche | somatosomatic
 ostwards | utwards
 ota New Mexicon | exicon
@@ -2232,6 +2237,7 @@ tchewstunt quadrad | quadrad
 tdecessor | stdecessor
 teef | seef
 teerer | temperer
+tempered | temperer
 ter at Fredder
 the bridge | water over the bridge
 the dead | the dead horse in the room
@@ -2363,4 +2369,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1694|flarelessly", "ead a tooth, and baland", "nsing", ["noun", "eebun", "quesadillain", "orrel", "hhhhh", "ricon", "ette", "kaboompault years", "eadia"]] ---
+--- Seed: ["1695|wrapped from the same roll", "en worm", "rros", ["tempered", "n beat America Again", "osity mattression", "itch"]] ---

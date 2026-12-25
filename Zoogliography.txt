@@ -321,6 +321,7 @@ e bed
 e dead horse build
 e never criminal boss
 e pot callify
+ead a tooth, and baland
 eaking the rough
 early joe
 ears
@@ -1075,6 +1076,7 @@ nnecon fler
 noisce
 nomprect
 Noom
+nsing
 nt Patong ther
 nt: stag
 ntoventud
@@ -1551,6 +1553,7 @@ e's more | there's more than one way to bake a horse
 e-pers
 e-side | Pside
 eace | eice
+eadia | adia
 eakeep a leg | keep a leg
 ealth detriment | health detriments
 easonablesquirk | squirk
@@ -1573,6 +1576,7 @@ edient | ingredient
 edIndecorous | Indecorous
 edinfluence | linkedinfluencer
 edy hears | f my hears
+eebun | heebun
 eehee | ehee
 eese | feese
 ef and balances | chex and balances
@@ -1624,6 +1628,7 @@ essis | any press is bad press
 essuous | distressuous
 etime | zonetime
 etriment | detrimental
+ette | cette
 etter | enter
 euter | deuter
 evorg Botlina | Trevorg Botlina
@@ -1698,6 +1703,7 @@ herica Again | Again
 hern Illinoying | illinoying
 hesauseggchebisc | sauseggchebisc
 hesis | esthesis
+hhhhh | fdakjhfjdkashfkjdahfjkahfjakhfkjadhfjkafhjkdahfjkahfkjdhfkjdhfjkdfhkjdhfjdkhfkjdhsajfkahjkfdhajkfhdjakhfjdkahfjdkahfjkdfhjkahjkhjkhjkhjkhjhjkhkjhjkhjkhjkhjkhjkhkjhjkhkjhjkhjkhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
 hing | aing
 hingle | chchingles
 hingo | methingo
@@ -1777,6 +1783,7 @@ k in | king
 k, or live | rink, or liver
 kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
+kaboompault years | kaboompault year
 Kalbitates | DeKalbitated
 kaspoocy spooge n' smoo | spoocy
 kaspoot | spoot
@@ -1905,6 +1912,7 @@ nkspilk | inkspill
 nlighting taco | lifting taco
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
+noun | nbun
 ntalarm | antalarm
 ntasesquess | sesque
 ntershoob | intershoob
@@ -1994,6 +2002,7 @@ orick | rick
 oring | ering
 ormula yawn | formula yawn
 ornes | cornes
+orrel | rrel
 orta-Pianto | Porta-Pianto
 orthdoors | forthdoors
 osomatosomatiche | somatosomatic
@@ -2058,6 +2067,7 @@ qchikchecrois | bacturqchikchecrois
 quarius | Engiquarius
 quarter | quarter & quarter
 quarter & quaresquarter | s Quarter
+quesadillain | quesadillo
 quesch | squesch
 queusilla | queusillanimous
 quill a funeral | I will a funeral
@@ -2096,6 +2106,7 @@ rexologist | aeologist
 rgborg | orgborg
 rible | ible
 ribus Quotin' time | It's Quotin' time
+ricon | icon
 riery | dairiery
 ring | aing
 rior | erior
@@ -2352,4 +2363,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1693|psuedo-weezer", "auschen", "bidy a K. quarthrain", ["rpicktchupstarkitch", "or cheeni", "MSGENERATEDRATHEREASILY", "nlighting taco", "expatrian"]] ---
+--- Seed: ["1694|flarelessly", "ead a tooth, and baland", "nsing", ["noun", "eebun", "quesadillain", "orrel", "hhhhh", "ricon", "ette", "kaboompault years", "eadia"]] ---

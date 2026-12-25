@@ -524,6 +524,7 @@ nterstand
 ntucky Illing bangs
 nvistatial L
 o whom of which manoem
+obarodote
 of tennis elbow
 of which marks
 ogus
@@ -950,6 +951,7 @@ gchouy
 Gente
 Geoupheen a yousuen
 Geped
+gerepogothe isienst
 gerinkrse
 gertneussage
 git Amenoism
@@ -1825,6 +1827,7 @@ l cunnelism | cunnelism
 labama Northy
 land Rhode Islands | Island
 lanea | Mulanea
+lanes | anes
 larm | flarm
 laudecapote | ecapote
 layer | sixty-seven-layer dip
@@ -2226,6 +2229,7 @@ small | desmall
 smarmaquin | smarmaquinimania
 sobrescalient | sobrescalientes
 socrong | socrongles
+somatican lead horse | matic
 sound | sound-sounding
 sounds | sound-sounding
 South | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
@@ -2285,6 +2289,7 @@ the-cord | ecord
 theory | die on theory
 thesian rhythmia | opedian rhythmia
 thiever cake | thiever
+THINMAGAGA | MAGAGA
 thlon | claudecathlon
 Threego Threego and bal | Threego
 thrishting | inchrishting
@@ -2408,4 +2413,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1697|immunition", "ntasesquivalist", "Graoklin eal", ["poochinoup", "the pound Montalarmsday", "which marks", "the pring", "Demonopoly", "ode Island", "bolt", "pen out onestic", "ot hock", "ortem", "a twig", "r cheeburber", "brentgue"]] ---
+--- Seed: ["1698|Krismaslock", "obarodote", "gerepogothe isienst", ["somatican lead horse", "lanes", "THINMAGAGA"]] ---

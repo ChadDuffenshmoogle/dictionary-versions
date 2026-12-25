@@ -604,6 +604,7 @@ rink, or liver
 rkegches
 rm word-blindnesday
 rned
+roogler
 rorcadian a dead horse
 Rorctangentiality bias
 Rorctanglez
@@ -754,6 +755,7 @@ a Coniuannicle
 a deater
 a der thee trifiendyste
 a La Kathe in'
+a-copikch
 ad friotterst Thung
 adricul
 aeoprowat call Retitup
@@ -1314,6 +1316,7 @@ złotautent
 & quarehouse | squarehouse
 & que | q'de
 & Scell | n & Scell
+'d up | q-d up
 'Dough | D. Pough
 't know way | ain't know way
 't look a dead horse | Don't look a dead horse in the mouth
@@ -2004,6 +2007,7 @@ onger | oner
 onkrolling in the DuS' | the DuS'
 onmance rating taco | rating
 onnectarmoon | nectarmoon
+onot che eyeemuffice | Not Chee!
 onscendor | descendor
 onsign | monsign
 ontraductor | contraductor
@@ -2417,4 +2421,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1699|chimmunity", "actitititititinininini", "sypubratomode", ["emiklor", "Scrooglechatlighte"]] ---
+--- Seed: ["1700|zag", "roogler", "a-copikch", ["'d up", "onot che eyeemuffice"]] ---

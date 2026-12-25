@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1696 - December 25, 2026 03:49 PM CT
+UNICYCLIST DICTIONARY v1697 - December 25, 2026 04:26 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1923,6 +1923,8 @@ Examples: Gilk, Mountain Dilk, Dr. Pilk, Capri Silk, Orange Jilk
 illinoying (adj.) - A joking blend of Illinois and annoying, used to describe anything irritating in a very Illinois‑specific way.
 
 imbieber (n.) - one who listens to a lot of Justin Bieber music
+
+immunition (n.) - vitamin C and similar vitamins/minerals
 
 impartiality bias (n.) - the tendency to have both primacy bias AND recency bias when choosing between two things, thus unfavorably preferring both equally
 

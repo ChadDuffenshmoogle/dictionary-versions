@@ -191,6 +191,7 @@ ain of a kaboomph on it
 ain of the kettle a gun
 ain't care mouth
 air pansophft
+al Cylindrilism
 ambientes
 ambillionary
 America America Make es
@@ -1053,6 +1054,7 @@ logethe ey
 logreh-wrowderslesity
 losegina
 Lounulvet
+lppiand anesty
 lturgbeadebacertake
 MAGABOUTGREAMAO
 Maite
@@ -2367,6 +2369,7 @@ Unlunchine | lunchin'
 unt of a kaboombafy | Boomba
 uorrel | quorrel
 uotin' time | It's Quotin' time
+upersuperschbeased | perschbeased
 upiary | taupiary
 urger | surger
 urgery | urger
@@ -2429,4 +2432,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1701|Las Agna", "tappilindness", "brimmatemade", ["pocket", "ggery", "he dead", "ngle Coneball", "emism", "eses"]] ---
+--- Seed: ["1702|jump ender", "al Cylindrilism", "lppiand anesty", ["upersuperschbeased"]] ---

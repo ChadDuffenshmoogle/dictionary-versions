@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1700 - December 25, 2026 04:35 PM CT
+UNICYCLIST DICTIONARY v1701 - December 25, 2026 04:44 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2119,6 +2119,8 @@ ladde (v.) - to provide climbing assistance
 Lake Inferior (p.n.) - alternate name for Mille Lacs Lake
 
 laptoff (n.) - a laptop when you don't know where it is
+
+Las Agna (p.n.) - a city populated entirely by zag lovers
 
 lasagnary (n.) - the craft of making lasagna
 

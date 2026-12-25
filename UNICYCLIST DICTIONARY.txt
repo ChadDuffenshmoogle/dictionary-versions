@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1697 - December 25, 2026 04:26 PM CT
+UNICYCLIST DICTIONARY v1698 - December 25, 2026 04:27 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2101,6 +2101,8 @@ krill issue (expr.) - used to poke fun at a seafood allergy
 ---------------------------------------------
 
 krillswitch (n.) - a lever or button that can be activated to drop oodles of shrimp into a room in case of emergency.
+
+Krismaslock (n.) - Holiday oriented software written in Julia
 
 krog (v.) - to vend food and other goods
 

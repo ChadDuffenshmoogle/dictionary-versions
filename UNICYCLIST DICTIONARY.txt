@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1702 - December 25, 2026 04:58 PM CT
+UNICYCLIST DICTIONARY v1703 - December 25, 2026 05:07 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1315,6 +1315,8 @@ Etymology: from the English expression "too big for one's britches."
 
 embritched (adj.) - carelessly ambitious, ambitious beyond one's means
 ---------------------------------------------
+
+Emergency fix (n.) - car feature that instantly disengages all brakes and floors the accelerator. Commonly used in combination with the jump ender, flooding the engine.
 
 empossin (v.) - /empɔ3ɪn/ to fill with fish
 

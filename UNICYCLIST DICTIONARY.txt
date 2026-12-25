@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1704 - December 25, 2026 05:08 PM CT
+UNICYCLIST DICTIONARY v1704 - December 25, 2026 05:09 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3957,7 +3957,7 @@ word-blindness (n.) - the occasional inability of the dictionary bot to parse a 
 
 wordery (n.) - excessive verboity
 
-Wordify (n.) - to make up a word Attestation: my family, ~2016
+Wordify (v.) - to make up a word Attestation: my family, ~2016
 
 wordmonger (n.) - (derogatory) a person who coins new dictionary words for purely self-serving or artificial reasons
 

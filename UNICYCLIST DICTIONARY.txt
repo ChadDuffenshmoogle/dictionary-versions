@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1693 - December 23, 2026 02:56 PM CT
+UNICYCLIST DICTIONARY v1694 - December 24, 2026 09:53 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1447,6 +1447,8 @@ five-eyes (expr.) - an insult of someone with camera glasses
 flabbergoosted (adj.) - when a goose realizes a sudden earth-shattering truth
 
 flabkre (v.) - to engage in an ambiguous cooking process. Food cooked in such a way can be said to be 'flabkred'
+
+flarelessly (adv.) - a chopped manner, in a manner conveying absolutely no rizz
 
 ---------------------------------------------
 flarm (n.) - a squadron of farm equipment and/or farm animals.

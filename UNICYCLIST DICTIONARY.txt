@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1698 - December 25, 2026 04:27 PM CT
+UNICYCLIST DICTIONARY v1699 - December 25, 2026 04:31 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -709,6 +709,8 @@ Etymology: from a regional dialectal variation of "chicken burger", from chicken
 
 chimkin buoygee (n.) - A chicken sandwich, esp. of the variety served at Newhall Dining
 --------------------------------------------- 
+
+chimmunity (n.) - state of not having a chimney in the home, forcing Santa to either enter through an unlocked door or window or to practice breaking and delivering
 
 chinoup (n.) - chicken noodle soup
 

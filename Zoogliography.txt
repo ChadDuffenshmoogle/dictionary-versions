@@ -518,6 +518,7 @@ nkrs
 nlight Spending
 Norahmbus Quarto
 nostumous
+ntasesquivalist
 ntaverage bush
 nterstand
 ntucky Illing bangs
@@ -956,6 +957,7 @@ glanoncerka deeggch
 glingo whorke
 gomerierighbords
 gragiquong cy
+Graoklin eal
 gree
 gretrad
 grid-suares
@@ -1323,6 +1325,7 @@ a day | away
 a Indian Joe | an Joe
 a pencil in | encil in
 a space | kaboompa space
+a twig | go out on a twig
 a'DenuckleSandwich | McKnuckleSandwich
 a-cheeburg | cheeburg
 A.M.F | B.A.M.F
@@ -1423,6 +1426,7 @@ bertian | Gilbertian
 blaskeawnce | askeawnce
 body Explosenge | explose
 Boing | Boingby
+bolt | B.O.T
 bomba | Boomba
 boomparine | oompa
 borge | worge
@@ -1430,6 +1434,7 @@ bow dash | ainbow dash
 bplace | tombplace
 break a leg | don't break a leg
 breale | breal
+brentgue | Brent
 brogger | brogler
 brother | brothe
 brunch'din | bunch'din
@@ -1526,6 +1531,7 @@ dead horses | ad horses
 debrorg | Icebrorg
 decalexapress cake | decalexapression
 del major | duel major
+Demonopoly | opoly
 derpatronomy | derpatronic
 despepperer | despepperizer
 detriments | detrimental
@@ -1952,6 +1958,7 @@ obiography | biographe
 obs dozen | two robs dozen
 ocessor | word processor
 ocycle | Cycle
+ode Island | Island
 of a kettle Joe | he kettle Joe
 of averbous | erbous
 of nones | f tens of nones
@@ -2026,10 +2033,12 @@ ormula yawn | formula yawn
 ornes | cornes
 orrel | rrel
 orta-Pianto | Porta-Pianto
+ortem | mortem
 orthdoors | forthdoors
 osity mattression | y mattress
 osomatosomatiche | somatosomatic
 ostwards | utwards
+ot hock | crot hocket
 ota New Mexicon | exicon
 otissert | rotisser
 otten World | en World
@@ -2058,6 +2067,7 @@ pcivcop | undercop civcop
 pe cat out on thesis | hesis
 peace | wreak peace
 peety | Jeepeety
+pen out onestic | nappapen out onestic
 penappapppen | penpinappapppen
 pensatio | pensio
 Perpoundem fordle
@@ -2075,6 +2085,7 @@ pocket cetter | et cetter
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
+poochinoup | chinoup
 poocy spoompah | oompa
 Pop Demon Hunte | Cake-Pop Demon Hunters
 pose | lose
@@ -2098,6 +2109,7 @@ quine | aquine
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
 r & quarter | quarter
+r cheeburber | cheeburber
 r guitarian | fruitarian
 r the La Borbrhombus | J. C. La Borbrhombus
 r wer | er wer
@@ -2265,6 +2277,8 @@ the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
 the final | final
+the pound Montalarmsday | d Montalarm
+the pring | the print
 the room | the dead horse in the room
 the stack | the stack on a twinkie
 the-cord | ecord
@@ -2360,6 +2374,7 @@ weathern Illing | weath
 well | twell
 wen Botlina Coneball | neball
 which manoeuvre! | in of which manoeuvre!
+which marks | of which marks
 wing apple jeopardy | pardy
 wirdplay | bwirdplay
 with one | to kill two birds with one dead horse
@@ -2393,4 +2408,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1696|butlery", "pium", "rl int-fork", ["y-opoly", "ecroing", "niency", "rots", "Aspweem Sheckles", "hough", "hlaponta", "rmaring", "mkucher", "ecapitations", "ybril", "achine", "rpourt", "Cylindrical Joe", "appraise", "rthe", "dead horses", "elevenievivieve", "miniGrokPT", "caseism", "logover employee", "iont"]] ---
+--- Seed: ["1697|immunition", "ntasesquivalist", "Graoklin eal", ["poochinoup", "the pound Montalarmsday", "which marks", "the pring", "Demonopoly", "ode Island", "bolt", "pen out onestic", "ot hock", "ortem", "a twig", "r cheeburber", "brentgue"]] ---

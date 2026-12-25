@@ -561,6 +561,7 @@ pict
 pistancers
 pistands
 pitatizationary
+pium
 pmential renroc
 pogocycling
 pogocyclopedia
@@ -1164,6 +1165,7 @@ rgolf
 ricar
 rie-sify
 rievamble
+rl int-fork
 rmead hot
 rmod
 rof grish
@@ -1326,6 +1328,7 @@ a-cheeburg | cheeburg
 A.M.F | B.A.M.F
 able | arle
 aboompa | kaboompa
+achine | -chine
 acity | elevenacity
 acontue | racontue
 acquelinquorrel | quorrel
@@ -1375,6 +1378,7 @@ annequin | anniquin
 anolineus | anoline
 antum | wuantum
 anuflect | manuflect
+appraise | g appraiser
 aptoff | laptoff
 aquavacheggle | aquavache
 ard knife | anti beard knife
@@ -1388,6 +1392,7 @@ aseine | caseine
 ashingle | hingle
 ASIMPLICATIONALLY | MERICASIMPLICATIONALLY
 asis | Sis
+Aspweem Sheckles | Spweem Sheckles
 Aspweemy | Spweemy
 asseroke | casseroke
 at around | beat around the dead horse bush
@@ -1441,6 +1446,7 @@ callify | wallify
 Can't know way | ain't know way
 carpe | carper
 case cake | pillowcase cake
+caseism | lowercaseism
 cawyatt | wyatt
 cDonalism | t around McDonalism
 cebogus | placebogus
@@ -1496,6 +1502,7 @@ cunicycle | cunicule
 cunnelism | nnelism
 Cyborg | cyberg
 Cycle | subcycle
+Cylindrical Joe | cal Joe
 cyndrica | cyndrica Again
 Cyril | Cybril
 d chee | chee
@@ -1515,6 +1522,7 @@ dard knife | ard knife
 Dasher | dwasher
 dast | dasty
 dead horse bush | beat around the dead horse bush
+dead horses | ad horses
 debrorg | Icebrorg
 decalexapress cake | decalexapression
 del major | duel major
@@ -1563,12 +1571,14 @@ eat Americal | Great Americal
 eball | Rorctangle Coneball
 eband | mebander
 ecapitates | ecapitated
+ecapitations | ecapitates
 ecessor | ocessor
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 echerplyrizzler | izzle
 eckleSandwich | dwich
 ecorous | Indecorous
+ecroing | useggchecroingby
 ecrois | crois
 ecrois'wich | crois
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
@@ -1594,6 +1604,7 @@ ehumouse | humous
 eine | egne
 eishun | Comp & Seishun
 el heno | golpear el heno
+elevenievivieve | ivieve
 Elpharice | alpharice
 elpp | yelpp
 emonopoly-opoly | Monopoly-opoly
@@ -1709,12 +1720,14 @@ hhhhh | fdakjhfjdkashfkjdahfjkahfjakhfkjadhfjkafhjkdahfjkahfkjdhfkjdhfjkdfhkjdhf
 hing | aing
 hingle | chchingles
 hingo | methingo
+hlaponta | pershlapontaverbous
 hmetic Meanhook | Meanhook
 hode Island teef | and teef
 hoo-out | shoo-out
 hoodel | choodel
 hoot | hoott
 horse never | a watched dead horse never lives
+hough | 'Dough
 hreego bunder cake | er cake
 hrim | hris
 hris | tris
@@ -1754,6 +1767,7 @@ ingles | angles
 innabeatle | beatle
 inoup | chinoup
 iogyundwasposeyeeptunde | spose
+iont | ions
 ious | eous
 ip'n'dip | prescrip'n'dip
 irambus | enirambus
@@ -1833,6 +1847,7 @@ llioneric | ioner
 lmaxxing | axxing
 lnion | swellnions
 lobberstoner | clobberstone
+logover employee | employee
 lomobile | allomobile
 longworm | longwormism
 loose | waterloose
@@ -1869,7 +1884,9 @@ mcrois | carnamcrois
 Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
+miniGrokPT | iGrokPT
 minimania-center | ia-center
+mkucher | ucher
 mming taco | swimming taco
 Monopolyjamorous | polyjamorous
 morous | polyjamorous
@@ -1906,6 +1923,7 @@ ngelo | Yalangelo
 ngerswärme | hungerswärme
 ngradveringequetry | ering
 ngulario | Mozartriangulario
+niency | conveniency
 nillain | dillain
 ning artile | artile
 ning of tens of tens | tens of tens of tens
@@ -2123,6 +2141,7 @@ riving | driving taco
 rkules | Turkules
 rkwee | urkwee
 rlize | marlize
+rmaring | supermaringitos
 rnamcroissances | mcrois
 rocessor | ocessor
 rogger | brogger
@@ -2132,7 +2151,9 @@ rom freements | freement
 rom the dead horse | the dead
 rorg | forg
 rothe | brothe
+rots | crots
 rpicktchupstarkitch | Starkitch
+rpourt | hyperpourtnoilale
 rrible | torrible
 rschbease | rschbeased
 rschbeased | perschbeased
@@ -2142,6 +2163,7 @@ rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtchânteau | portchânteau
 rth Dakotaki | ma North Dakotaki
+rthe | erthe
 rthright | berthright
 rtile | artile
 rudence | jurimprudence
@@ -2353,8 +2375,10 @@ xplose | explose
 y bush | ry bush
 y howdy hearsy | hearsy
 y mattress | Northern Illinois University mattress cake
+y-opoly | dopoly
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
+ybril | Cybril
 yfooted | pussyfooted
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
@@ -2369,4 +2393,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1695|wrapped from the same roll", "en worm", "rros", ["tempered", "n beat America Again", "osity mattression", "itch"]] ---
+--- Seed: ["1696|butlery", "pium", "rl int-fork", ["y-opoly", "ecroing", "niency", "rots", "Aspweem Sheckles", "hough", "hlaponta", "rmaring", "mkucher", "ecapitations", "ybril", "achine", "rpourt", "Cylindrical Joe", "appraise", "rthe", "dead horses", "elevenievivieve", "miniGrokPT", "caseism", "logover employee", "iont"]] ---

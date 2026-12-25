@@ -670,6 +670,7 @@ t yearsomethings
 taco
 take a horse is in of t
 Talbotter'zza
+tappilindness
 tarade
 taraditu!
 tard
@@ -824,6 +825,7 @@ brehortzeemic
 Brendrid
 Brent
 brict
+brimmatemade
 buck-ont
 Burg
 C.cromeniming Trize
@@ -1621,6 +1623,7 @@ elevenievivieve | ivieve
 Elpharice | alpharice
 elpp | yelpp
 emiklor | kemiklor
+emism | mism
 emonopoly-opoly | Monopoly-opoly
 employee | undercover employee
 emportchântea | portchânteau
@@ -1649,6 +1652,7 @@ erkey | aerkey
 ertangeroo | angeroo
 erthe | werthe
 es ce | eice
+eses | eyes
 esn't brealism | breal
 esog | desog
 essis | any press is bad press
@@ -1691,6 +1695,7 @@ geese" | feese
 ggchee | eggchee'e
 ggchemuff | eggchemuff
 ggchesaus | croiseggchesaus
+ggery | debroggery
 gglegum | bugglegum
 ght from the chase | the chase
 giant | wagiant
@@ -1710,6 +1715,7 @@ h on | xon
 h yaccish | yakish yaccish
 hanize | diaphotothanize
 hardcore | hardcore Frisbee
+he dead | the dead
 he DuS' | the DuS'
 he Forgort | forgort
 he kettle Joe | pot calling the kettle Joe
@@ -1936,6 +1942,7 @@ New Mexicontuer
 nforch | forch
 ngelo | Yalangelo
 ngerswärme | hungerswärme
+ngle Coneball | aisingle Coneball
 ngradveringequetry | ering
 ngulario | Mozartriangulario
 niency | conveniency
@@ -2091,6 +2098,7 @@ pistandary alcolade | alcolade
 pizzlerow | izzle
 ployee | loyee
 pmeanik | supmeanik
+pocket | pocket choc
 pocket cetter | et cetter
 pong | ong
 ponymous | pershlaponymous
@@ -2421,4 +2429,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1700|zag", "roogler", "a-copikch", ["'d up", "onot che eyeemuffice"]] ---
+--- Seed: ["1701|Las Agna", "tappilindness", "brimmatemade", ["pocket", "ggery", "he dead", "ngle Coneball", "emism", "eses"]] ---

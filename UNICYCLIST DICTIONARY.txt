@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1694 - December 24, 2026 09:54 PM CT
+UNICYCLIST DICTIONARY v1695 - December 24, 2026 11:04 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3948,6 +3948,8 @@ wordmonger (n.) - (derogatory) a person who coins new dictionary words for purel
 worge (n.) - /wrd3/ a small, awkward movement
 
 Worple (p.n.) - a Pokémon
+
+wrapped from the same roll (expr.) - Christmas version of "cut from the same cloth"
 
 wreak peace (expr.) - to chaotically bring about placidity and glad tidings 🙂
 

@@ -507,6 +507,7 @@ na Louisian rythmia
 napervice
 naperview
 nbun
+nce pizzal
 ncriminal boss
 ncrustaint
 nd teeth
@@ -768,6 +769,7 @@ a deater
 a der thee trifiendyste
 a La Kathe in'
 a-copikch
+accublugglex an
 ad friotterst Thung
 adricul
 aeoprowat call Retitup
@@ -1688,6 +1690,7 @@ erkey | aerkey
 ertangeroo | angeroo
 erthe | werthe
 es ce | eice
+esaurus-mongeroo | onger
 eses | eyes
 esn't brealism | breal
 esog | desog
@@ -1704,6 +1707,7 @@ ewnce | askewnce
 ewska | Skewska
 exicon | xicon
 expatrian | ex-expatriangus burg
+explosion | lexplosion
 f laughte | daughte
 f on | fo
 f tens of nones | tens of ones
@@ -1748,6 +1752,7 @@ goriously hoosted | copiously hoosted
 Great arounding | at around
 GrokPT | iGrokPT
 grorkirkenuine | grork
+grosven wordmonger | wordmonger
 guation | ambiguation page
 gunckly | chunckly
 h on | xon
@@ -1882,6 +1887,7 @@ kleSandwich | eckleSandwich
 kota Kentured chee | d chee
 kota New Jersey Florida | Dakota New Jersey Flori
 l cunnelism | cunnelism
+l ma! | LMAO
 labama Northy
 land Rhode Islands | Island
 lanea | Mulanea
@@ -2341,6 +2347,7 @@ stein | to be Frankenstein
 stic | stice
 stinator | crastinator
 stradamus | Postradamus
+strigram | equestrigram
 string | string chee
 stumous | perschlostumous
 stund | stchewstund
@@ -2458,6 +2465,7 @@ utter | atter
 utter ther | erthe
 ve twixt | netive twixt
 venie | conveniency
+venor | grosvenor
 ver cake | er cake
 ver criminal | e never criminal boss
 Vers
@@ -2506,4 +2514,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1711|unissential", "erspicion", "hillinestan", ["bordovergize", "ling", "ogocycle", "-in-teef", "obe cheeburg", "n'dip", "courtnoilale", "taverage bush", "g Bots", "sease", "megot"]] ---
+--- Seed: ["1712|hexessential", "nce pizzal", "accublugglex an", ["esaurus-mongeroo", "explosion", "grosven wordmonger", "strigram", "venor", "l ma!"]] ---

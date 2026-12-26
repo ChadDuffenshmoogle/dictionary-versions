@@ -171,7 +171,7 @@ Etymology: front-form of front-form word
 
 anti-ironing board (n.) - another word for an oven mitt
 
-Antijoeotics (n.) - Injected medication administered quickly to treat the sudden onset of Joe
+antijoeotics (n.) - Injected medication administered quickly to treat the sudden onset of Joe
 
 antitode (n.) - a substance that counteracts the effects of health supplements
 
@@ -750,7 +750,7 @@ Christmas Beve (p.n.) - the day before Christmas Eve
 
 Chrizardo (p.n.) - a masculine given name
 
-Chronologish (a.) - arranged losely in order of occurance in time, with some known or unknown exceptions
+chronologish (a.) - arranged losely in order of occurance in time, with some known or unknown exceptions
 
 chump seed (n.) - a miniscule amount of birdseed
 
@@ -764,7 +764,7 @@ C.I.A (n.) - Cabbage, Ice, and Avocado sandwich
 
 cinnamunch-wrap supreme (n.) - you can probably guess what this is. It's a crunch wrap supreme where it is not coated in cinnamon, but filled with cinnamon, as the main ingredient. There is more cinnamon than tortilla. 
 
-Circusized (v.) - To be completely absorbed in or transformed by the world of The Amazing Digital Circus.
+circusized (v.) - To be completely absorbed in or transformed by the world of The Amazing Digital Circus.
 
 Clabble (p.n.) - Unicyclist Dictionary Scrabble
 
@@ -1234,7 +1234,7 @@ dwash (v.) - to wash dishes
 
 dwasher (n.) - someone who washes dishes
 
-Dye n Dasher (n.) - Someone who dyed their hair, left residue behind, and escaped.
+dye n dasher (n.) - Someone who dyed their hair, left residue behind, and escaped.
 
 dying of laughter at a funeral (expr.) - making light of a serious situation obliviously, foolishly, or carelessly
 
@@ -1320,7 +1320,7 @@ Etymology: from the English expression "too big for one's britches."
 embritched (adj.) - carelessly ambitious, ambitious beyond one's means
 ---------------------------------------------
 
-Emergency fix (n.) - car feature that instantly disengages all brakes and floors the accelerator. Commonly used in combination with the jump ender, flooding the engine.
+emergency fix (n.) - car feature that instantly disengages all brakes and floors the accelerator. Commonly used in combination with the jump ender, flooding the engine.
 
 empossin (v.) - /empɔ3ɪn/ to fill with fish
 
@@ -1551,7 +1551,7 @@ frobbers (n.) - frozen broccolis
 
 frobbles (n.) - frozen blueberries
 
-Frodge (n.) - Fridge for frogs
+frodge (n.) - Fridge for frogs
 
 frofs (n.) - frozen fruits
 
@@ -1716,7 +1716,7 @@ gooz (n.) - a word with a definition. Ex: *I de-zooged this zoog, and now it's a
 
 gooze (n.) - short for goose ooze, refers to any ooey substance produced by waterfowl. This word is commonly confused with the word gooz
 
-gorf (p.n.) - Link's goofy nickname for Ganondorf
+Gorf (p.n.) - Link's goofy nickname for Ganondorf
 
 grandcycle (n.) - one of your subcycles' subcycles, or your supercycles supercycle
 
@@ -2445,7 +2445,7 @@ netire (adv.) - involving the entire internet or world wide web
 
 neur (part.) - no
 
-Neurojoegenetive disease (n.) - a neurological disorder in which one's brain ceases proper functional patterns due to Joefection from saliva hitting the patients eye in an argument with a Bayesian Joe.
+neurojoegenetive disease (n.) - a neurological disorder in which one's brain ceases proper functional patterns due to Joefection from saliva hitting the patients eye in an argument with a Bayesian Joe.
 
 ---------------------------------------------
 New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast (p.n.) - a buttered white-bread toast based on the classic NDKYILVTMIWIDEWASDPAMAMDRIMTINMOWVVANJFLORIDAZARCANE toast, made by the NYTXMSNCCTTNNMMNNHHIIAAKKSSCLAOHGANVUTWYCOOKMEAL Bakery. (It's like, really good.) Available in the frozen food section.
@@ -2499,7 +2499,7 @@ Etymology: From Greek ᾠδεῖονίκιο (odeionoikio), from ᾠδεῖον 
 odenocomize (v.) - to sell the rights for a play to a school temporarily, so that they can perform it.
 ---------------------------------------------
 
-Oh geese (expr.) - like oh geese but NIU version
+oh geese (expr.) - like oh geese but NIU version
 
 ---------------------------------------------
 olimario (n.) - 1. a hybrid depiction of Mario Mario and Captain Olimar
@@ -2786,7 +2786,7 @@ prodote (n.) - a substance that worsens the effects of a poison. Oops!
 
 prognostidigitation (n.) - a magic trick that involves predicting the future
 
-Projoeotics (n.) - Injected medication administered to promote the onset of Joe. Banned in 27 countries. Legally mandated in 3.
+projoeotics (n.) - Injected medication administered to promote the onset of Joe. Banned in 27 countries. Legally mandated in 3.
 
 prolificate (v.) - to write in great quantity or with great speed
 
@@ -3048,7 +3048,7 @@ Etymology: from saxicolous
 
 Scaracus gilbertia (p.n.) - the scientific name of the Gilbertian beetle, an indestructible species of eldritch beetle native to Gilbert Hall
 
-Schlorg (n.) - a word created while sleep deprived
+schlorg (n.) - a word created while sleep deprived
 
 Schpood (p.n.) - a steaming service where the catalog of every movie ever made is all in one video file. Try scrubbing the timeline to rewind a few seconds!
 
@@ -3360,7 +3360,7 @@ spoocy spooge n' smoo spoot's a kaboompa. / unlike a goosh kaspoomph on hoosted 
 
 spooge (n.) - a bean slurry; the residue from canned beans 
 
-Spoonmancer (n.) - a wizard with arcane mastery over spoons
+spoonmancer (n.) - a wizard with arcane mastery over spoons
 
 spoot (v.) - to spit with a vocalized "too" sound
 
@@ -3435,13 +3435,13 @@ stice (adv.) - seven times
 
 stick-bouncing (n.) - a movement technique involving throwing a stick, then jumping off of it. This is useful for crossing large gaps or gaining extra height.
 
-Sticky Wicket (n.) - another name for the sport Cricket
+sticky wicket (n.) - another name for the sport Cricket
 
 stouffe (v.) - to store food in a freezer
 
 straight from the dead horse's mouth (n.) - information directly from an unreliable source
 
-Straver (n.) - word invented for the sole purpose of saving a streak
+straver (n.) - word invented for the sole purpose of saving a streak
 
 streakeeper (n.) - a person who keeps a streak alive
 
@@ -3519,7 +3519,7 @@ sven worde! (inter.) - used as an exclamation for when something is really bad
 
 sven wordle! (inter.) - used as an exclamation for when a Wordle is exceptionally challenging
 
-Swamblwing (v.) - the action of randomly subscribing Spweeming services
+swamblwing (v.) - the action of randomly subscribing Spweeming services
 
 sweating artillery shells (expr.) - perspiring very profusely, practically swimming in it, like bro drink some gatorlyte
 
@@ -3965,7 +3965,7 @@ word-blindness (n.) - the occasional inability of the dictionary bot to parse a 
 
 wordery (n.) - excessive verboity
 
-Wordify (v.) - to make up a word Attestation: my family, ~2016
+wordify (v.) - to make up a word Attestation: my family, ~2016
 
 wordmonger (n.) - (derogatory) a person who coins new dictionary words for purely self-serving or artificial reasons
 
@@ -4038,7 +4038,7 @@ yope (n.) - Yoplait yogurt
 
 you can lead a dead horse to water, but you can't make it drink, or live (expr.) - you can make something easier for someone, but they may decide not to do it (or it's impossible)
 
-Youns (pron.) - Y'all/you and yours. Ex. "Love youns." "Let me take care of youns." My Great Aunts vernacular for multiple family members.
+youns (pron.) - Y'all/you and yours. Ex. "Love youns." "Let me take care of youns." My Great Aunts vernacular for multiple family members.
 
 your opulence (n.) - formal title for a rich person (often self-bestowed)
 

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1706 - December 25, 2026 05:41 PM CT
+UNICYCLIST DICTIONARY v1707 - December 25, 2026 08:04 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1480,6 +1480,8 @@ flounce (n.) - fluid ounce
 Flour Patch Kids (p.n.) - candy brand that uses seasoned bread crumbs instead of sour crystals. Umami, sweet, gone!
 
 flumpinet (n.) - flute top, trumpet middle, clarinet bottom
+
+fluous (adj.) - sufficient; necessary
 
 flying taco (n.) - a walking chicken taco
 

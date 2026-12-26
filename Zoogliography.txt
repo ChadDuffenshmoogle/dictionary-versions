@@ -754,6 +754,7 @@ ymaffle & Tring
 you can from the light
 you can't bread
 your angry bus
+ythm
 zation Joe
 zoogemiclor/kemiklor
 
@@ -1035,6 +1036,7 @@ Ins mand knourg
 ioner
 ionicy
 irgilight
+iticalaforke
 jda burse'e
 junever-doombiogeri tof
 kahft
@@ -1418,6 +1420,7 @@ are of the bridged | the bridge
 arget | Walmeijarget
 arignak | garignak
 arly joe | early joe
+arodote | prodote
 aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
 aseine | caseine
@@ -2047,6 +2050,7 @@ ommander | JCmander
 omparine | boomparine
 on a twinkie
 on Hunte | Pop Demon Hunte
+on-the-cord | the-cord
 onaire | Portillionaire
 onary | addictionary
 oncrastinator | concrastinator
@@ -2489,4 +2493,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1709|investment joke", "didn't caféte", "icainiere-perm", ["rsday", "forlornes", ".O.T", "kles", "emsterizer"]] ---
+--- Seed: ["1710|fessional", "ythm", "iticalaforke", ["arodote", "on-the-cord"]] ---

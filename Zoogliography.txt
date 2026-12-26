@@ -462,6 +462,7 @@ ld's in the bed
 lexicolantea
 lexicontraverbous
 lighter & Durr & Durr
+lititions
 llinois Vermontagish
 lliteraterate
 loan of ones
@@ -796,6 +797,7 @@ ang annee
 Ange
 apherse
 apparcon
+applooge
 apshlowgeresien
 ark ted
 arric
@@ -2516,4 +2518,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1713|unessential", "pansophe", "maning billy", []] ---
+--- Seed: ["1714|underture", "lititions", "applooge", []] ---

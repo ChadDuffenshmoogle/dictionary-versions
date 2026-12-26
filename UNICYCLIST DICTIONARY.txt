@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1707 - December 25, 2026 08:04 PM CT
+UNICYCLIST DICTIONARY v1708 - December 25, 2026 08:05 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3467,6 +3467,8 @@ sturge (v.) - to charge forward in water
 sturgery (n.) - medical operations performed on a fish
 
 subcycle (n.) - someone who you invite to the Unicyclists
+
+subfluous (adj.) - less than sufficient
 
 ---------------------------------------------
 Etymology: It came to me in a dream

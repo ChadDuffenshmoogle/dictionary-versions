@@ -362,6 +362,7 @@ er the certainty
 er the La Borgotterzone
 ercover chee
 ermontapontage
+erspicion
 esio
 esquivaldessert
 every crook and Joe
@@ -995,6 +996,7 @@ heshilinaze
 heshrui
 hiceggchicor
 Hihites
+hillinestan
 hinan off
 hion
 hird hoom for
@@ -1347,6 +1349,7 @@ złotautent
 -crowave-distreakeeper | streakeeper
 -dayer | Daker
 -doba | dobia
+-in-teef | editor-in-teef
 -rot | B.O.T
 . Pough | C. D. Pough
 .A B.A.R.B.E.R.A | C. L.A B.A.R.B.E.R.A
@@ -1463,6 +1466,7 @@ Boing | Boingby
 bolt | B.O.T
 bomba | Boomba
 boomparine | oompa
+bordovergize | bordovering
 borge | worge
 bow dash | ainbow dash
 bplace | tombplace
@@ -1529,6 +1533,7 @@ concrasty | crasty
 coneggandachina | china
 contasesquipedanti | sesquip
 copious | copiously hoosted
+courtnoilale | pourtnoilale
 cover civcop | over civcop
 cranger | crangent
 crois | crots
@@ -1718,6 +1723,7 @@ freeman | freement
 fries | frees
 fs/griece | griece
 g Botlina | Trevorg Botlina
+g Bots | Trevorg Bots
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
 GAGA | gada
@@ -1894,6 +1900,7 @@ legster | legsterity
 libernum | hibernum
 licovergize | rcovergize
 like a dead horse | le a dead horse
+ling | aing
 linguist | unicyclinguist
 linkedIndecorous | edIndecorous
 liothèque | gliothèque
@@ -1945,6 +1952,7 @@ mbillness | cambillness
 mbplacebox | bplace
 mbre | more
 mcrois | carnamcrois
+megot | smegot
 Mesies | Mesie
 messagespific | smessagespified
 messagespified | smessagespified
@@ -1969,6 +1977,7 @@ n Borgort | forgort
 n Joe | an Joe
 n one | zone
 n twixt | chicken twixt
+n'dip | r dip
 n-ascend | con-ascending
 nacity sogger | vanity sogger
 nal apprecessor
@@ -2016,6 +2025,7 @@ nuinely | inely
 o Hong Shoo! | Xiao Hong Shoo!
 oach | coach
 oard | tard
+obe cheeburg | cheeburg
 obiography | biographe
 obs dozen | two robs dozen
 ocessor | word processor
@@ -2031,6 +2041,7 @@ of-age | going-of-age
 og-Away | Sog-Away
 ogdra effectic
 ogist | gist
+ogocycle | pogocycle
 ogol | pogol
 ogpile | zoogpile
 oiesis | misopoiesis
@@ -2279,6 +2290,7 @@ scyz | iscyz
 sday | a day
 se bush | dead horse bush
 se-it-tion | spose-it-tion
+sease | isease
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
 seggchee-eyes | eggchee'e
@@ -2346,6 +2358,7 @@ tapontaverage bus | forbontaverage bus
 taponymous | ponymous
 tarian | itarian
 tate | mate
+taverage bush | ntaverage bush
 tblatt | echatblatt
 tchewstunt quadrad | quadrad
 tdecessor | stdecessor
@@ -2493,4 +2506,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1710|fessional", "ythm", "iticalaforke", ["arodote", "on-the-cord"]] ---
+--- Seed: ["1711|unissential", "erspicion", "hillinestan", ["bordovergize", "ling", "ogocycle", "-in-teef", "obe cheeburg", "n'dip", "courtnoilale", "taverage bush", "g Bots", "sease", "megot"]] ---

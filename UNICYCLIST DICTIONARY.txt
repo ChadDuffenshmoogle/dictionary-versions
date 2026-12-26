@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1712 - December 26, 2026 11:36 AM CT
+UNICYCLIST DICTIONARY v1713 - December 26, 2026 12:21 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3801,6 +3801,8 @@ undercover civilicop (n.) - a cop dressing as a civilian dressing as a cop
 undercover criminal (n.) - a criminal dressed as a cop
 
 undercover employee (n.) - a minimun-wage employee dressed as their corporation's CEO
+
+unessential (adj.) - either the single most important attribute, or completely unimportant
 
 unfearsome (adj.) - not fearsome
 

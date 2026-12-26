@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1708 - December 25, 2026 08:05 PM CT
+UNICYCLIST DICTIONARY v1709 - December 26, 2026 08:17 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1988,6 +1988,8 @@ intranation (n.) - a country surrounded by another, such as Lesotho or San Marin
 intrudive thought (n.) - a sudden desire to trespass
 
 inusual (adj.) - abnormal, unusual, not usual
+
+investment joke (n.) - a joke the listener initially does not "get," but after weeks months have passed, they consciously or even subconsciously re-examine and understand the joke.
 
 involentomologist (n.) - one who becomes an insect researcher unintentionally. "Some are born entomologists, some learn entomology, and some have entomology thrust upon them." - Weevilliam Shakespeare
 

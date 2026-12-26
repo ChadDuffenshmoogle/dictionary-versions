@@ -496,6 +496,7 @@ Mours falsettaphilipius
 mouth Dakota Pennsylvan
 Mozartriangulario
 Mozartriate
+mpartilliteral
 mpkincomedia
 muff
 n & Scell
@@ -901,6 +902,7 @@ dutorcasparilo!
 dy stung
 Dyeanintraphy
 e calsegootiblogle
+e Expater
 e-eyeada
 ead ho candery
 eanche
@@ -1557,6 +1559,7 @@ dead horse bush | beat around the dead horse bush
 dead horses | ad horses
 debrorg | Icebrorg
 decalexapress cake | decalexapression
+deed | dead
 del major | duel major
 Demonopoly | opoly
 derpatronomy | derpatronic
@@ -1888,6 +1891,7 @@ liothèque | gliothèque
 lism | lim
 list | gist
 lity stunt octuple | stunt octuple
+liveringle | ering
 lives | a watched dead horse never lives
 lize | rlize
 ll & Quincy | Dell & Quincy
@@ -2478,4 +2482,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1708|fluous", "the pot callinoying", "ncrat lou caltush", ["p juicebox", "igachoodel", "nice"]] ---
+--- Seed: ["1708|subfluous", "mpartilliteral", "e Expater", ["liveringle", "deed"]] ---

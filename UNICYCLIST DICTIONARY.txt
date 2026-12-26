@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1711 - December 26, 2026 11:35 AM CT
+UNICYCLIST DICTIONARY v1712 - December 26, 2026 11:36 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1829,6 +1829,8 @@ henius (adj.) - megalomaniacal
 heptultimate (adj.) - seventh-to-last
 - Example: "Sunday is the heptultimate day of the week."
 ---------------------------------------------
+
+hexessential (adj.) - an important object or instance of an attribute, but not so important that it would be in the top five
 
 hibernum (n.) - early winter in a loose sense, ~ November and December
 

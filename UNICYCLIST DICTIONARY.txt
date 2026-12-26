@@ -750,7 +750,7 @@ Christmas Beve (p.n.) - the day before Christmas Eve
 
 Chrizardo (p.n.) - a masculine given name
 
-chronologish (a.) - arranged losely in order of occurance in time, with some known or unknown exceptions
+chronologish (adj.) - arranged losely in order of occurance in time, with some known or unknown exceptions
 
 chump seed (n.) - a miniscule amount of birdseed
 
@@ -2994,7 +2994,7 @@ ruckmaking (n.) - being a famous person and doing a bunch of scandalous and ques
 
 running taco (n.) - a walking taco made of cheetah
 
-rustworthy (a.) - used to describe an old tool or vehicle that is not worth the cost of repairing or renewing the appearance of
+rustworthy (adj.) - used to describe an old tool or vehicle that is not worth the cost of repairing or renewing the appearance of
 
 RVR (n.) - recreational virtual reality, such as Pikmin VR.
 
@@ -3835,7 +3835,10 @@ utleast (adj.) - the least extent or lowest degree
 
 utwards (adv.) - towards a position of greater importance.
 
-UWEUUi (a.) - consisting of an amount that is uncountable to the user. This can be either because the amount is too numerous, or because the user simply lacks the capacity to count right now.
+---------------------------------------------
+UWEUUi (adj.) - consisting of an amount that is uncountable to the user. This can be either because the amount is too numerous, or because the user simply lacks the capacity to count right now.
+- Example: "How many chairs are in this room?" "UWEUUi"
+---------------------------------------------
 
 vanity sogger (n.) - a fountain
 

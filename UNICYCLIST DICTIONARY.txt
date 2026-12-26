@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1710 - December 26, 2026 08:26 AM CT
+UNICYCLIST DICTIONARY v1711 - December 26, 2026 11:35 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3818,6 +3818,8 @@ unipurpose (adj.) - usable only for a single purpose. Unlifehackable.
 uniscuit (n.) - an ordinary soft cookie, so named for the fact it has been cooked one time
 
 unism (n.) - a philosophy focused on combining discrete domains into unified wholes, whether political, intellectual, or physical/mechanical.
+
+unissential (adj.) - dirty, earthy
 
 Unlaffle & Tree (p.n.) - law firm specializing in breaking and entering cases
 

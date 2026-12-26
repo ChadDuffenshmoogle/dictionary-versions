@@ -300,6 +300,7 @@ diabeat a funeral
 diabeat the car
 dian Borbrhombus
 dian rythmia
+didn't caféte
 die on theory
 dillanimospagemac
 disgustable
@@ -1013,6 +1014,7 @@ I casst
 I whom to chog
 I'mpronetrillanompreade
 iarth Capernelyjepeppas
+icainiere-perm
 icersh
 icounta
 ierigitio
@@ -1346,6 +1348,7 @@ złotautent
 -rot | B.O.T
 . Pough | C. D. Pough
 .A B.A.R.B.E.R.A | C. L.A B.A.R.B.E.R.A
+.O.T | B.O.T
 a day | away
 a Indian Joe | an Joe
 a pencil in | encil in
@@ -1650,6 +1653,7 @@ emism | mism
 emonopoly-opoly | Monopoly-opoly
 employee | undercover employee
 emportchântea | portchânteau
+emsterizer | mysterizer
 en fries
 en World | Kirby and the Forgotten World
 encil in | mentally pencil in
@@ -1703,6 +1707,7 @@ fiction | fictionalism
 final | the final boss
 foobrepploozonioccior | brepp
 for tozarkle | tozar
+forlornes | lorne
 fort | dort
 forth-of-age | of-age
 frame-advances | frame-advancer
@@ -1863,6 +1868,7 @@ kincomedioke | omedioke
 king
 Kingitos | pringitos
 klahoma Massalted | ma Massalted
+kles | bles
 kleSandwich | eckleSandwich
 kota Kentured chee | d chee
 kota New Jersey Florida | Dakota New Jersey Flori
@@ -2235,6 +2241,7 @@ rrible | torrible
 rschbease | rschbeased
 rschbeased | perschbeased
 rschbeast | rschbeased
+rsday | sday
 rse always land | a dead horse always lands on it back
 rswärme | hungerswärme
 rtatheebuschectices | ectic
@@ -2482,4 +2489,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1708|subfluous", "mpartilliteral", "e Expater", ["liveringle", "deed"]] ---
+--- Seed: ["1709|investment joke", "didn't caféte", "icainiere-perm", ["rsday", "forlornes", ".O.T", "kles", "emsterizer"]] ---

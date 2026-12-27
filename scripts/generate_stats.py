@@ -530,21 +530,7 @@ def _make_entry(term, pos, definition):
             "sections": [{"pos": pos, "defs": [{"text": definition, "examples": []}]}]}
 
 
-def _move_leading_ipa(entry):
-    """Old entries sometimes start their definition with /ipa/. Treat that as
-    the pronunciation so the form and the pages show it in the right place."""
-    if entry["pronunciation"] or not entry["sections"] or not entry["sections"][0]["defs"]:
-        return entry
-    first = entry["sections"][0]["defs"][0]
-    m = re.match(r"^(/[^/]+/)\s*(\S.*)$", first["text"])
-    if m:
-        entry["pronunciation"] = m.group(1)
-        first["text"] = m.group(2)
-    return entry
-
-
 def _emit(results, entry):
-    entry = _move_leading_ipa(entry)
     term = entry["term"]
     results.append(dict(entry, primary=True))
     # " / " (spaces both sides) separates alternate spellings; a slash

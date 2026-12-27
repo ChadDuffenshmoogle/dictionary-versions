@@ -1106,8 +1106,13 @@ function showLetter(letter) {
   wireBulk();
 }
 
-// The Unicyclist dictionary channel; a word's saved message id goes after it to link to the post that coined it.
-const DISCORD_CHANNEL = 'https://discord.com/channels/1050191625508364339/1230001194785701939';
+// Link to the post that coined a word. Most were posted in the dictionary channel, so only the message id is saved;
+// the few posted elsewhere are saved as "channel id/message id".
+const DICTIONARY_CHANNEL = '1230001194785701939';
+function discordLink(saved) {
+  const path = String(saved).includes('/') ? String(saved) : `${DICTIONARY_CHANNEL}/${saved}`;
+  return 'https://discord.com/channels/1050191625508364339/' + path.split('/').map(encodeURIComponent).join('/');
+}
 
 function entryBodyHtml(e) {
   const secs = e.senses && e.senses.length ? e.senses : [{ pos: e.pos, defs: [{ text: e.definition, examples: [] }] }];
@@ -1271,7 +1276,7 @@ function showEntry(term) {
         .map((c, i) => `${i ? ' · ' : ''}<a href="${c.href}">${esc(c.label)}</a>`).join('')}
       <div id="catEdit" class="cat-edit"></div>
     </div>
-    ${e.message_id ? `<p class="coined-link"><a href="${DISCORD_CHANNEL}/${encodeURIComponent(e.message_id)}" target="_blank" rel="noopener">View original coinage message in Discord</a></p>` : ''}`;
+    ${e.message_id ? `<p class="coined-link"><a href="${discordLink(e.message_id)}" target="_blank" rel="noopener">View original coinage message in Discord</a></p>` : ''}`;
   renderCatEdit(e);
   if (navDir) {
     view.classList.remove('anim-next', 'anim-prev');

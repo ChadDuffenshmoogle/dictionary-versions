@@ -1463,6 +1463,11 @@ def main():
     for term, info in word_dates.items():
         if info.get("message_id"):
             message_ids[term.strip().lower()] = info["message_id"]
+    links_path = os.path.join(os.path.dirname(__file__), "..", "Message_Links.json")   # made by the bot's !findlinks
+    if os.path.exists(links_path):
+        with open(links_path, encoding="utf-8") as f:
+            for term, mid in json.load(f).get("words", {}).items():
+                message_ids.setdefault(term.strip().lower(), mid)
 
     # A word with several parts of speech is ONE word in total_entries and
     # letter_counts, but is counted under EACH of its parts of speech here.

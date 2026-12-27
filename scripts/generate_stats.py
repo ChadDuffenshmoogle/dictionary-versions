@@ -1316,13 +1316,64 @@ def main():
         print(f"Ignored {len(dropped)} added word(s) no longer in the dictionary: {dropped}")
 
     # --- Every dated word, for the time-based charts ---
-    # Words added after BASELINE_DATE are dated by their commit. Older words get their date from
+    # Words added after BASELINE_DATE are dated by their commit, or by the Discord message that coined them
+    # if that is earlier (the bot sometimes saved a word days after it was posted). Older words get their date from
     # Word_Dates.json (found in the Discord channel by the bot's !scanhistory, or entered by hand).
     word_dates = {}
     dates_path = os.path.join(os.path.dirname(__file__), "..", "Word_Dates.json")
     if os.path.exists(dates_path):
         with open(dates_path, encoding="utf-8") as f:
             word_dates = json.load(f).get("words", {})
+
+    # The saved dates and message links are stored under each word's name. If a word was renamed since,
+    # this finds its current name, so a rename never loses its date or link.
+    def resolve_name(term):
+        name, since = term.strip(), ""
+        for _ in range(20):
+            if _norm(name) in name_of:
+                return name_of[_norm(name)]
+            nxt = min((x for x in renames if x[0] > since and _norm(x[1]) == _norm(name)), default=None)
+            if not nxt:
+                break
+            since, name = nxt[0], nxt[2]
+        return current_name(name) or term
+
+    # exact names go last, so they win over an old name that leads to the same word
+    word_dates = {resolve_name(t): info for t, info in
+                  sorted(word_dates.items(), key=lambda kv: _norm(kv[0]) in name_of)}
+
+    # The Discord message that coined each word, for its date and the small link on its wiki page.
+    # Older words are in Word_Dates.json, others in Message_Links.json (found by the bot's !findlinks or by
+    # hand), and new ones in Entry_Messages.json, which is read from GitHub directly because the bot saves it
+    # a moment after the word itself (so the newest word's link isn't missed).
+    message_ids = {}   # word in lowercase -> "message id", or "channel id/message id" outside the dictionary channel
+    for term, info in word_dates.items():
+        if info.get("message_id"):
+            message_ids[term.strip().lower()] = info["message_id"]
+    links_path = os.path.join(os.path.dirname(__file__), "..", "Message_Links.json")
+    if os.path.exists(links_path):
+        with open(links_path, encoding="utf-8") as f:
+            for term, mid in json.load(f).get("words", {}).items():
+                message_ids.setdefault(resolve_name(term).strip().lower(), mid)
+    try:
+        for mid, term in sorted(json.loads(fetch_dictionary_file("Entry_Messages.json")).items(), key=lambda x: int(x[0])):
+            message_ids.setdefault(resolve_name(term).strip().lower(), mid)   # the oldest message wins
+    except Exception as e:
+        print(f"Could not read Entry_Messages.json, so newer words get no Discord link: {e}")
+
+    moved = 0
+    for a in kept:
+        mid = message_ids.get(a["term"].strip().lower())
+        if not mid or a["date"] <= BASELINE_DATE:
+            continue
+        # a Discord message id contains the exact time the message was posted
+        posted = datetime.fromtimestamp(((int(mid.split("/")[-1]) >> 22) + 1420070400000) / 1000, tz=CENTRAL)
+        saved = datetime.fromisoformat(a["timestamp"].replace("Z", "+00:00"))
+        ts = posted.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if posted < saved and to_central_date(ts) > BASELINE_DATE:
+            moved += to_central_date(ts) != a["date"]
+            a["timestamp"], a["date"] = ts, to_central_date(ts)
+    print(f"{moved} word(s) dated by an earlier day than the bot saved them, from their Discord message")
     dated_all = [a for a in kept if a["date"] > BASELINE_DATE]
     have = {a["term"].strip().lower() for a in dated_all}
     current_primary = {r["term"].strip().lower() for r in raw_rows if r["primary"]}
@@ -1450,24 +1501,6 @@ def main():
         return {"term": t, "pos": " / ".join(pos_list), "pos_list": pos_list, "tags": tags,
                 "definition": "\n".join(lines), "senses": senses,
                 "pronunciation": e["pronunciation"], "etymology": e["etymology"], "related": e["related"]}
-
-    # The Discord message that coined each word, for the small link on its wiki page. Older words are in
-    # Word_Dates.json; newer ones are in Entry_Messages.json, which is read from GitHub directly because
-    # the bot saves it a moment after the word itself (so the newest word's link isn't missed).
-    message_ids = {}
-    try:
-        for mid, term in sorted(json.loads(fetch_dictionary_file("Entry_Messages.json")).items(), key=lambda x: int(x[0])):
-            message_ids.setdefault(term.strip().lower(), mid)   # the oldest message wins
-    except Exception as e:
-        print(f"Could not read Entry_Messages.json, so newer words get no Discord link: {e}")
-    for term, info in word_dates.items():
-        if info.get("message_id"):
-            message_ids[term.strip().lower()] = info["message_id"]
-    links_path = os.path.join(os.path.dirname(__file__), "..", "Message_Links.json")   # made by the bot's !findlinks
-    if os.path.exists(links_path):
-        with open(links_path, encoding="utf-8") as f:
-            for term, mid in json.load(f).get("words", {}).items():
-                message_ids.setdefault(term.strip().lower(), mid)
 
     # A word with several parts of speech is ONE word in total_entries and
     # letter_counts, but is counted under EACH of its parts of speech here.

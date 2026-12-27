@@ -2042,7 +2042,7 @@ Joe and Joe (n.) - Attorneys specializing in the Law of Averages
 
 Joe in Retrograde (expr.) - An optical illusion in which Joe appears to be walking backwards.
 
-Joe Seph (p.n) - nickname short for Joseph Sephiroth
+Joe Seph (p.n.) - nickname short for Joseph Sephiroth
 
 Jostin / Josten (p.n.) - Masculine first name
 
@@ -2939,7 +2939,7 @@ recipritude (n.) - an attitude of polite acceptance in response to gratitude; ep
 
 recursive income (n.) - passive income that comes from selling a course about how to make passive income, telling people to sell a passive income course about selling a passive income course as a passive income source
 
-Regretsgiving (p.n) - a holidy where the entire purpose is to ruminate on your biggest regrets of the past year
+Regretsgiving (p.n.) - a holidy where the entire purpose is to ruminate on your biggest regrets of the past year
 
 Renaissance pizza (n.) - something that noone thought about or cared about at a particular point in time. 
 
@@ -2969,7 +2969,7 @@ rorcadian rythm (n.) - when your sleep is mad cooked
 Rorctangle Coneball (p.n.) - geometric version of Rory
 
 ---------------------------------------------
-Rorus Campbellus (prop. n.) - the true scientific name of the cryptid known colloquially as “Rory”
+Rorus Campbellus (p.n.) - the true scientific name of the cryptid known colloquially as “Rory”
 - Example: *I just spotted a wild Rorus Campbellus in its natural habitat at the Gilbert Front Desk!*
 ---------------------------------------------
 
@@ -3072,7 +3072,7 @@ scorg (v.) - when you randomly remember something cringy you did in the past and
 
 scravenger (n.) - A resourceful explorer who scavenges for hidden treasures or knowledge, often blending curiosity with cleverness to uncover secrets others overlook.
 
-Scroogle (p.n) - an internet search engine that will respond to queries with grumpy often unhelpful answers
+Scroogle (p.n.) - an internet search engine that will respond to queries with grumpy often unhelpful answers
 
 ---------------------------------------------
 'scush (n.) - a cool way to say "discussion"

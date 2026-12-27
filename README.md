@@ -28,21 +28,22 @@ flarmsday (n.) - the Thursday after a flarm
 - Example: "We always eat breakfast tacos on Flarmsday."
 ```
 
-- More than one meaning? Add lines starting with `1.`, `2.`, …
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
-- Shorter names work too. The bot saves them under the full name:
+- Every kind of line you can add, and all the ways to type it:
 
-  | Saved as | Or type |
+  | Saved as | You can also type |
   |---|---|
-  | `Etymology:` | `Ety`, `Etym`, `Etymol` |
-  | `Pronunciation:` | `Pr`, `Pron` |
-  | `Example:` | `Ex` |
-  | `Synonyms:` | `Syn`, `Same as`, `AKA` |
-  | `Antonyms:` | `Ant`, `Opp`, `Opposite` |
-  | `Derived Terms:` | `Derived`, `Deriv`, `Der`, `DT` |
-  | `See Also:` | `See`, `SA`, `Cf`, `Xref`, `Cross-ref`, `Compare`, `Related` |
+  | `- Example:` | `Example:`, `Examples:`, `Ex:`, or just a sentence in quotation marks |
+  | `2.` (another meaning) | `+ another meaning` |
+  | `word (v.) -` (another part of speech) | `(v.) - meaning` |
+  | `Etymology:` | `Etymol:`, `Etym:`, `Ety:` |
+  | `Pronunciation:` | `Pron:`, `Pr:` |
+  | `Synonyms:` | `Synonym:`, `Synon:`, `Syn:`, `Syns:`, `Same as:`, `Same:`, `AKA:` |
+  | `Antonyms:` | `Antonym:`, `Anton:`, `Ant:`, `Ants:`, `Opp:`, `Opps:`, `Opposite:`, `Opposites:`, `Opposite of:` |
+  | `Derived Terms:` | `Derived Term:`, `Derived Words:`, `Derived Forms:`, `Derived:`, `Derivatives:`, `Deriv:`, `Der:`, `Der. terms:`, `DT:` |
+  | `See Also:` | `See:`, `SA:`, `Cf:`, `Cross-reference:`, `Cross-ref:`, `Xref:`, `Compare:`, `Related:`, `Related to:`, `Related terms:` |
 
-  Put a colon after the name. Capital letters don't matter, and most work as singular or plural.
+  Capital letters don't matter. Etymology and most of the related-word names also work with a period instead of the colon (`Syn. flarm`).
 
 ## 2. Fix a word you already added
 

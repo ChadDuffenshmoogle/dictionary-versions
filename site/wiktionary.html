@@ -1452,12 +1452,7 @@ function parseBlock(rawLines) {
     }
     const p = parseEntryLine(line);
     if (p && (term === null || p.term.toLowerCase() === term.toLowerCase())) {
-      if (term === null) {
-        term = p.term;
-        const raw = (/^(.+?) \(/.exec(line) || [])[1] || '';
-        const ph = /\/[^/]+\//.exec(raw);
-        if (ph) { pron = pron || ph[0]; term = cleanTerm(term.replace(ph[0], '')); }
-      }
+      if (term === null) term = p.term;
       cur = { pos: p.pos, defs: [] }; sections.push(cur);
       sense = { text: p.def.replace(/^1\.\s+/, ''), examples: [] }; cur.defs.push(sense); last = 'def';
       continue;
@@ -1479,10 +1474,6 @@ function parseBlock(rawLines) {
   }
   const secs = sections.filter(s => s.defs.some(d => d.text));
   if (!term || !secs.length) return { ok: false };
-  if (!pron && secs[0].defs[0]) {
-    const m = /^(\/[^/]+\/)\s*(\S.*)$/.exec(secs[0].defs[0].text);
-    if (m) { pron = m[1]; secs[0].defs[0].text = m[2]; }
-  }
   return { ok: !bad, model: { term, pron, ety: ety.join(' ').trim(), sections: secs } };
 }
 

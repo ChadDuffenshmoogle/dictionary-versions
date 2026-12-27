@@ -45,7 +45,7 @@ flarmsday (n.) - the Thursday after a flarm
 
 ## 2. Fix a word you already added
 
-**Edit your original Discord message.** The bot updates the entry to match, then shows ✅ for a few seconds. This works for words added after message editing was supported. Older words have to be fixed on the website (see section 5).
+**Edit your original Discord message.** The bot updates the entry to match, then shows ✅ for a few seconds. Anything other people added to the word stays. This works for words added after message editing was supported. Older words have to be fixed on the website (see section 5).
 
 ### Add to anyone's word
 

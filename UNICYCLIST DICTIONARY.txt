@@ -1729,8 +1729,8 @@ grarm (n.) - grated parmesan
 Great America Make America Again / GAMAA (expr.) - a political slogan imploring Six Flags to refound the United States from scratch. (They have six flags - surely they can spare one!)
 
 ---------------------------------------------
-greecoy / greekoy (n.) - something falsely purported to be Greek
-- or a replica of a Greek object
+greecoy / greekoy (n.) - 1. something falsely purported to be Greek
+2. a replica of a Greek object
 ---------------------------------------------
 
 gregarity (n.) - the quality of being gregarious
@@ -1892,8 +1892,8 @@ Pronunciation: /klipy.com/
 humannequin (n.) - someone who is partly made of plastic and likes standing still
 
 ---------------------------------------------
-humible (adj.) - emotionally neutral (esp. suggesting that the mood could change in the near future)
-- indifferent, but possibly open to the idea with the right convincing
+humible (adj.) - 1. emotionally neutral (esp. suggesting that the mood could change in the near future)
+2. indifferent, but possibly open to the idea with the right convincing
 ---------------------------------------------
 
 ---------------------------------------------
@@ -2067,8 +2067,8 @@ K. K. Psider (p.n.) - an Animal Crossing character who meets with his acoustic f
 kaboompa / kaboompah (n.) - something trivial, a small deal
 
 ---------------------------------------------
-kaboompa space (n.) - a period of mundane time, when nothing extraordinary seems to occur. can have a positive or negative correlation.
-  - a person's day to day life, what one considers usual.
+kaboompa space (n.) - 1. a period of mundane time, when nothing extraordinary seems to occur. can have a positive or negative correlation.
+2. a person's day to day life, what one considers usual.
 ---------------------------------------------
 
 kadoozler (n.) - one who forgets their own rules, a hypocrite who doesn't realize it
@@ -2628,8 +2628,8 @@ pencil graffiti (expr.) - a brash statement that you'll likely end up retracting
 penimary (adj.) - second; second-to-first
 
 ---------------------------------------------
-penpinappapppen (n.) - shortening of Pen, Pineapple, Apple, Pen, a composite of those four objects, as dictated by Pikotaro
-- a mashup of any 4 unrelated objects
+penpinappapppen (n.) - 1. shortening of Pen, Pineapple, Apple, Pen, a composite of those four objects, as dictated by Pikotaro
+2. a mashup of any 4 unrelated objects
 ---------------------------------------------
 
 pentultimate (adj.) - quinultimate; fifth-to-last
@@ -2993,13 +2993,13 @@ rovian (adj.) - relating to irascible feathered creatures
 Rovry (p.n.) - virtual Rory
 
 ---------------------------------------------
-the royal Wii (n.)- a Nintendo Wii signifying unity, and thus is used for multiplayer often
-- that 24-karat golden Wii that THQ tried to give Queen Elizabeth in 2009
+the royal Wii (n.) - 1. a Nintendo Wii signifying unity, and thus is used for multiplayer often
+2. that 24-karat golden Wii that THQ tried to give Queen Elizabeth in 2009
 ---------------------------------------------
 
 ---------------------------------------------
-ruckmaking (n.) - being a famous person and doing a bunch of scandalous and questionable things that will inevitably be spectacularly whistleblown to the public. Not to be confused with muckraking.
-- huddling together as a group with the intent to collectively charge into an enemy (in rugby... or... not)
+ruckmaking (n.) - 1. being a famous person and doing a bunch of scandalous and questionable things that will inevitably be spectacularly whistleblown to the public. Not to be confused with muckraking.
+2. huddling together as a group with the intent to collectively charge into an enemy (in rugby... or... not)
 ---------------------------------------------
 
 running taco (n.) - a walking taco made of cheetah
@@ -3117,8 +3117,8 @@ sesettaphiliac (n.) - a person who really likes the '6-7' meme
 sesquip (v.) - to make a humorous remark using multiloquent, garrulous or, dare I say, prolix terminology
 
 ---------------------------------------------
-sesquipedale (v.) - to superfluously exercise an extensive recondite vocabulary
-- or, when one says a quip about Dale
+sesquipedale (v.) - 1. to superfluously exercise an extensive recondite vocabulary
+2. when one says a quip about Dale
 ---------------------------------------------
 
 sesquipedantic (adj.) - intentionally magniloquent, especially when meant to bewilder or obfuscate

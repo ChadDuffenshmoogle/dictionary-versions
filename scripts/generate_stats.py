@@ -1451,6 +1451,19 @@ def main():
                 "definition": "\n".join(lines), "senses": senses,
                 "pronunciation": e["pronunciation"], "etymology": e["etymology"], "related": e["related"]}
 
+    # The Discord message that coined each word, for the small link on its wiki page. Older words are in
+    # Word_Dates.json; newer ones are in Entry_Messages.json, which is read from GitHub directly because
+    # the bot saves it a moment after the word itself (so the newest word's link isn't missed).
+    message_ids = {}
+    try:
+        for mid, term in sorted(json.loads(fetch_dictionary_file("Entry_Messages.json")).items(), key=lambda x: int(x[0])):
+            message_ids.setdefault(term.strip().lower(), mid)   # the oldest message wins
+    except Exception as e:
+        print(f"Could not read Entry_Messages.json, so newer words get no Discord link: {e}")
+    for term, info in word_dates.items():
+        if info.get("message_id"):
+            message_ids[term.strip().lower()] = info["message_id"]
+
     # A word with several parts of speech is ONE word in total_entries and
     # letter_counts, but is counted under EACH of its parts of speech here.
     rows = []
@@ -1459,6 +1472,8 @@ def main():
         row = build_row(t, parsed_by_lower.get(t.lower()))
         for p in row["pos_list"]:
             pos_counts[p] += 1
+        if t.strip().lower() in message_ids:
+            row["message_id"] = message_ids[t.strip().lower()]
         rows.append(row)
 
     definitions_by_length_asc = sorted(rows, key=lambda r: len(r["definition"]))

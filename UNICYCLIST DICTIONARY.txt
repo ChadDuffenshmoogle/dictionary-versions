@@ -4060,7 +4060,10 @@ word-blindness (n.) - the occasional inability of the dictionary bot to parse a 
 
 wordery (n.) - excessive verbosity
 
-wordify (v.) - to make up a word Attestation: my family, ~2016
+---------------------------------------------
+wordify (v.) - to make up a word
+Etymology: attested in my family, ~2016
+---------------------------------------------
 
 wordmonger (n.) - (derogatory) a person who coins new dictionary words for purely self-serving or artificial reasons
 

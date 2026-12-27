@@ -103,7 +103,7 @@ ambient grill (n.) - a kitchen on fire
 
 ambiguation page (n.) - a Wikipedia page that is written so vaguely that it could be referring to several distinct things
 
-amiacable (n.) - doubly friendly
+amiacable (adj.) - doubly friendly
 
 amputorse (n.) - a construction horse with only two supports
 
@@ -690,7 +690,7 @@ chicagno (n.) - long winding turns on the L to force it from going Initial-D-ahh
 Etymology: chicane + Chicago
 ---------------------------------------------
 
-chicaner (v.) - a deceiver or manipulator
+chicaner (n.) - a deceiver or manipulator
 
 chicken twinkie (n.) - Chicken Kiev
 
@@ -1985,7 +1985,7 @@ internation (n.) - a road passing through more than one country
 intershoob / interdoob (n.) - an interjection inserted into a song for emphasis, such as aahhh, bah bah, or shoobie doobie
 
 ---------------------------------------------
-interstatial (n.) - across/between states
+interstatial (adj.) - across/between states
 - Example: "The barbed-wire superfans planned an interstatial road trip to DeKalb."
 ---------------------------------------------
 
@@ -3700,7 +3700,7 @@ trev (v.) - what Trevor does
 Trevorg Botlina (p.n.) - Robo Trevor
 
 ---------------------------------------------
-trice (n.) - four times
+trice (adv.) - four times
 - Example: "Trice four is sixteen, trice five is fifteen."
 - Example: "If I had a tweff for every time that happened, I'd have four nickels, which isn't a lot, but it's weird that it happened trice."
 ---------------------------------------------

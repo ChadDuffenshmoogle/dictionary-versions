@@ -1124,7 +1124,7 @@ function entryBodyHtml(e) {
     html += '<ol class="defs">' + sec.defs.map(d =>
       `<li>${linkify(d.text, e.term)}${(d.examples || (d.example ? [d.example] : [])).map(x => `<div class="example">${boldSelf(linkify(x, e.term), e.term)}</div>`).join('')}</li>`).join('') + '</ol>';
   });
-  ['Synonyms', 'Antonyms', 'Derived Terms', 'See Also'].forEach(label => {
+  RELATED_LABELS.forEach(label => {
     const words = (e.related || {})[label];
     if (words) html += `<h3 class="sub">${label}</h3><p>${linkify(words, e.term)}</p>`;
   });
@@ -1448,11 +1448,13 @@ function findUnitFor(entry, units, lines) {
 }
 
 // ---- entry <-> form model ----
-// model = { term, pron, ety, sections: [{ pos, defs: [{ text, examples }] }] }
+// model = { term, pron, ety, related: { Synonyms: '...', ... }, sections: [{ pos, defs: [{ text, examples }] }] }
+const RELATED_LABELS = ['Synonyms', 'Antonyms', 'Derived Terms', 'See Also'];   // the order they're saved and shown in
+
 function parseBlock(rawLines) {
   const lines = rawLines.map(l => l.trim());
   let term = null, pron = '', cur = null, sense = null, last = null, bad = false;
-  const sections = [], ety = [];
+  const sections = [], ety = [], related = {};
   for (const line of lines) {
     if (!line) continue;
     let m;
@@ -1462,7 +1464,12 @@ function parseBlock(rawLines) {
       if (sense) { sense.examples.push(m[1].trim()); last = 'ex'; } else bad = true;
       continue;
     }
-    if (/^(?:-\s*)?(derived terms|see also|synonyms?|antonyms?|notes)\s*:/i.test(line)) { bad = true; continue; }
+    if ((m = /^(?:-\s*)?(derived terms?|see also|synonyms?|antonyms?)\s*:\s*(.*)$/i.exec(line))) {
+      const label = RELATED_LABELS.find(l => l.slice(0, 2).toLowerCase() === m[1].slice(0, 2).toLowerCase());
+      related[label] = [related[label], m[2].trim()].filter(Boolean).join(', ');
+      last = 'other'; continue;
+    }
+    if (/^(?:-\s*)?notes\s*:/i.test(line)) { bad = true; continue; }
     if (cur && (m = /^(\d+)\.\s+(.*)$/.exec(line))) {
       sense = { text: m[2].trim(), examples: [] }; cur.defs.push(sense); last = 'def'; continue;
     }
@@ -1490,7 +1497,7 @@ function parseBlock(rawLines) {
   }
   const secs = sections.filter(s => s.defs.some(d => d.text));
   if (!term || !secs.length) return { ok: false };
-  return { ok: !bad, model: { term, pron, ety: ety.join(' ').trim(), sections: secs } };
+  return { ok: !bad, model: { term, pron, ety: ety.join(' ').trim(), related, sections: secs } };
 }
 
 function oneLine(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
@@ -1504,7 +1511,8 @@ function formatEntry(model) {   // -> { lines, block }  (same on-disk format the
   const ety = oneLine(model.ety);
   let pron = oneLine(model.pron);
   if (pron && !(pron.startsWith('/') && pron.endsWith('/'))) pron = '/' + pron.replace(/^\/+|\/+$/g, '') + '/';
-  if (secs.length === 1 && secs[0].defs.length === 1 && !secs[0].defs[0].examples.length && !ety && !pron) {
+  const related = RELATED_LABELS.map(l => [l, oneLine((model.related || {})[l])]).filter(x => x[1]);
+  if (secs.length === 1 && secs[0].defs.length === 1 && !secs[0].defs[0].examples.length && !ety && !pron && !related.length) {
     return { lines: [`${term} (${secs[0].pos}) - ${secs[0].defs[0].text}`], block: false };
   }
   const out = [];
@@ -1517,6 +1525,7 @@ function formatEntry(model) {   // -> { lines, block }  (same on-disk format the
   });
   if (ety) out.push(`Etymology: ${ety}`);
   if (pron) out.push(`Pronunciation: ${pron}`);
+  related.forEach(([label, words]) => out.push(`${label}: ${words}`));
   return { lines: out, block: true };
 }
 
@@ -1564,6 +1573,8 @@ function applyModelToEntry(entry, model) {
   entry.definition = lines.join('\n');
   entry.pronunciation = oneLine(model.pron);
   entry.etymology = oneLine(model.ety);
+  entry.related = {};
+  RELATED_LABELS.forEach(l => { const words = oneLine((model.related || {})[l]); if (words) entry.related[l] = words; });
 }
 
 function resortEntries() {
@@ -1659,7 +1670,8 @@ async function openEditor(entry) {
       <div class="add-pos">
         <button type="button" id="addPos">+ add part of speech</button>
         <span id="posPicker" style="display:none">${posSelectHtml('n.').replace('class="posSel"', 'id="newPos"')} <button type="button" id="posOk">Add</button></span>
-      </div>`;
+      </div>
+      ${RELATED_LABELS.map(l => `<label>${l} <span class="muted">(optional)</span></label><input class="fRelated" data-label="${l}" value="${esc((model.related || {})[l] || '')}" placeholder="word, another word">`).join('')}`;
   }
 
   function collect() {
@@ -1667,6 +1679,8 @@ async function openEditor(entry) {
     model.term = document.getElementById('fTerm').value;
     model.pron = document.getElementById('fPron').value;
     model.ety = document.getElementById('fEty').value;
+    model.related = {};
+    formView.querySelectorAll('.fRelated').forEach(i => { model.related[i.dataset.label] = i.value; });
     formView.querySelectorAll('.sec').forEach(secEl => {
       const s = model.sections[+secEl.dataset.s];
       s.pos = secEl.querySelector('.posSel').value;

@@ -1265,7 +1265,7 @@ editor-in-teef (n.) - the head editor of a dental magazine
 
 ---------------------------------------------
 edophypad kid (n.) - someone who is habitually on a portable computing device during marching band rehearsal
-- Etymology: from "eight-to-five" + "ipad kid"
+Etymology: from "eight-to-five" + "iPad kid"
 ---------------------------------------------
 
 effective annealism (n.) - movement that seeks to maximize the good of homogeneous materials
@@ -1867,7 +1867,7 @@ honkrs (adj.) - being in honors, but actually being dumb (like me)
 ---------------------------------------------
 hoosted (adj.) - coated or dipped in honey
 
-Derived Terms - copiously hoosted
+Derived Terms: copiously hoosted
 ---------------------------------------------
 
 horlage / orloge / orlage (n.) - the process of reading or interpreting an analog clock
@@ -3107,7 +3107,7 @@ seil / seyl (inter.) - 1. an exclamation of triumph
 
 ---------------------------------------------
 seriohs (adj.) - emphatic of serious
-- derived terms - seriohsly
+Derived Terms: seriohsly
 ---------------------------------------------
 
 sesettaphiliac (n.) - a person who really likes the '6-7' meme

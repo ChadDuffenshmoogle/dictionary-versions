@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1714 - December 26, 2026 01:53 PM CT
+UNICYCLIST DICTIONARY v1715 - December 26, 2026 09:01 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1859,6 +1859,8 @@ hoghouse (n.) - a domicile for swine, often constructed with various planks, sto
 hoink (ono.) - goose and pig sound as one
 
 holgunx / holgunck (n.) - a creature with a leg of fowl, two duck wings, claws of a bat, and no other external organs
+
+holidy (adj.) - festive
 
 honkrs (adj.) - being in honors, but actually being dumb (like me)
 

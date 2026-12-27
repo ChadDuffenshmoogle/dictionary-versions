@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1717 - December 27, 2026 05:25 PM CT
+UNICYCLIST DICTIONARY v1717 - December 27, 2026 05:26 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1752,7 +1752,10 @@ Googlechatblatt Paradox (n.) - when a Googlechatblatt is shared online, keying G
 
 Goople (p.n.) - nickname for Google AI Overview / Gemini, especially when it says something dumb
 
+---------------------------------------------
 gooplify (v.) - to do an ai injection
+Etymology: to cause Goople-like hallucinations
+---------------------------------------------
 
 GooSable (p.n.) - Dusable when the geese have taken over
 

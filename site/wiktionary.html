@@ -1119,7 +1119,7 @@ function entryBodyHtml(e) {
     html += '<ol class="defs">' + sec.defs.map(d =>
       `<li>${linkify(d.text, e.term)}${(d.examples || (d.example ? [d.example] : [])).map(x => `<div class="example">${boldSelf(linkify(x, e.term), e.term)}</div>`).join('')}</li>`).join('') + '</ol>';
   });
-  ['Synonyms', 'Antonyms', 'Derived Terms'].forEach(label => {
+  ['Synonyms', 'Antonyms', 'Derived Terms', 'See Also'].forEach(label => {
     const words = (e.related || {})[label];
     if (words) html += `<h3 class="sub">${label}</h3><p>${linkify(words, e.term)}</p>`;
   });
@@ -1397,7 +1397,7 @@ function parseEntryLine(line) {   // -> {term, pos, def} or null
   return null;
 }
 function isSkipLine(t) {
-  return /^(etymology|derived terms|notes|ex|examples?|pronunciation|synonyms?|antonyms?)\s*:/i.test(t) || /^-\s/.test(t) || /^\d+\.\s/.test(t);
+  return /^(etymology|derived terms|see also|notes|ex|examples?|pronunciation|synonyms?|antonyms?)\s*:/i.test(t) || /^-\s/.test(t) || /^\d+\.\s/.test(t);
 }
 function stripCR(l) { return l.replace(/\r$/, ''); }
 
@@ -1457,7 +1457,7 @@ function parseBlock(rawLines) {
       if (sense) { sense.examples.push(m[1].trim()); last = 'ex'; } else bad = true;
       continue;
     }
-    if (/^(?:-\s*)?(derived terms|synonyms?|antonyms?|notes)\s*:/i.test(line)) { bad = true; continue; }
+    if (/^(?:-\s*)?(derived terms|see also|synonyms?|antonyms?|notes)\s*:/i.test(line)) { bad = true; continue; }
     if (cur && (m = /^(\d+)\.\s+(.*)$/.exec(line))) {
       sense = { text: m[2].trim(), examples: [] }; cur.defs.push(sense); last = 'def'; continue;
     }

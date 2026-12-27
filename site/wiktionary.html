@@ -260,6 +260,7 @@ function entryTexts(e) {
   if (!e.senses || !e.senses.length) return [e.etymology, e.definition].filter(Boolean);
   const out = [];
   if (e.etymology) out.push(e.etymology);
+  Object.values(e.related || {}).forEach(words => out.push(words));   // synonyms, antonyms, derived terms
   e.senses.forEach(s => s.defs.forEach(d => {
     out.push(d.text);
     (d.examples || (d.example ? [d.example] : [])).forEach(x => out.push(x));
@@ -1112,6 +1113,10 @@ function entryBodyHtml(e) {
     if (sec.pos && sec.pos !== '(no pos)') html += `<div class="pos-heading">${esc(sec.pos)}</div>`;
     html += '<ol class="defs">' + sec.defs.map(d =>
       `<li>${linkify(d.text, e.term)}${(d.examples || (d.example ? [d.example] : [])).map(x => `<div class="example">${boldSelf(linkify(x, e.term), e.term)}</div>`).join('')}</li>`).join('') + '</ol>';
+  });
+  ['Synonyms', 'Antonyms', 'Derived Terms'].forEach(label => {
+    const words = (e.related || {})[label];
+    if (words) html += `<h3 class="sub">${label}</h3><p>${linkify(words, e.term)}</p>`;
   });
   return html;
 }

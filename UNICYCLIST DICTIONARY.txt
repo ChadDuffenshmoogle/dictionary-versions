@@ -2126,7 +2126,7 @@ Krismaslock (n.) - Holiday oriented software written in Julia
 
 krog (v.) - to vend food and other goods
 
-kwikwi (inter.) - onomatopoeia of something moving briskly
+kwikwi (ono.) - onomatopoeia of something moving briskly
 
 L + golden ratio (expr.) - when a reply has approximately 1.618 times more likes than the original post 
 
@@ -3400,7 +3400,7 @@ Spwignature (n.) - how one signs the Spwend Spewser Spwicense Aspweement
 
 squarehouse (n.) - an area that matches a person's  lack of expertise.
 
-squesch (inter.) - onomatopoeia of vaseline hitting a surface, or of vaseline being squished
+squesch (ono.) - onomatopoeia of vaseline hitting a surface, or of vaseline being squished
 
 squididdle (?) - undefined
 

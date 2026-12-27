@@ -96,6 +96,8 @@
   #sidebar ul { list-style:none; margin:0; padding:0; }
   #sidebar li { margin-bottom:5px; }
   #sidebar .chev { display:none; }
+  .coined-link { margin:6px 2px 0 2px; font-size:0.7rem; opacity:0.55; }
+  .coined-link a { color:var(--muted); }
   .cat-box { border:1px solid var(--line); background:var(--panel); margin-top:20px; padding:6px 12px; font-size:0.9rem; }
   @media (max-width:700px) {
     .layout { display:block; }
@@ -1104,6 +1106,9 @@ function showLetter(letter) {
   wireBulk();
 }
 
+// The Unicyclist dictionary channel; a word's saved message id goes after it to link to the post that coined it.
+const DISCORD_CHANNEL = 'https://discord.com/channels/1050191625508364339/1230001194785701939';
+
 function entryBodyHtml(e) {
   const secs = e.senses && e.senses.length ? e.senses : [{ pos: e.pos, defs: [{ text: e.definition, examples: [] }] }];
   let html = '';
@@ -1265,7 +1270,8 @@ function showEntry(term) {
         .sort((a, b) => a.label.localeCompare(b.label, undefined, { sensitivity: 'base' }))
         .map((c, i) => `${i ? ' · ' : ''}<a href="${c.href}">${esc(c.label)}</a>`).join('')}
       <div id="catEdit" class="cat-edit"></div>
-    </div>`;
+    </div>
+    ${e.message_id ? `<p class="coined-link"><a href="${DISCORD_CHANNEL}/${encodeURIComponent(e.message_id)}" target="_blank" rel="noopener">View original coinage message in Discord</a></p>` : ''}`;
   renderCatEdit(e);
   if (navDir) {
     view.classList.remove('anim-next', 'anim-prev');

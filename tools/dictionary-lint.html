@@ -75,13 +75,13 @@ function partition(str, sep) {
   return [str.slice(0, i), sep, str.slice(i + sep.length)];
 }
 
-const METADATA_LABELS = ['etymology', 'derived terms', 'synonym', 'synonyms', 'ex', 'example', 'notes', 'antonym', 'antonyms', 'pronunciation'];
+const METADATA_LABELS = ['etymology', 'derived terms', 'see also', 'synonym', 'synonyms', 'ex', 'example', 'notes', 'antonym', 'antonyms', 'pronunciation'];
 
 function isMetadataLine(line) {
   const stripped = line.trim();
   const label = stripped.replace(/:$/, '').toLowerCase();
   if (METADATA_LABELS.includes(label)) return true;
-  if (/^(etymology|derived terms|synonym|synonyms|ex|example|notes|antonym|antonyms|pronunciation):/i.test(stripped)) return true;
+  if (/^(etymology|derived terms|see also|synonym|synonyms|ex|example|notes|antonym|antonyms|pronunciation):/i.test(stripped)) return true;
   if (/^\([^)]{1,12}\)\.?$/.test(stripped)) return true;
   if (/^[a-zA-Z\-']+\)$/.test(stripped)) return true;
   return false;
@@ -129,7 +129,7 @@ function collectContinuation(blockLines, startIdx) {
     const nxt = blockLines[j];
     if (!nxt) { j++; continue; }
     const nxtUnbulleted = nxt.replace(/^-\s*/, '');
-    if (/^(etymology|ex|example|synonym|synonyms|antonym|antonyms|derived terms|notes|pronunciation)\b/i.test(nxtUnbulleted)) break;
+    if (/^(etymology|ex|example|synonym|synonyms|antonym|antonyms|derived terms|see also|notes|pronunciation)\b/i.test(nxtUnbulleted)) break;
     const lower = nxt.toLowerCase();
     if (/^\([^)]{1,12}\)\.?$/.test(nxt) ||
         ['noun', 'verb', 'adjective', 'adverb', 'interjection', 'pronoun', 'preposition'].includes(lower)) {
@@ -281,7 +281,7 @@ function styleIssues(text) {
       else if (/^- Example: \*[^*]+\*$/.test(line)) found.stars.push(`${term}: ${line.slice(11, 71)}`);
     } else if (/^(-\s*)?["“'‘]/.test(line)) {
       found.example.push(`${term}: ${line.slice(0, 60)}`);
-    } else if (/^-\s/.test(line) && !/^-\s*(derived terms|synonyms?|antonyms?|notes):/i.test(line)) {
+    } else if (/^-\s/.test(line) && !/^-\s*(derived terms|see also|synonyms?|antonyms?|notes):/i.test(line)) {
       found.dash.push(`${term}: ${line.slice(0, 60)}`);
     }
 

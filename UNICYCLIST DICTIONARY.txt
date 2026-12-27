@@ -311,7 +311,7 @@ baceggchecrois (n.) - a breakfast sandwich with bacon, egg, and a chee, on a cro
 
 baceggchemuff (n.) - a breakfast sandwich with bacon, egg, and a chee, on an english muffin
 
-baceggchequall (n.) - baceggchecrois served by <@1464341184016285800> (Qdoba exclusive)
+baceggchequall (n.) - baceggchecrois served by Quallzy (Qdoba exclusive)
 
 baceggchevator (n.) - bacon egg and a chee in an elevator (bun is irrelevant)
 

@@ -2493,7 +2493,7 @@ numbered (adj.) - mathematically competent or skilled
 Etymology: equivalent of 'lettered' for literacy
 ---------------------------------------------
 
-numerical occurence (n.) - a phenomenon where a large, even, or otherwise interesting or unusual number occurs in real life, aside from pure mathematical contrivance.
+numerical occurrence (n.) - a phenomenon where a large, even, or otherwise interesting or unusual number occurs in real life, aside from pure mathematical contrivance.
 
 numerity (n.) - numerousness, number
 

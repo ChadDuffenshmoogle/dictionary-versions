@@ -293,6 +293,7 @@ dead horse in your Patc
 dead horse is aliverspi
 dead horse is cast
 Declism
+Delaware mouse whom of
 Delaware mouth Carolifi
 deliveringitos
 delives
@@ -1116,6 +1117,7 @@ ncrat lou caltush
 ne Flane
 nelpple
 ng wa rot
+ngle
 nnecon fler
 noisce
 nomprect
@@ -1514,6 +1516,7 @@ ceggchebag | eggchebag
 cette | et cetter
 ch billiterate | skilliterate
 ch of sand
+chebi | seggchebisc
 checrois | eggchecrois
 ched | chee
 cheeburger | cheeburber
@@ -2201,6 +2204,7 @@ pourtfolm | Shourtfolm
 pressenge | messenge
 proink | sproinks
 protozooglio | protozoog
+pshake | hipshake
 Pside | K. K. Psider
 purello | spurello
 q'de | de
@@ -2535,4 +2539,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1716|ai injection / aii", "recial", "CASILY", ["iceased", "weemy"]] ---
+--- Seed: ["1717|gooplify", "Delaware mouse whom of", "ngle", ["pshake", "chebi"]] ---

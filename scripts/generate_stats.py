@@ -526,7 +526,7 @@ def _is_metadata_line(line):
 
 
 def _make_entry(term, pos, definition):
-    return {"term": term, "etymology": "", "pronunciation": "",
+    return {"term": term, "etymology": "", "pronunciation": "", "related": {},
             "sections": [{"pos": pos, "defs": [{"text": definition, "examples": []}]}]}
 
 
@@ -553,6 +553,7 @@ def _parse_block_structured(block_lines):
     last = None
     ety = []
     pron = ""
+    related = {}   # "Synonyms" / "Antonyms" / "Derived Terms" -> the words listed after it
 
     for line in block_lines:
         if not line:
@@ -571,7 +572,14 @@ def _parse_block_structured(block_lines):
             else:
                 last = "other"
             continue
-        if re.match(r"^(?:-\s*)?(derived terms|synonyms?|antonyms?|notes)\s*:", line, re.IGNORECASE):
+        m = re.match(r"^(?:-\s*)?(derived terms?|synonyms?|antonyms?)\s*:\s*(.*)$", line, re.IGNORECASE)
+        if m:
+            label = {"d": "Derived Terms", "s": "Synonyms", "a": "Antonyms"}[m.group(1)[0].lower()]
+            words = m.group(2).strip()
+            if words:
+                related[label] = f"{related[label]}, {words}" if label in related else words
+            last = "other"; continue
+        if re.match(r"^(?:-\s*)?notes\s*:", line, re.IGNORECASE):
             last = "other"; continue
         m = re.match(r"^(\d+)\.\s+(.*)$", line)
         if cur is not None and m:
@@ -619,7 +627,7 @@ def _parse_block_structured(block_lines):
     if not term or not sections:
         return None
     return {"term": term, "sections": sections,
-            "etymology": " ".join(e for e in ety if e).strip(), "pronunciation": pron}
+            "etymology": " ".join(e for e in ety if e).strip(), "pronunciation": pron, "related": related}
 
 
 def _process_block(results, block_lines):
@@ -942,7 +950,13 @@ def build_dictionary_pdf(rows, out_path, version_label):
             parts.append((pos + " " if pos else "") + meaning)
         if ety_markup:                            # no part of speech at all, so it goes after the headword
             text += ety_markup
-        return text + " " + " &mdash; ".join(parts) if parts else text
+        if parts:
+            text += " " + " &mdash; ".join(parts)
+        for label in ("Synonyms", "Antonyms", "Derived Terms"):     # shown last, with the label in bold
+            words = (r.get("related") or {}).get(label)
+            if words:
+                text += f" <b>{label}:</b> {linkify(words, r['term'])}"
+        return text
 
     entries = sorted((r for r in rows if r["primary"]), key=lambda r: sort_key_ignore_punct(r["term"]))
 
@@ -1412,7 +1426,7 @@ def main():
         if not e or not e["sections"]:
             return {"term": t, "pos": "(no pos)", "pos_list": ["(no pos)"], "tags": [],
                     "definition": "(definition not parsed -- see raw file)",
-                    "senses": [], "pronunciation": "", "etymology": ""}
+                    "senses": [], "pronunciation": "", "etymology": "", "related": {}}
         senses, pos_list, tags = [], [], []
         for s in e["sections"]:
             labels, stags = _split_pos(s["pos"])
@@ -1435,7 +1449,7 @@ def main():
                 lines.append(s["defs"][0]["text"])
         return {"term": t, "pos": " / ".join(pos_list), "pos_list": pos_list, "tags": tags,
                 "definition": "\n".join(lines), "senses": senses,
-                "pronunciation": e["pronunciation"], "etymology": e["etymology"]}
+                "pronunciation": e["pronunciation"], "etymology": e["etymology"], "related": e["related"]}
 
     # A word with several parts of speech is ONE word in total_entries and
     # letter_counts, but is counted under EACH of its parts of speech here.

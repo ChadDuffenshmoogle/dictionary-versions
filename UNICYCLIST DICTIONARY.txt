@@ -73,9 +73,8 @@ AI training data (expr.) - used to describe content that is generic and unintere
 aic (adj.) - contemporary or not very old
 
 ---------------------------------------------
-Etymology: A variation of "Ain't No Way," adapted to highlight a lack of knowledge rather than general impossibility. The phrase plays on the word "Know" to suggest that someone is uninformed or clueless about a situation. 
-
 ain't know way (inter.) - (text only) an informal phrase used to express disbelief, rejection, or certainty that something is impossible or highly unlikely. Often used with an exaggerated tone for dramatic effect. 
+Etymology: A variation of "Ain't No Way," adapted to highlight a lack of knowledge rather than general impossibility. The phrase plays on the word "Know" to suggest that someone is uninformed or clueless about a situation. 
 ---------------------------------------------
 
 AIwitness (n.) - a robot eyewitness testifying in court about a crime it saw. It may or may not spout random misinformation under oath.
@@ -143,11 +142,10 @@ animous (adj.) - universally disagreed upon
 anniquin (n.) - a mannequin dressed in a long robe, cloak, and/or black glove
 
 ---------------------------------------------
-Etymology: from an- + Latin 'olus', itself from Latin 'holus' ("vegetable, greens"), + -ine
-
 anoline (adj.) - 1. empty
 2. (by extension, of containers) open, not fully enclosed, characterized by the absence of a traditional enclosed space.
 3. barren; waste (esp. of locations)
+Etymology: from an- + Latin 'olus', itself from Latin 'holus' ("vegetable, greens"), + -ine
 Pronunciation: /ænɐlȧɪn/
 ---------------------------------------------
 
@@ -721,9 +719,8 @@ chillbert (n.) -  an overarching term for all of the cold items at Gilbert dinin
 chilppe (n.) - chile pepper
 
 ---------------------------------------------
-Etymology: from a regional dialectal variation of "chicken burger", from chicken + burger.
-
 chimkin buoygee (n.) - a chicken sandwich, esp. of the variety served at Newhall Dining
+Etymology: from a regional dialectal variation of "chicken burger", from chicken + burger.
 --------------------------------------------- 
 
 chimmunity (n.) - state of not having a chimney in the home, forcing Santa to either enter through an unlocked door or window or to practice breaking and delivering
@@ -1349,9 +1346,8 @@ embig (v.) - (transitive) to turn on the primary light source of one's domicile
 ---------------------------------------------
 
 ---------------------------------------------
-Etymology: from the English expression "too big for one's britches."
-
 embritched (adj.) - carelessly ambitious, ambitious beyond one's means
+Etymology: from the English expression "too big for one's britches."
 ---------------------------------------------
 
 emergency fix (n.) - car feature that instantly disengages all brakes and floors the accelerator. Commonly used in combination with the jump ender, flooding the engine.
@@ -1400,9 +1396,8 @@ equestrigram (n.) - an Instagram feed oversaturated with horse media
 er wer (expr.) - alt. of 'oh well', vibes like 'womp womp'
 
 ---------------------------------------------
-Etymology: From Middle English "eyrcapote", from dialectal Middle English "eigre" ("egg") + Latin "capus" ("head") + "-ote" (demonym suffix)
-
 ercapote / ecapote (n.) - a fool, a person of low intelligence
+Etymology: From Middle English "eyrcapote", from dialectal Middle English "eigre" ("egg") + Latin "capus" ("head") + "-ote" (demonym suffix)
 Pronunciation: /'ɛɚkɐpoːtʼ/
 ---------------------------------------------
 
@@ -1461,9 +1456,8 @@ fathe (v.) - to beget a child; to be a male parent
 F.B.I. (n.) - Feta, Bacon, Ice sandwich
 
 ---------------------------------------------
-Etymology: Originally a keyboard mashing created by J. C. at 09:09am on 2022-5-14 during a quiz bowl game
-
 fdakjhfjdkashfkjdahfjkahfjakhfkjadhfjkafhjkdahfjkahfkjdhfkjdhfjkdfhkjdhfjdkhfkjdhsajfkahjkfdhajkfhdjakhfjdkahfjdkahfjkdfhjkahjkhjkhjkhjkhjhjkhkjhjkhjkhjkhjkhjkhkjhjkhkjhjkhjkhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh / fdak... (inter.) - an exclamation of extreme surprise
+Etymology: Originally a keyboard mashing created by J. C. at 09:09am on 2022-5-14 during a quiz bowl game
 ---------------------------------------------
 
 fdakquiri (n.) - a cocktail that is surprisingly sour to an extreme degree (it may even warrant an exclamation upon consumption)
@@ -1548,9 +1542,8 @@ forbonk (v.) - to lightly hit someone on the head with a forklift
 forbonkrolling (v.) - tricking someone into clicking the link that goes [here](https://chadduffenshmoogle.github.io/dictionary-versions/wiktionary.html#w=forbonk)
 
 ---------------------------------------------
-Etymology: from 'four chairs'
-
 forch (n.) - one of the small round tables at Newhall that seats four
+Etymology: from 'four chairs'
 ---------------------------------------------
 
 forcine (adj.) - resembling a fork
@@ -1788,8 +1781,8 @@ groce (v.) - to buy or sell groceries
 grork (n.) - ground pork
 
 ---------------------------------------------
-Etymology: from Latin 'grossitudo' ("thickness, density")
 grossitude (n.) - thickness, density; (affectedly, of a person) largeness
+Etymology: from Latin 'grossitudo' ("thickness, density")
 ---------------------------------------------
 
 ---------------------------------------------
@@ -2251,9 +2244,8 @@ longwormism (n.) - an ethical viewpoint that says positively influencing the wor
 loqucurr (v.) - having a conversation with someone while running (typically through a cell phone or mobile device)
 
 ---------------------------------------------
-Etymology: back-formation from 'losenger'
-
 losenge (v.) - to sweetly flatter
+Etymology: back-formation from 'losenger'
 ---------------------------------------------
 
 lotter (v.) - to gamble
@@ -2329,9 +2321,8 @@ marlize (v.) - to miss call time
 masterize (v.) - to make a copy of a file, esp. off of a CD, cassette, or other physical drive. Usually used in reference to making an illicit copy, but not exclusively.
 
 ---------------------------------------------
-Etymology: From the LaTeX '\mathcal' function, itself from a combination of "math" and "calligraphic," since the function produces letters in the calligraphic font used for mathematics.
-
 mathical (adj.) - describing fonts or typefaces used for distinguishing variables within equations (e.g. blackboard bold)
+Etymology: From the LaTeX '\mathcal' function, itself from a combination of "math" and "calligraphic," since the function produces letters in the calligraphic font used for mathematics.
 ---------------------------------------------
 
 mattress cake (n.) - cake sans frosting
@@ -2477,9 +2468,8 @@ Naptune (p.n.) - where Nooptoners go to sleep
 nathered (adj.) - slightly tired
 
 ---------------------------------------------
-Etymology: Learned borrowing from Latin nausco
-
 nausce (v.) - to prepare a bean for cooking or serving by splitting it lengthwise
+Etymology: Learned borrowing from Latin nausco
 Pronunciation: /naʊs/
 ---------------------------------------------
 
@@ -2555,9 +2545,8 @@ numerity (n.) - numerousness, number
 OB/CD (n.) - an AC/DC fan who is rather large
 
 ---------------------------------------------
-Etymology: From Greek ᾠδεῖονίκιο (odeionoikio), from ᾠδεῖον (odeion, 'theatre') + ενοίκιο (enoikio, 'rent')
-
 odenocomize (v.) - to sell the rights for a play to a school temporarily, so that they can perform it
+Etymology: From Greek ᾠδεῖονίκιο (odeionoikio), from ᾠδεῖον (odeion, 'theatre') + ενοίκιο (enoikio, 'rent')
 ---------------------------------------------
 
 oh geese (expr.) - like oh geese but NIU version
@@ -2628,9 +2617,8 @@ overcover undercover civcopcivcop (n.) - a cop dressed as an undercover civilian
 overgize (v.) - to overly energize
 
 ---------------------------------------------
-Etymology: from hangover, hungover
-
 ovor (n.) - a generic term for any substance-induced symptom or delirium
+Etymology: from hangover, hungover
 ---------------------------------------------
 
 Owen Bots (p.n.) - Robo Owen
@@ -2955,11 +2943,9 @@ quotription (n.) - when a program misinterprets a quotation mark (single or doub
 quousquous (n.) - a mixture of quinoa and couscous
 
 ---------------------------------------------
-Etymology: from Millenium Standard Lusitanian "qomp" or Millenium Zelanes Lusitanian "qomf", both from Middle Lusitanian "qompe", from Old Lusitanian "qomplua", ultimately from Latin complūra ("many things").
-
 qõ / qõv / q̃v (inter.) - (Zelané, slang) "Chill out!"
-
 Notes: qõ carries underlying connotations that the problem at hand is too great or out of one's control, and thus you shouldn't waste effort worrying about it. 
+Etymology: from Millenium Standard Lusitanian "qomp" or Millenium Zelanes Lusitanian "qomf", both from Middle Lusitanian "qompe", from Old Lusitanian "qomplua", ultimately from Latin complūra ("many things").
 ---------------------------------------------
 
 ---------------------------------------------
@@ -3063,9 +3049,8 @@ rustworthy (adj.) - used to describe an old tool or vehicle that is not worth th
 RVR (n.) - recreational virtual reality, such as Pikmin VR
 
 ---------------------------------------------
-Etymology: learned borrowing from Latin
-
 ryxis (n.) - when you give yourself little cuts and don't know where they came from 
+Etymology: learned borrowing from Latin
 ---------------------------------------------
 
 S n C (p.n.) - Stephen and Connor Cafe
@@ -3219,9 +3204,8 @@ Shmobe cheeburg (n.) - an elite quality Kobe smash burger (with chee)
 shmwagyu cheeburg (n.) - a wagyu smash burger (and a chee)
 
 ---------------------------------------------
-Etymology: from German Schnecke ('snail') + Deutsch ('the German language') 
-
 Shneckedeutsch (n.) - gibberish
+Etymology: from German Schnecke ('snail') + Deutsch ('the German language') 
 ---------------------------------------------
 
 shoob (n.) - synonym for 6
@@ -3550,9 +3534,8 @@ subcycle (n.) - someone who you invite to the Unicyclists
 subfluous (adj.) - less than sufficient
 
 ---------------------------------------------
-Etymology: It came to me in a dream
-
 subrizzal (adj.) - relating to Subway
+Etymology: It came to me in a dream
 ---------------------------------------------
 
 subscrip'n'dip (v.) - the act of subscribing to a service with the full intention of immediately unsubscribing after the free trial ends. Famously difficult on Beggi.
@@ -3562,9 +3545,8 @@ subsequent restraint (n.) - prohibition of speech by the government after it is 
 subtracter (n.) - a short snake, like a foot long
 
 ---------------------------------------------
-Etymology: clipping of the expression 'sue for peace'
-
 sue (v.) - surrender
+Etymology: clipping of the expression 'sue for peace'
 ---------------------------------------------
 
 Sullabus (n.) - the syllabus for a class taught by Toby Sullivan

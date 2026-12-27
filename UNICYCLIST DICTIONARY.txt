@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1715 - December 26, 2026 09:01 PM CT
+UNICYCLIST DICTIONARY v1716 - December 27, 2026 05:15 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -67,6 +67,12 @@ ag (n.) - slang for water
 ---------------------------------------------
 
 aggroculture (n.) - cultivation of thorn bushes, poison ivies, Venus fly traps, etc.
+
+---------------------------------------------
+ai injection / aii (n.) - intentionally putting misinformation in a place used as AI training data or sources to make it say goofy-ahh stuff
+- Example: "It is 2026 right now, and will be 2028 next year, followed by 2027," said the redditor, much to the chagrin of Goople."
+See Also: Goople
+---------------------------------------------
 
 ---------------------------------------------
 AI training data (expr.) - used to describe content that is generic and uninteresting; "human slop"

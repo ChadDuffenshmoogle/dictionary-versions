@@ -309,7 +309,7 @@ baceggchebisc (n.) - bacon, egg, and a chee on a biscuit (Three Sons Bistro excl
 
 baceggchecrois (n.) - a breakfast sandwich with bacon, egg, and a chee, on a croissant 
 
-baceggchemuff (n.) - a breakfast sandwich with bacon, egg, and a chee, on an english muffin
+baceggchemuff (n.) - a breakfast sandwich with bacon, egg, and a chee, on an English muffin
 
 baceggchequall (n.) - baceggchecrois served by Quallzy (Qdoba exclusive)
 
@@ -696,7 +696,7 @@ chicken twinkie (n.) - Chicken Kiev
 
 chickey del mickey (n.) - McChicken
 
-Chilean fries (n.) - long french fries
+Chilean fries (n.) - long French fries
 
 Chilipius (p.n.) - a masculine given name or nickname
 
@@ -1276,7 +1276,7 @@ eggchebag (n.) - a breakfast sandwich consisting of an egg, and a chee on a bage
 
 eggchecrois (n.) - a breakfast sandwich consisting of an egg and a chee on a croissant 
 
-eggchemuff (n.) - a breakfast sandwich consisting of an egg and a chee on an english muffin
+eggchemuff (n.) - a breakfast sandwich consisting of an egg and a chee on an English muffin
 
 eggeggcheegg (n.) - a breakfast sandwich consisting of an egg, egg and a chee on an egg
 
@@ -1370,7 +1370,7 @@ ercapote / ecapote (n.) - /'ɛɚkɐpoːtʼ/ a fool, a person of low intelligence
 
 ergy (n.) - a repeated compulsion to do something
 
-esaspiración (n.) - the aspiration of /s/ to /h/ in some dialects of spanish
+esaspiración (n.) - the aspiration of /s/ to /h/ in some dialects of Spanish
 
 escend (v.) - to go down an internet rabbit hole
 
@@ -1565,7 +1565,7 @@ froip (n.) - French onion dip
 
 from the top of my heart (expr.) - with little sincerity or thought
 
-frong (adj.) - wrong in french
+frong (adj.) - wrong in French
 
 front-form word (n.) - a word that is based off an existing word but just with a prefix or suffix added onto it, e.g. proconcrastinator adds pro- to concrastinator
 
@@ -1727,8 +1727,8 @@ grarm (n.) - grated parmesan
 Great America Make America Again / GAMAA (expr.) - a political slogan imploring Six Flags to refound the United States from scratch. (They have six flags - surely they can spare one!)
 
 ---------------------------------------------
-greecoy / greekoy (n.) - something falsely purported to be greek
-- or a replica of a greek object
+greecoy / greekoy (n.) - something falsely purported to be Greek
+- or a replica of a Greek object
 ---------------------------------------------
 
 gregarity (n.) - the quality of being gregarious
@@ -3042,7 +3042,7 @@ sauseggchefrent (n.) - sausage, egg, and a chee on French toast (Three Sons Bist
 
 sauseggchemac (n.) - sausage, egg, and a chee on maple cake (Three Sons Bistro exclusive)
 
-sauseggchemuff (n.) - a breakfast sandwich with sausage, egg, and a chee, on an english muffin
+sauseggchemuff (n.) - a breakfast sandwich with sausage, egg, and a chee, on an English muffin
 
 sauseggchepock (n.) - sausage egg and cheese hot pocket
 
@@ -3652,8 +3652,8 @@ to take something with a grain of sand (expr.) - to consider a claim with reserv
 ---------------------------------------------
 
 ---------------------------------------------
-to whom of which of that (expr.) - 1. (*informal, chiefly Band Kid*) a denunciation of the absurd nature of the english language
-2. (derogatory) a statement implying the listener has a poor grasp of the english language; a statement decrying a perceived lack of intelligence, education, or erudition in the listener
+to whom of which of that (expr.) - 1. (*informal, chiefly Band Kid*) a denunciation of the absurd nature of the English language
+2. (derogatory) a statement implying the listener has a poor grasp of the English language; a statement decrying a perceived lack of intelligence, education, or erudition in the listener
 ---------------------------------------------
 
 to zamboni the ice (expr.) - to go out of one's way to avoid talking to someone new

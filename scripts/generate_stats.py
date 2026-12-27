@@ -495,7 +495,7 @@ def _parse_entry_line(line):
 
 
 METADATA_LABELS = {
-    "etymology", "derived terms", "synonym", "synonyms",
+    "etymology", "derived terms", "synonym", "synonyms", "see also",
     "ex", "example", "notes", "antonym", "antonyms", "pronunciation",
 }
 
@@ -511,7 +511,7 @@ def _is_metadata_line(line):
     if label in METADATA_LABELS:
         return True
     if stripped.lower().startswith(
-        ("etymology:", "derived terms:", "synonym:", "synonyms:",
+        ("etymology:", "derived terms:", "synonym:", "synonyms:", "see also:",
          "ex:", "example:", "notes:", "antonym:", "antonyms:", "- example:",
          "pronunciation:")
     ):
@@ -553,7 +553,7 @@ def _parse_block_structured(block_lines):
     last = None
     ety = []
     pron = ""
-    related = {}   # "Synonyms" / "Antonyms" / "Derived Terms" -> the words listed after it
+    related = {}   # "Synonyms" / "Antonyms" / "Derived Terms" / "See Also" -> the words listed after it
 
     for line in block_lines:
         if not line:
@@ -572,9 +572,9 @@ def _parse_block_structured(block_lines):
             else:
                 last = "other"
             continue
-        m = re.match(r"^(?:-\s*)?(derived terms?|synonyms?|antonyms?)\s*:\s*(.*)$", line, re.IGNORECASE)
+        m = re.match(r"^(?:-\s*)?(derived terms?|synonyms?|antonyms?|see also)\s*:\s*(.*)$", line, re.IGNORECASE)
         if m:
-            label = {"d": "Derived Terms", "s": "Synonyms", "a": "Antonyms"}[m.group(1)[0].lower()]
+            label = {"de": "Derived Terms", "sy": "Synonyms", "an": "Antonyms", "se": "See Also"}[m.group(1)[:2].lower()]
             words = m.group(2).strip()
             if words:
                 related[label] = f"{related[label]}, {words}" if label in related else words
@@ -952,7 +952,7 @@ def build_dictionary_pdf(rows, out_path, version_label):
             text += ety_markup
         if parts:
             text += " " + " &mdash; ".join(parts)
-        for label in ("Synonyms", "Antonyms", "Derived Terms"):     # shown last, with the label in bold
+        for label in ("Synonyms", "Antonyms", "Derived Terms", "See Also"):     # shown last, with the label in bold
             words = (r.get("related") or {}).get(label)
             if words:
                 text += f" <b>{label}:</b> {linkify(words, r['term'])}"

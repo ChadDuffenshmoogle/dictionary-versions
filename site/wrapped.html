@@ -337,7 +337,7 @@ document.addEventListener('click', e => {
 let defs = null, pvEl = null, pvShowTimer = null, pvHideTimer = null, pvLink = null;
 async function loadDefs() {
   if (defs) return defs;
-  try { defs = (await (await fetch('stats.json', { cache: 'no-store' })).json()).definitions_by_length_asc || []; } catch (e) { defs = []; }
+  try { defs = (await (await fetch('stats.json', { cache: 'no-cache' })).json()).definitions_by_length_asc || []; } catch (e) { defs = []; }
   return defs;
 }
 function previewHtml(e) {

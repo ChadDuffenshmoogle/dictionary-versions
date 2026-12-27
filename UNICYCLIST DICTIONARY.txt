@@ -1186,8 +1186,8 @@ doct (v.) - to practice medicine
 ---------------------------------------------
 -dog / -dogg (suff.) - added to a clipping of a name to form a nickname
 
-Example: Finneas -> Finn-dog
-                   Connor -> Conn-dog
+- Example: Finneas -> Finn-dog
+- Example: Connor -> Conn-dog
 ---------------------------------------------
 
 don't break a leg / keep a leg (expr.) - phrase for wishing bad luck
@@ -1933,7 +1933,7 @@ If it ain't fixed, don't break it (expr.) - a common aphorism meaning you should
 ---------------------------------------------
 -ilk (suff.) - a suffix added after the first letter or syllable of the last word of the name of a beverage, to indicate that said beverage has been mixed with milk
 
-Examples: Gilk, Mountain Dilk, Dr. Pilk, Capri Silk, Orange Jilk
+- Example: Gilk, Mountain Dilk, Dr. Pilk, Capri Silk, Orange Jilk
 ---------------------------------------------
 
 illinoying (adj.) - a joking blend of Illinois and annoying, used to describe anything irritating in a very Illinois‑specific way

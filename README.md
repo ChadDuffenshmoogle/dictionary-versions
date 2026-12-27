@@ -28,20 +28,21 @@ flarmsday (n.) - the Thursday after a flarm
 - Example: "We always eat breakfast tacos on Flarmsday."
 ```
 
-- `Ety:`, `Etym:` or `Etymol:` work in place of `Etymology:`.
-- `Pron:` or `Pr:` work in place of `Pronunciation:`.
-- Related words get their own lines too, and show at the end of the entry on the wiki and in the PDF:
-
-  | Saved as | You can also type |
-  |---|---|
-  | `Synonyms:` | `Synonym:`, `Synon:`, `Syn:`, `Syns:`, `Same as:`, `Same:`, `AKA:` |
-  | `Antonyms:` | `Antonym:`, `Anton:`, `Ant:`, `Ants:`, `Opp:`, `Opps:`, `Opposite:`, `Opposites:`, `Opposite of:` |
-  | `Derived Terms:` | `Derived Term:`, `Derived Words:`, `Derived Forms:`, `Derived:`, `Derivatives:`, `Deriv:`, `Der:`, `Der. terms:`, `DT:` |
-  | `See Also:` | `See:`, `SA:`, `Cf:`, `Cross-reference:`, `Cross-ref:`, `Xref:`, `Compare:`, `Related:`, `Related to:`, `Related terms:` |
-
-  Capital letters don't matter, and most of them also work with a period or a dash instead of the colon (`Syn. flarm`).
 - More than one meaning? Add lines starting with `1.`, `2.`, …
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
+- Shorter names work too. The bot saves them under the full name:
+
+  | Saved as | Or type |
+  |---|---|
+  | `Etymology:` | `Ety`, `Etym`, `Etymol` |
+  | `Pronunciation:` | `Pr`, `Pron` |
+  | `Example:` | `Ex` |
+  | `Synonyms:` | `Syn`, `Same as`, `AKA` |
+  | `Antonyms:` | `Ant`, `Opp`, `Opposite` |
+  | `Derived Terms:` | `Derived`, `Deriv`, `Der`, `DT` |
+  | `See Also:` | `See`, `SA`, `Cf`, `Xref`, `Cross-ref`, `Compare`, `Related` |
+
+  Put a colon after the name. Capital letters don't matter, and most work as singular or plural.
 
 ## 2. Fix a word you already added
 

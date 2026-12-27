@@ -919,7 +919,7 @@ function paint() {
 async function main() {
   let stats;
   try {
-    const res = await fetch('stats.json', { cache: 'no-store' });
+    const res = await fetch('stats.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('stats.json not found (' + res.status + ')');
     stats = await res.json();
   } catch (e) {

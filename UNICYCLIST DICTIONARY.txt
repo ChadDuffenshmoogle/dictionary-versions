@@ -136,9 +136,10 @@ anniquin (n.) - a mannequin dressed in a long robe, cloak, and/or black glove
 ---------------------------------------------
 Etymology: from an- + Latin 'olus', itself from Latin 'holus' ("vegetable, greens"), + -ine
 
-anoline (adj.) - /ænɐlȧɪn/ empty
-  - (by extension, of containers) open, not fully enclosed, characterized by the absence of a traditional enclosed space.
-- barren; waste (esp. of locations)
+anoline (adj.) - 1. empty
+2. (by extension, of containers) open, not fully enclosed, characterized by the absence of a traditional enclosed space.
+3. barren; waste (esp. of locations)
+Pronunciation: /ænɐlȧɪn/
 ---------------------------------------------
 
 antagish (adj.) - displaying villainous tendencies
@@ -510,8 +511,8 @@ breaking and delivering (expr.) - when someone delivers a package by breaking in
 ---------------------------------------------
 
 ---------------------------------------------
-breal (adj.) - thick, slimy, and opaque
-- or, having a sleazy, languid character
+breal (adj.) - 1. thick, slimy, and opaque
+2. having a sleazy, languid character
 ---------------------------------------------
 
 breathgiving (adj.) - greatly lacking in awe; yawn-inducing
@@ -888,8 +889,8 @@ cousousousin (n.) - your 1st cousin's 1st cousin's 1st cousin from your cousousi
 Cpyryil (p.n.) - Cyril as a spiral; presumably during spaghettification
 
 ---------------------------------------------
-cracked on the lanes (expr.) - good at bowling
-- or, the state of which the lanes are literally damaged from excessive vertical force of the bowling ball landing on it
+cracked on the lanes (expr.) - 1. good at bowling
+2. the state of which the lanes are literally damaged from excessive vertical force of the bowling ball landing on it
 ---------------------------------------------
 
 ---------------------------------------------
@@ -988,9 +989,9 @@ Etymology: Learned borrowing from Latin cunicularius
 ---------------------------------------------
 
 ---------------------------------------------
-cunicule (n.) - bunny
-- (by analogy with cubicle) a small warren or cuniculary, especially one containing only one rabbit
-- (affectionate) a small or beloved miner
+cunicule (n.) - 1. bunny
+2. (by analogy with cubicle) a small warren or cuniculary, especially one containing only one rabbit
+3. (affectionate) a small or beloved miner
 ---------------------------------------------
 
 ---------------------------------------------
@@ -1708,8 +1709,9 @@ Goople (p.n.) - nickname for Google AI Overview / Gemini, especially when it say
 GooSable (p.n.) - Dusable when the geese have taken over
 
 --------------------------------------------- 
-goosh (n.) - /guʃ/ a term of endearment 
-- Alternately, a goose related exclamation, such as "Oh my goosh" in response to learning of dead geese
+goosh (n.) - 1. a term of endearment 
+2. a goose related exclamation, such as "Oh my goosh" in response to learning of dead geese
+Pronunciation: /guʃ/
 --------------------------------------------- 
 
 Goosq (p.n.) - male given first name

@@ -610,6 +610,7 @@ raine Alabama Northy
 Raisingles
 rbontalarm
 re's Estative
+recipritudio Glibli
 remove thoughba
 rgmateur
 rgument octuple
@@ -954,6 +955,7 @@ face
 Farightil
 fdhfjday
 ffwicappart
+flaceatanause
 fler
 Flift-perthabble
 Foroo
@@ -1421,6 +1423,7 @@ anes | ones
 anet | anes
 angles | eyeangles
 ani==bingo | bani==bingo
+anne | Ange
 annequin | anniquin
 anolineus | anoline
 antum | wuantum
@@ -1493,6 +1496,7 @@ bus Quall | Norahmbus Qualldrilateral
 butler | butle
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
 C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
+ca Again | Again
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
 calism | cyclexicalism
@@ -1612,6 +1616,7 @@ dwich | McKnuckleSandwich
 e 'thsma | the 'thsma
 e Alaskewnce | askewnce
 e certangle Conner
+e chase | the chase
 e early angry bush | ry bush
 e final | final
 e horse never civcop | horse never
@@ -1721,6 +1726,7 @@ f on | fo
 f tens of nones | tens of ones
 f the certainty | er the certainty
 fang | bang
+fectic | ectic
 ffective | effective annelism
 ffwich | waffwich
 fiction | fictionalism
@@ -1897,6 +1903,7 @@ kota New Jersey Florida | Dakota New Jersey Flori
 l cunnelism | cunnelism
 l ma! | LMAO
 labama Northy
+labus | abus
 land Rhode Islands | Island
 lanea | Mulanea
 lanes | anes
@@ -2026,6 +2033,7 @@ nlighting taco | lifting taco
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
 noun | nbun
+ns-on-the-core | corns-on-the-core
 ntalarm | antalarm
 ntasesquess | sesque
 ntershoob | intershoob
@@ -2452,6 +2460,7 @@ under the traprano | erthe
 unforcine | forcine
 unge
 uniculary | cuniculary
+Univer | s Univer
 Unlunchine | lunchin'
 unt of a kaboombafy | Boomba
 uorrel | quorrel
@@ -2522,4 +2531,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1714|underture", "lititions", "applooge", []] ---
+--- Seed: ["1715|holidy", "recipritudio Glibli", "flaceatanause", ["ns-on-the-core", "fectic", "ca Again", "Univer", "labus", "e chase", "anne"]] ---

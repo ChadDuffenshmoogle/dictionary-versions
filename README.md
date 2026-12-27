@@ -30,6 +30,16 @@ flarmsday (n.) - the Thursday after a flarm
 
 - `Ety:`, `Etym:` or `Etymol:` work in place of `Etymology:`.
 - `Pron:` or `Pr:` work in place of `Pronunciation:`.
+- Related words get their own lines too, and show at the end of the entry on the wiki and in the PDF:
+
+  | Saved as | You can also type |
+  |---|---|
+  | `Synonyms:` | `Synonym:`, `Synon:`, `Syn:`, `Syns:`, `Same as:`, `Same:`, `AKA:` |
+  | `Antonyms:` | `Antonym:`, `Anton:`, `Ant:`, `Ants:`, `Opp:`, `Opps:`, `Opposite:`, `Opposites:`, `Opposite of:` |
+  | `Derived Terms:` | `Derived Term:`, `Derived Words:`, `Derived Forms:`, `Derived:`, `Derivatives:`, `Deriv:`, `Der:`, `Der. terms:`, `DT:` |
+  | `See Also:` | `See:`, `SA:`, `Cf:`, `Cross-reference:`, `Cross-ref:`, `Xref:`, `Compare:`, `Related:`, `Related to:`, `Related terms:` |
+
+  Capital letters don't matter, and most of them also work with a period or a dash instead of the colon (`Syn. flarm`).
 - More than one meaning? Add lines starting with `1.`, `2.`, …
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
 

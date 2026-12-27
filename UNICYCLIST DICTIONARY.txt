@@ -1613,7 +1613,7 @@ the gansö center (n.) - the Convo Center when the roof has been claimed by the 
 
 garf (n.) - lasagna puke
 
-garignak (v.) - an utterance of ambiguity used to break the silence.
+garignak (n.) - an utterance of ambiguity used to break the silence.
 
 Gaussian Joe (n.) - a normal guy; his traits and opinions are symmetrically distributed between the highest and lowest extremes. He is also a fan of bells.
 
@@ -3447,7 +3447,7 @@ sticky wicket (n.) - another name for the sport Cricket
 
 stouffe (v.) - to store food in a freezer
 
-straight from the dead horse's mouth (n.) - information directly from an unreliable source
+straight from the dead horse's mouth (expr.) - information directly from an unreliable source
 
 straver (n.) - word invented for the sole purpose of saving a streak
 
@@ -3593,7 +3593,7 @@ tepor (n.) - a slight warmth
 
 thalque (v.) - odenocomize at an exorbitant rate, to odenocomize exorbitantly
 
-that ship has docked (n.) - an opportunity that was previously too late to benefit from is now available again, e.g. an annual scholarship
+that ship has docked (expr.) - an opportunity that was previously too late to benefit from is now available again, e.g. an annual scholarship
 
 there's more than one way to bake a horse (expr.) - alt. of 'there's more than one way to skin a cat'
 

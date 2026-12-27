@@ -515,7 +515,7 @@ if (matchMedia('(hover: hover)').matches) {   // skipped on phones and tablets, 
 // ---------- start ----------
 (async function init() {
   try {
-    const res = await fetch('stats.json', { cache: 'no-store' });
+    const res = await fetch('stats.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('stats.json not found (' + res.status + ')');
     entries = (await res.json()).definitions_by_length_asc || [];
   } catch (err) {

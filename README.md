@@ -14,7 +14,25 @@ Post the word in the Unicyclist dictionary channel using this format:
 word (n.) - what the word means
 ```
 
-- The part in parentheses is the part of speech: `n.` noun, `v.` verb, `adj.` adjective, `adv.` adverb, `p.n.` proper noun, `expr.` expression, and so on.
+- The part in parentheses is the part of speech:
+
+  | Saved as | Meaning | You can also type |
+  |---|---|---|
+  | `n.` | noun | `noun` |
+  | `p.n.` | proper noun | `proper noun`, `prop. n.` |
+  | `v.` | verb | `verb` |
+  | `adj.` | adjective | `adjective`, `a.` |
+  | `adv.` | adverb | `adverb` |
+  | `expr.` | expression | `expression`, `exp.`, `idiom` |
+  | `inter.` | interjection | `interjection`, `interj.`, `int.` |
+  | `acr.` | acronym | `acronym`, `acro.` |
+  | `abbr.` | abbreviation | `abbreviation` |
+  | `ono.` | onomatopoeia | `onomatopoeia` |
+  | `pron.` | pronoun | `pronoun` |
+  | `prep.` | preposition | `preposition` |
+  | `conjunction` | conjunction | `conj.` |
+
+  Capital letters, periods and spaces don't matter (`N`, `n` and `n.` are the same). Anything not in the chart, like `suff.` or `mass n.`, is saved exactly as typed. For more than one, put a comma, slash or plus sign between them: `adv., abbr.`
 - There must be a space before the `(` and a space, dash, space (` - `) after the `)`.
 
 The bot reacts with ✅ when the word is saved, or ❌ with a reason if something went wrong (for example, the word already exists).

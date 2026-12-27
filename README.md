@@ -47,6 +47,20 @@ flarmsday (n.) - the Thursday after a flarm
 
 **Edit your original Discord message.** The bot updates the entry to match, then shows ✅ for a few seconds. This works for words added after message editing was supported. Older words have to be fixed on the website (see section 5).
 
+### Add to anyone's word
+
+**Reply to the Discord message that coined the word** (the wiki page has a small link to it) with one or more of these lines:
+
+| Type this | To add |
+|---|---|
+| `Ex: a sentence` | An example (`Ex 2:` puts it under meaning 2) |
+| `+ another meaning` | A new meaning |
+| `(v.) - a meaning` | A meaning as another part of speech |
+| `Syn:` `Ant:` `Derived:` `See also:` | Related words |
+| `Etym:` or `Pron:` | An etymology or pronunciation, only if it has none yet |
+
+✅ means it was added. A reply never changes or deletes what's already there. If the message coined more than one word, put the word you mean on the first line. Editing or deleting your reply later doesn't change the entry, so fix mistakes on the wiki.
+
 ## 3. Zoogs: words without a meaning yet
 
 A **zoog** is a word someone thought of but hasn't defined. They're kept in the Zoogliography.

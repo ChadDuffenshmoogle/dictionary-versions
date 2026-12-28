@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1717 - December 27, 2026 05:26 PM CT
+UNICYCLIST DICTIONARY v1718 - December 27, 2026 07:36 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2197,6 +2197,8 @@ the La Barbar (p.n.) - the new protein bar from J. C.'s personal brand. Now in c
 ladde (v.) - to provide climbing assistance
 
 Lake Inferior (p.n.) - alternate name for Mille Lacs Lake
+
+languistics (n.) - study of linguine
 
 laptoff (n.) - a laptop when you don't know where it is
 

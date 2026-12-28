@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1720 - December 27, 2026 09:25 PM CT
+UNICYCLIST DICTIONARY v1721 - December 27, 2026 10:57 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2227,6 +2227,8 @@ lexplosion (n.) - an unyielding bombardment of new entries being coined in the U
 lexshot (v.) - to send someone a picture or screen shot of a dictionary entry (dic pic) or definition of a word, in order to clarify its meaning
 
 lifting taco (n.) - a dish made up of very heavy tacos skewered onto both ends of a metal bar
+
+light-mile (n.) - unit of time equaling the amount of time it takes light to travel one mile (~0.0000053682 seconds)
 
 lilypoid (n.) - a stylized depiction of a lilypad, especially in two dimensions
 

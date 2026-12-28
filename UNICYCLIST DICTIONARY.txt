@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1724 - December 27, 2026 11:50 PM CT
+UNICYCLIST DICTIONARY v1725 - December 28, 2026 12:39 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3013,6 +3013,8 @@ Etymology: recipient of a recipe
 recipritude (n.) - an attitude of polite acceptance in response to gratitude; epitomized by the phrase "You're welcome."
 
 recursive income (n.) - passive income that comes from selling a course about how to make passive income, telling people to sell a passive income course about selling a passive income course as a passive income source
+
+redoinder (n.) - a word in a faux-glish autozoog that does not contribute any original letters (ex. both 'bibless' and 'agelessly' in 'unrehensiblesslessnesse')
 
 Regretsgiving (p.n.) - a holiday where the entire purpose is to ruminate on your biggest regrets of the past year
 

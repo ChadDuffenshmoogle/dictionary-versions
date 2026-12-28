@@ -1363,6 +1363,7 @@ duellete
 herrilous
 playdation
 restuarium
+zeptors
 
 --- Rejected Predictions (too similar to an existing word) ---
 & Cefrod | butter & Cefrod

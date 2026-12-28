@@ -437,6 +437,7 @@ icer
 iche
 icon the table
 ie on hooses the car
+ille & Tree
 illswitchen
 ilosophft
 imchee-eyes
@@ -1157,6 +1158,7 @@ oomand Min
 oomprecrorktche
 oosoultard clunlyphelf
 oreggaillane-che fuble
+orrcormant
 orseggchee
 ortickee
 orty
@@ -1368,6 +1370,7 @@ evocated
 feuilles
 herrilous
 immunal
+midsagies
 papulters
 playdation
 restuarium
@@ -1388,6 +1391,7 @@ zeptors
 -crowave-distreakeeper | streakeeper
 -dayer | Daker
 -doba | dobia
+-hawfficer | yee-hawfficer
 -in-teef | editor-in-teef
 -rot | B.O.T
 . Pough | C. D. Pough
@@ -1598,6 +1602,7 @@ d boompah | aboompa
 d chee | chee
 d cluzzle | cluzzle
 d Cyclexicalism | cyclexicalism
+d horse | ad horses
 d horse dead horse
 d knife | anti beard knife
 d Montalarm | rbontalarm
@@ -1793,6 +1798,7 @@ gglegum | bugglegum
 ght from the chase | the chase
 giant | wagiant
 gific | ific
+gize | lize
 gler | fler
 gliothèque | zoogliothèque
 golpear | golpear el heno
@@ -1820,6 +1826,7 @@ heart | from the top of my heart
 hebag | e bag
 heburger | eburger
 hecheecrois | Frencheecrois
+hed dead horse is cast | dead horse is cast
 heea penappapppen | penpinappapppen
 heebun | burgcheebun
 heeburber | cheeburber
@@ -1934,6 +1941,7 @@ kaspoot | spoot
 Katter | Kit Katter
 Kens | tens
 kettle | he kettle Joe
+key decapote | my decapote
 khasia | carkhasia
 kill issue | krill issue
 kincomedioke | omedioke
@@ -2120,6 +2128,7 @@ olantea | alantea
 olific | colific
 olina | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ologist | aeologist
+olyjamorous | lyjamorous
 omatosomatiche | osomatosomatiche
 omba | bomba
 ombus | dian Borbrhombus
@@ -2353,6 +2362,7 @@ saspiración | esaspiración
 sault year | sault years
 sBorgborg | orgborg
 scfila | tsscfila
+schlort | schlorg
 sconsignifia | signifia
 Scorches | scorchee
 scravenge | scravenger
@@ -2473,6 +2483,7 @@ todeautogooz | autogooz
 tombplacebogus | placebogus
 tone | tobe
 toner | ioner
+top of tens | of tens
 touffe | stouffe
 tradamus | Postradamus
 train | contraindict
@@ -2586,4 +2597,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1721|light-mile", "irge", "egabler", ["ippingles", "ivilicoveringles", "iving", "ingle", "nchine", "ter & quarter", "side joke", "ley's Law", "purpose", "dged", "stablesquipedantifound", "gain"], "evocated"] ---
+--- Seed: ["1722|sauseggchesauseggchecrois", "ille & Tree", "orrcormant", ["-hawfficer", "schlort", "hed dead horse is cast", "key decapote", "olyjamorous", "gize", "d horse", "top of tens"], "midsagies"] ---

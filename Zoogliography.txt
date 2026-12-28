@@ -401,6 +401,7 @@ ggeggchebun
 Gilbert care Washington
 gilburgequent Day
 gilburgmate
+giliption
 gist
 gJ.C. L.A B.A.M.F
 glopedian Joe
@@ -950,6 +951,7 @@ esourge
 estichievertaling
 euvre onioniall
 ew wilistande
+exasey ka Newsket
 eximedis
 exoocobee
 eyes
@@ -1467,6 +1469,7 @@ baceggchefrent | sauseggchefrent
 baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bama Northe | labama Northy
+bama Norther at a feath | bama Northe
 bble | able
 bbler | gibbler
 beard knife | ard knife
@@ -1645,11 +1648,13 @@ echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 echerplyrizzler | izzle
 eckleSandwich | dwich
+ecoding | dysvibecoding
 ecorous | Indecorous
 ecroing | useggchecroingby
 ecrois | crois
 ecrois'wich | crois
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
+ed, don't carpent | carpent
 edale | skedale
 edia | adia
 edient | ingredient
@@ -1738,6 +1743,7 @@ fiction | fictionalism
 final | the final boss
 foobrepploozonioccior | brepp
 for tozarkle | tozar
+forcone | forcine
 forlornes | lorne
 fort | dort
 forth-of-age | of-age
@@ -1858,6 +1864,7 @@ iogyundwasposeyeeptunde | spose
 iont | ions
 ious | eous
 ip'n'dip | prescrip'n'dip
+ipedontapontaining | aining
 irambus | enirambus
 ircusized | Circusized
 irds with detriments | friends with detriments
@@ -2151,6 +2158,7 @@ otten World | en World
 ounce | hunce
 ounge | ounce
 ouphemiclor | hemiclor
+oursse | Moursse
 ourtfolm | pourtfolm
 ousin | cousousin
 out-down | shout-down
@@ -2202,6 +2210,7 @@ pose | lose
 Poughba | D. P'Doughba
 pourtfolm | Shourtfolm
 pressenge | messenge
+pring | ering
 proink | sproinks
 protozooglio | protozoog
 pshake | hipshake
@@ -2416,6 +2425,7 @@ throwdee | Schrowdee
 thuania-centric | lithuania-centric
 Thup | thop
 ti bear | anti beard knife
+tial | cial
 tion
 tiplier | multiplier
 titodezoog | de-zoog
@@ -2539,4 +2549,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1717|gooplify", "Delaware mouse whom of", "ngle", ["pshake", "chebi"]] ---
+--- Seed: ["1718|languistics", "giliption", "exasey ka Newsket", ["bama Norther at a feath", "ecoding", "oursse", "tial", "ed, don't carpent", "ipedontapontaining", "pring", "forcone"]] ---

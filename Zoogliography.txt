@@ -477,6 +477,7 @@ Lake Great Americated
 ld's in the bed
 lexicolantea
 lexicontraverbous
+lgia
 lighter & Durr & Durr
 lititions
 llinois Vermontagish
@@ -935,6 +936,7 @@ ead ho candery
 eanche
 eeficcebuser
 egabler
+egarrompravcanal
 egne
 eicard
 el a se untead
@@ -1370,6 +1372,7 @@ zoostrainio
 złotautent
 
 --- Predicted English Word ---
+alefisk
 anneadies
 bloaterfillsitestometer
 bomblors
@@ -1454,6 +1457,7 @@ zoogzoogey
 's mous | mous
 't know way | ain't know way
 't look a dead horse | Don't look a dead horse in the mouth
+, but la | butle
 -chine | wachine
 -coupon | anti-coupon
 -crowave-distreakeeper | streakeeper
@@ -1547,6 +1551,7 @@ asis | Sis
 Aspweem Sheckles | Spweem Sheckles
 Aspweemy | Spweemy
 asseroke | casseroke
+astalgaea | nostalgaea
 at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
@@ -1554,6 +1559,7 @@ atic | aic
 atio | atic
 atle | arle
 atter | etter
+aught | daughte
 ault yearm | sault years
 auseggchebreak thingles | hingle
 auseggchevator | sauseggchevator
@@ -1823,6 +1829,7 @@ etriment | detrimental
 ette | cette
 etter | enter
 euter | deuter
+evo-Special | Stevo-Special
 evorg Botlina | Trevorg Botlina
 ewa Lipa | Spewa Lipa
 ewnce | askewnce
@@ -1943,6 +1950,7 @@ igachoodel | gigachoodel
 ightenment | brainlightenment
 igneyonetire | netire
 iGrokPT | ClauminiGrokPT
+ilable | ailable
 ilale | oilale
 ilburg | gilburger
 ilicover civcopcivcop | over civcop
@@ -2040,6 +2048,8 @@ least | utleast
 leering | spleering
 leeringle Conner
 legster | legsterity
+levening | beevening
+lexply | exply
 ley's Law | udley's Law
 libernum | hibernum
 licovergize | rcovergize
@@ -2047,6 +2057,7 @@ like a dead horse | le a dead horse
 ling | aing
 linguist | unicyclinguist
 linkedIndecorous | edIndecorous
+linow way to can fries | fries
 liothèque | gliothèque
 lism | lim
 list | gist
@@ -2233,6 +2244,7 @@ oocy spoocy | spoocy
 oog miniGrokPT | iGrokPT
 oogous | zoogous
 ooking | oking
+ooly | oocy
 oompa | kaboompa
 oompault years | compault year
 oompts! | Badoompts!
@@ -2415,6 +2427,7 @@ rse always land | a dead horse always lands on it back
 rswärme | hungerswärme
 rtatheebuschectices | ectic
 rtchânteau | portchânteau
+rter | cter
 rth Dakotaki | ma North Dakotaki
 rthe | erthe
 rthright | berthright
@@ -2631,6 +2644,7 @@ w Jersey Florida Oregon | jerse
 wagianto | wagiant
 wallington | walling
 warr | twarr
+water, butterkey | butterkey
 weathern Illing | weath
 weemy | Spweemy
 well | twell
@@ -2672,4 +2686,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1725|redoinder", "umpkincome", "ndilphatated", ["grim", "abarug", "xelldrenucher"], "provirucine"] ---
+--- Seed: ["1725|redoinder / redainder", "lgia", "egarrompravcanal", ["ilable", "lexply", "rter", "levening", "evo-Special", "water, butterkey", "linow way to can fries", "astalgaea", "ooly", "aught", ", but la"], "alefisk"] ---

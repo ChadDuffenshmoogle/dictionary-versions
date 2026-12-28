@@ -1,7 +1,7 @@
 # Related files (what this file needs for certain things):
 # - UNICYCLIST DICTIONARY.txt (repo "dictionary-versions", one file updated by the bot's dictionary_manager.py, version vXXXX = word count): read for entry counts and word stats.
-# - Zoogliography.txt (same repo, edited by the bot's zoog: / dezoog: commands in main.py and dictionary_manager.py): read for the zoog list, and the predicted, nonsense, and rejected sections are written back here (autozoogs and rejected autozoogs are made in this file).
-# - 178,691 Scrabble Legal Words.txt (same repo): the Scrabble word list used for legal-word checks and the daily word game lists.
+# - Zoogliography.txt (same repo, edited by the bot's zoog: / dezoog: commands in main.py and dictionary_manager.py): read for the zoog list, and the predicted, nonsense, English, and rejected sections are written back here (autozoogs and rejected autozoogs are made in this file).
+# - 178,691 Scrabble Legal Words.txt (same repo): the Scrabble word list used for legal-word checks, the daily word game lists, and the predicted English word.
 # - site/stats.json and site/wordlist/ (one folder up from this script): output files read by the stats page and the word game page.
 # - site/token_status.json: when ZOOG_WRITE_TOKEN expires, read by the Discord bot to DM a warning before it does.
 # - GitHub Actions workflow (not uploaded): runs this script and provides GITHUB_TOKEN and ZOOG_WRITE_TOKEN.
@@ -81,6 +81,7 @@ if TOKEN:
 ZOOG_FILE = "Zoogliography.txt"
 ZOOG_MARKER = "--- Predicted Next Word ---"
 ZOOG_NONSENSE_MARKER = "--- Predicted Nonsense Word ---"
+ZOOG_ENGLISH_MARKER = "--- Predicted English Word ---"
 ZOOG_REJECTED_MARKER = "--- Rejected Predictions (too similar to an existing word) ---"
 # Last line of the file: remembers which dictionary state the saved predictions
 # were made for, so re-running on an unchanged dictionary keeps the same words
@@ -183,7 +184,7 @@ def closest_match(word, originals):
 
 def parse_zoog_text(text):
     """Split Zoogliography.txt into (main-list words, words from every other
-    section: predicted, nonsense and rejected, saved seed info or None)."""
+    section: predicted, nonsense, English and rejected, saved seed info or None)."""
     seed = None
     m = ZOOG_SEED_RE.search(text)
     if m:
@@ -199,8 +200,9 @@ def parse_zoog_text(text):
         if l.strip() and not l.startswith("---") and not re.match(r"\s*zoogliography\s*[-\u2013\u2014]", l, re.I)
     ]
     old_normal, _, rest = rest.partition(ZOOG_NONSENSE_MARKER)
-    old_nonsense, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
-    extra = [l.strip() for l in (old_normal + "\n" + old_nonsense).splitlines() if l.strip() and not l.startswith("---")]
+    rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
+    old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
+    extra = [l.strip() for l in "\n".join([old_normal, old_nonsense, old_english]).splitlines() if l.strip() and not l.startswith("---")]
     extra += list(parse_rejected(old_rejected))
     return main, extra, seed
 
@@ -297,11 +299,105 @@ def predict_next_word(terms, seed_text, order=4, avoid=(), rejected=None):
     return ""
 
 
-def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), seed_key="", latest_rejected=(), match_for=None):
-    """Add the new words to the two lists at the bottom of Zoogliography.txt
-    (each kept A to Z): 'Predicted Next Word', then 'Predicted Nonsense Word'.
+def predict_english_word(real_words, seed_text, order=4, avoid=(), rejected=None):
+    """Same idea as predict_next_word, but the letter patterns come from the
+    Scrabble word list, so the guess looks like real English. `real_words` is a
+    sorted list of lowercase words. Every guess starts the way a real word
+    starts. It may not be a real word, one letter away from one, part of one, or
+    have a real word of 5+ letters inside it (these are skipped silently). It
+    must also pass the usual similarity rule against `avoid` (the dictionary
+    and the Zoogliography); only those near-misses are added to `rejected`."""
+    start, end = "\x02", "\x03"
+    real = set(real_words)
+    all_real = "\n".join(real_words)  # one long text, for a quick "is it part of a real word" check
+    existing_norm = list({_norm_term(t) for t in avoid if _norm_term(t)})
+    originals = _originals(avoid)
+    table = {}
+    for w in real_words:
+        padded = start * order + w + end
+        for i in range(order, len(padded)):
+            table.setdefault(padded[i - order:i], Counter())[padded[i]] += 1
+
+    def near_real_word(w):
+        if w in all_real:
+            return True
+        if any(w[i:j] in real for i in range(len(w)) for j in range(i + 5, len(w) + 1)):
+            return True
+        letters = "abcdefghijklmnopqrstuvwxyz"
+        for i in range(len(w) + 1):
+            if any(w[:i] + c + w[i:] in real for c in letters):  # one letter added
+                return True
+            if i < len(w) and (w[:i] + w[i + 1:] in real  # one letter removed
+                               or any(w[:i] + c + w[i + 1:] in real for c in letters)):  # one letter changed
+                return True
+        return False
+
+    rng = random.Random(seed_text)
+    tried = set()
+    for _ in range(5000):
+        word = ""
+        while len(word) < 24:
+            options = table[(start * order + word)[-order:]]
+            ch = rng.choices(list(options), weights=list(options.values()))[0]
+            if ch == end:
+                break
+            word += ch
+        if not 4 <= len(word) < 24 or word in tried:
+            continue
+        tried.add(word)
+        if near_real_word(word):
+            continue
+        if not too_similar(word, existing_norm):
+            return word
+        if rejected is not None and _norm_term(word) not in existing_norm:
+            rejected[word] = closest_match(word, originals)
+    return ""
+
+
+def english_sources(word, real_words, order=4, per_piece=8):
+    """The real words that supplied the letters of `word`, for the card's hover
+    panel. The page splits the word into pieces the same way, so it only needs
+    a few (the shortest) real words for each piece, not the whole list."""
+    start, end = "\x02", "\x03"
+    padded_word = start * order + word
+    padded_real = [start * order + w + end for w in real_words]
+    pieces = []
+    current = None
+    for p in range(len(word)):
+        pos = p + order
+        hits = set()  # (which real word, where this letter sits in it)
+        for o in range(order, 0, -1):
+            run = padded_word[pos - o:pos + 1]
+            for k, text in enumerate(padded_real):
+                i = text.find(run)
+                while i != -1:
+                    hits.add((k, i + o))
+                    i = text.find(run, i + 1)
+            if hits:
+                break
+        if not hits:
+            current = None
+            continue
+        if current is not None:
+            carried_on = {(k, e) for k, e in hits if (k, e - 1) in current}
+            if carried_on:
+                current = pieces[-1] = carried_on
+                continue
+        current = hits
+        pieces.append(hits)
+    out = set()
+    for hits in pieces:
+        words = {real_words[k] for k, _ in hits}
+        out.update(sorted(words, key=lambda w: (len(w), w))[:per_piece])
+    return sorted(out)
+
+
+def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), seed_key="", latest_rejected=(), match_for=None, english_word=""):
+    """Add the new words to the three lists at the bottom of Zoogliography.txt
+    (each kept A to Z): 'Predicted Next Word', 'Predicted Nonsense Word', then
+    'Predicted English Word' (just above the rejected ones).
     Everything above the first marker is left untouched."""
-    if not ZOOG_TOKEN or not (word or nonsense_word):
+    if not ZOOG_TOKEN or not (word or nonsense_word or english_word):
         print("Skipping Zoogliography update (no token or no word).")
         return
     headers = {
@@ -326,10 +422,12 @@ def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), s
         base, _, old_section = body.partition(ZOOG_MARKER)
         base = base.rstrip("\n")
         old_normal, _, rest = old_section.partition(ZOOG_NONSENSE_MARKER)
-        old_nonsense, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
+        rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
+        old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
         new_text = (
             f"{base}\n\n{ZOOG_MARKER}\n{merged(old_normal, word)}"
             f"\n\n{ZOOG_NONSENSE_MARKER}\n{merged(old_nonsense, nonsense_word)}"
+            f"\n\n{ZOOG_ENGLISH_MARKER}\n{merged(old_english, english_word)}"
         )
         # Rejected guesses: every earlier one plus new ones, A to Z, one per line as "word | match".
         rejected_all = parse_rejected(old_rejected)
@@ -345,14 +443,14 @@ def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), s
         if rejected_all:
             lines = [f"{w} | {m}" if m else w for w, m in sorted(rejected_all.items(), key=lambda x: x[0].lower())]
             new_text += f"\n\n{ZOOG_REJECTED_MARKER}\n" + "\n".join(lines)
-        new_text += "\n\n--- Seed: " + json.dumps([seed_key, word, nonsense_word, list(latest_rejected)], ensure_ascii=False) + " ---"
+        new_text += "\n\n--- Seed: " + json.dumps([seed_key, word, nonsense_word, list(latest_rejected), english_word], ensure_ascii=False) + " ---"
         if new_text == text.rstrip("\n"):
             return  # already up to date
         put = requests.put(
             url,
             headers=headers,
             json={
-                "message": f"Update predicted next word: {word}; nonsense: {nonsense_word} [skip ci]",
+                "message": f"Update predicted next word: {word}; nonsense: {nonsense_word}; english: {english_word} [skip ci]",
                 "content": base64.b64encode(new_text.encode("utf-8")).decode("ascii"),
                 "sha": info["sha"],  # fails if the bot saved the file first
                 "branch": GITHUB_BRANCH,
@@ -360,7 +458,7 @@ def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), s
             timeout=30,
         )
         if put.status_code in (200, 201):
-            print(f"Zoogliography predicted words set to: {word} / nonsense: {nonsense_word}")
+            print(f"Zoogliography predicted words set to: {word} / nonsense: {nonsense_word} / english: {english_word}")
             return
         if put.status_code in (409, 422):
             continue  # the file changed while we worked; read it again and retry
@@ -1409,7 +1507,7 @@ def main():
     spellings = split_spellings(all_terms)
     zoog_main, zoog_extra, saved = fetch_zoog_state()
     zoog_main = split_spellings(zoog_main)
-    # Avoid EVERYTHING in the Zoogliography: main list, predicted, nonsense, rejected.
+    # Avoid EVERYTHING in the Zoogliography: main list, predicted, nonsense, English, rejected.
     zoog_words = zoog_main + split_spellings(zoog_extra)
     # Rejected guesses are only dropped if identical to a real word or main-list zoog.
     known_norm = {_norm_term(t) for t in [*spellings, *zoog_main] if _norm_term(t)}
@@ -1417,10 +1515,12 @@ def main():
     rejected_words = {}  # guesses thrown out for being too similar -> the word each was too close to
     # Rejected guesses added for the newest dictionary entry (the page shades these).
     latest_rejected = []
+    predicted_english_word = ""
     if saved and len(saved) >= 3 and saved[0] == seed_key and (saved[1] or saved[2]):
         # Same dictionary as the last run: keep the words already made for it.
         predicted_word, predicted_nonsense_word = saved[1], saved[2]
         latest_rejected = list(saved[3]) if len(saved) > 3 and isinstance(saved[3], list) else []
+        predicted_english_word = saved[4] if len(saved) > 4 else ""
     else:
         predicted_word = predict_next_word(
             spellings, f"all|{seed_key}", avoid=zoog_words, rejected=rejected_words
@@ -1431,12 +1531,27 @@ def main():
             spellings, f"nonsense|{seed_key}", order=2,
             avoid=[*zoog_words, predicted_word] if predicted_word else zoog_words, rejected=rejected_words
         )
+    # English: the letter patterns come from the Scrabble list instead of the dictionary.
+    # A failure here must never stop the stats from being built.
+    scrabble_set = fetch_scrabble_words()
+    predicted_english_sources = []
     try:
-        if rejected_words:
-            latest_rejected = list(rejected_words)
+        real_words = sorted(w.lower() for w in scrabble_set)
+        if not predicted_english_word:
+            predicted_english_word = predict_english_word(
+                real_words, f"english|{seed_key}",
+                avoid=[*spellings, *zoog_words, *filter(None, [predicted_word, predicted_nonsense_word])],
+                rejected=rejected_words
+            )
+        if predicted_english_word:
+            predicted_english_sources = english_sources(predicted_english_word, real_words)
+    except Exception as e:
+        print(f"English prediction failed: {e}", file=sys.stderr)
+    try:
+        latest_rejected += [w for w in rejected_words if w not in latest_rejected]
         pool = _originals([*spellings, *zoog_main])
         update_zoogliography(predicted_word, predicted_nonsense_word, rejected_words, known_norm, seed_key, latest_rejected,
-                             match_for=lambda w: closest_match(w, pool))
+                             match_for=lambda w: closest_match(w, pool), english_word=predicted_english_word)
     except Exception as e:
         print(f"Zoogliography update failed: {e}", file=sys.stderr)
 
@@ -1517,7 +1632,6 @@ def main():
     definitions_by_length_asc = sorted(rows, key=lambda r: len(r["definition"]))
 
     # --- Scrabble legality ---
-    scrabble_set = fetch_scrabble_words()
     scrabble_statuses = {t: scrabble_status(t, scrabble_set) for t in all_terms}
     scrabble_counts = Counter(scrabble_statuses.values())
     for row in definitions_by_length_asc:
@@ -1528,6 +1642,8 @@ def main():
         "latest_word_term": latest_word_term,
         "predicted_word": predicted_word,
         "predicted_nonsense_word": predicted_nonsense_word,
+        "predicted_english_word": predicted_english_word,
+        "predicted_english_sources": predicted_english_sources,
         "latest_word_timestamp": latest_word_timestamp,
         "latest_file_content": content,
         "total_entries": total_entries,

@@ -360,6 +360,7 @@ en worm
 enaissauseggchee
 enefit of gab
 enieviviever my decay
+enkniver
 ens of the bed
 ent-propen
 enters
@@ -937,6 +938,7 @@ emesithmat
 emuse'e
 encraicapoisguyge
 endel
+eneureca Banly
 eniamer
 ens bunge
 entarooball al
@@ -1908,6 +1910,7 @@ kaspoocy spooge n' smoo | spoocy
 kaspoot | spoot
 Katter | Kit Katter
 Kens | tens
+kettle | he kettle Joe
 khasia | carkhasia
 kill issue | krill issue
 kincomedioke | omedioke
@@ -2554,4 +2557,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1719|linguific", "an Carolinedaught", "inlypagochee", ["d boompah", "epper", "adian arythmia"]] ---
+--- Seed: ["1720|rugler / roogler", "enkniver", "eneureca Banly", ["kettle"]] ---

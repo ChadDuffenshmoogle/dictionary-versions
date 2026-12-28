@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1722 - December 27, 2026 11:16 PM CT
+UNICYCLIST DICTIONARY v1723 - December 27, 2026 11:48 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -4228,6 +4228,8 @@ zoogous (adj.) - 1. having no meaning, vacuous
 ---------------------------------------------
 
 zoogpile (v.) - to collect zoogs
+
+zoogrim (n.) - a person who travels to another place to explore their zoogs or develop in their personal zoogiality
 
 zooly (adv.) - in a raucous or wild manner
 

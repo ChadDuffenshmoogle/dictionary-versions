@@ -441,6 +441,7 @@ iacrebechee
 icer
 iche
 icon the table
+idor
 ie on hooses the car
 ille & Tree
 illswitchen
@@ -1203,6 +1204,7 @@ posetts
 ppens
 preatin
 preetteylicles
+pres
 prion
 proistuph of try wa Com
 ptijader
@@ -1378,6 +1380,7 @@ bloaterfillsitestometer
 bomblors
 bullruns
 corrosis
+devotiolect
 dinucleoptill
 dipteryx
 duellete
@@ -1505,6 +1508,7 @@ agnesio | Magnesio
 ailable | violable
 ainbow dash | rainbow dash
 aining | elf-sustaining
+air pansophist | air pansophft
 aisingle Coneball | eyeangle Coneball
 ajusclism | malenmajusclism
 akeeps the dead | the dead
@@ -1605,6 +1609,7 @@ butler | butle
 C. D'Poba'Denucks | H. S. C. D'Poba'Denucks
 C. L.A B.A.R.B.E.R.A | J.C. L.A B.A.R.B.E.R.A
 ca Again | Again
+cacher | cachew
 cadian rythm | rorcadian rythm
 cal Joe | Radical Joe
 calism | cyclexicalism
@@ -1615,6 +1620,7 @@ case cake | pillowcase cake
 caseism | lowercaseism
 cawyatt | wyatt
 cDonalism | t around McDonalism
+ce dead horse is cake | dead horse is cast
 cebogus | placebogus
 ceggchebag | eggchebag
 cette | et cetter
@@ -1783,6 +1789,7 @@ eine | egne
 eishun | Comp & Seishun
 el heno | golpear el heno
 elevenievivieve | ivieve
+elf-sustable | stable
 Elpharice | alpharice
 elpp | yelpp
 emiklor | kemiklor
@@ -1846,6 +1853,7 @@ fectic | ectic
 ffective | effective annelism
 ffwich | waffwich
 fiction | fictionalism
+fiction page | fiction
 final | the final boss
 foobrepploozonioccior | brepp
 for tozarkle | tozar
@@ -1876,6 +1884,7 @@ giant | wagiant
 gific | ific
 gize | lize
 gler | fler
+Glibli | Studio Glibli
 gliothèque | zoogliothèque
 golpear | golpear el heno
 goomba | Boomba
@@ -1888,6 +1897,7 @@ GrokPT | iGrokPT
 grorkirkenuine | grork
 grosven wordmonger | wordmonger
 guation | ambiguation page
+guist | gist
 gunckly | chunckly
 h on | xon
 h yaccish | yakish yaccish
@@ -2094,6 +2104,7 @@ machings | CA-ching
 maekluzaphe | maekluzaphed
 make Great America Mass | Make Great America Again
 Make Great Amerito bake
+make Inferior | Lake Inferior
 making | ruckmaking
 mala | MAGA
 manderstatial | interstatial
@@ -2272,13 +2283,16 @@ ormula yawn | formula yawn
 ornes | cornes
 ororxor | xnororxor
 orrel | rrel
+orsity stund | stund
 orta-Pianto | Porta-Pianto
 ortem | mortem
 orthdoors | forthdoors
 osity mattression | y mattress
 osomatosomatiche | somatosomatic
+osophypad kid | dophypad kid
 ostwards | utwards
 ot hock | crot hocket
+ot hock pockleSandwich | kleSandwich
 ota New Mexicon | exicon
 otissert | rotisser
 otten World | en World
@@ -2373,6 +2387,7 @@ rbacchebag | hebag
 rbosity | barbosity
 rby angry bush | ry bush
 rceste | worceste
+rcover civilic | er civilic
 rcovergize | overgize
 rd cluzzle | cluzzle
 rdastinator | crastinator
@@ -2439,6 +2454,7 @@ rview | naperview
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
 ry wordle! | wordle
 rylandsLinkedIndecord | ecord
+s cake | mattress cake
 s inter | fifth-round McDonald's interview
 s ous | ROUS
 s Quarter | quarter
@@ -2536,6 +2552,8 @@ tdecessor | stdecessor
 teef | seef
 teerer | temperer
 tempered | temperer
+Tenness | enness
+tens of tens of aver | tens of tens of tens
 ter & quarter | r & quarter
 ter at Fredder
 the bridge | water over the bridge
@@ -2582,6 +2600,7 @@ tupidity | argument from stupidity
 tupific | stupific
 ture | sure
 turgequerxiscyz | rxiscyz
+uadrad | quadrad
 uarter | quarter
 uarter & quarter | quarter & quarter
 uavamole | guavamole
@@ -2686,4 +2705,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1725|redoinder / redainder", "lgia", "egarrompravcanal", ["ilable", "lexply", "rter", "levening", "evo-Special", "water, butterkey", "linow way to can fries", "astalgaea", "ooly", "aught", ", but la"], "alefisk"] ---
+--- Seed: ["1726|zoogler", "idor", "pres", ["osophypad kid", "ce dead horse is cake", "uadrad", "elf-sustable", "make Inferior", "fiction page", "guist", "rcover civilic", "cacher", "tens of tens of aver", "ot hock pockleSandwich", "Tenness", "air pansophist", "Glibli", "orsity stund", "s cake"], "devotiolect"] ---

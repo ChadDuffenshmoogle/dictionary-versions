@@ -1356,6 +1356,9 @@ zonyuni
 zoostrainio
 złotautent
 
+--- Predicted English Word ---
+restuarium
+
 --- Rejected Predictions (too similar to an existing word) ---
 & Cefrod | butter & Cefrod
 & quarehouse | squarehouse
@@ -2557,4 +2560,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1720|rugler / roogler", "enkniver", "eneureca Banly", ["kettle"]] ---
+--- Seed: ["1720|rugler / roogler", "enkniver", "eneureca Banly", ["kettle"], "restuarium"] ---

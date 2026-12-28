@@ -450,6 +450,7 @@ ions
 iPhone dead horse
 irby and Montally
 ire Hawaii Iowa Alabama
+irge
 is bad press cake
 Island balangerswärme
 It's pop the bed
@@ -926,6 +927,7 @@ e-eyeada
 ead ho candery
 eanche
 eeficcebuser
+egabler
 egne
 eicard
 el a se untead
@@ -1360,6 +1362,7 @@ złotautent
 bomblors
 dinucleoptill
 duellete
+evocated
 herrilous
 playdation
 restuarium
@@ -1613,6 +1616,7 @@ Demonopoly | opoly
 derpatronomy | derpatronic
 despepperer | despepperizer
 detriments | detrimental
+dged | deed
 dian arythm | rorcadian arythmia
 didn't ask? | who didn't ask?
 ding
@@ -1772,6 +1776,7 @@ g Bots | Trevorg Bots
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
 GAGA | gada
+gain | Again
 gaji | Gabi
 garignatured servitude
 geese" | feese
@@ -1873,6 +1878,7 @@ indario | Spherical Cylindario
 inely | lowrorkirkenuinely
 ing taco | mming taco
 ing taki | walking taki
+ingle | hingle
 ingles | angles
 innabeatle | beatle
 inoup | chinoup
@@ -1881,6 +1887,7 @@ iont | ions
 ious | eous
 ip'n'dip | prescrip'n'dip
 ipedontapontaining | aining
+ippingles | isingles
 irambus | enirambus
 ircusized | Circusized
 irds with detriments | friends with detriments
@@ -1903,6 +1910,8 @@ itos | ito
 itudinal apprecessor | the final apprecessor
 ives | lives
 ivieve | Genievivieve
+ivilicoveringles | ingles
+iving | riving
 izzle | mizzle
 J. C. D. P'Dough | C. D. Pough
 J. C. D. Pough | C. D. Pough
@@ -1948,6 +1957,7 @@ least | utleast
 leering | spleering
 leeringle Conner
 legster | legsterity
+ley's Law | udley's Law
 libernum | hibernum
 licovergize | rcovergize
 like a dead horse | le a dead horse
@@ -2036,6 +2046,7 @@ nappapen out onestic | onest
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
 ncher | ucher
+nchine | achine
 nd teef | seef and teef
 ndeed | endeed
 ndercover employee | undercover employee
@@ -2233,6 +2244,7 @@ protozooglio | protozoog
 pshake | hipshake
 Pside | K. K. Psider
 purello | spurello
+purpose | unipurpose
 q'de | de
 qchikchecrois | bacturqchikchecrois
 quarius | Engiquarius
@@ -2359,6 +2371,7 @@ shmapcornes | shmapcorn
 shock | auraculture shock
 shoobatidoobie doubt | shoobatidoob
 Shull | Finn & Shull
+side joke | outside joke
 sider | K. K. Psider
 sificated
 singles | Raisingles
@@ -2386,6 +2399,7 @@ Spweem Maching taco | ing taco
 Spweem SheckleSandwich | Spweem Sheckles
 squares | Cristian Bordabesquares
 stable | crustable
+stablesquipedantifound | antifound
 staint | ncrustaint
 Stands on thanize | hanize
 stashington | shington
@@ -2421,6 +2435,7 @@ tdecessor | stdecessor
 teef | seef
 teerer | temperer
 tempered | temperer
+ter & quarter | r & quarter
 ter at Fredder
 the bridge | water over the bridge
 the dead | the dead horse in the room
@@ -2566,4 +2581,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1720|rugler / roogler", "enkniver", "eneureca Banly", ["kettle"], "restuarium"] ---
+--- Seed: ["1721|light-mile", "irge", "egabler", ["ippingles", "ivilicoveringles", "iving", "ingle", "nchine", "ter & quarter", "side joke", "ley's Law", "purpose", "dged", "stablesquipedantifound", "gain"], "evocated"] ---

@@ -743,6 +743,7 @@ ualaterator
 ugets the light Spewser
 ultrap supraessenge
 ultrap supresilario
+umpkincome
 uncannealism
 under twinkie
 undercop civcop
@@ -1128,6 +1129,7 @@ Napritianimaeo
 nce Uniss
 nchew wi
 ncrat lou caltush
+ndilphatated
 ne Flane
 nelpple
 ng wa rot
@@ -1387,6 +1389,7 @@ panthoscopydes
 papulters
 pekept
 playdation
+provirucine
 puckiesel
 rematousnessessionedica
 restuarium
@@ -1470,6 +1473,7 @@ a twig | go out on a twig
 a'DenuckleSandwich | McKnuckleSandwich
 a-cheeburg | cheeburg
 A.M.F | B.A.M.F
+abarug | babarug
 able | arle
 aboompa | kaboompa
 acaseose | caseose
@@ -1872,6 +1876,7 @@ goombafy | degoombafy
 goosh kaspoocy | spoocy
 goriously hoosted | copiously hoosted
 Great arounding | at around
+grim | gril
 GrokPT | iGrokPT
 grorkirkenuine | grork
 grosven wordmonger | wordmonger
@@ -2641,6 +2646,7 @@ worg | forg
 worm | worg
 wyatt | t know cawyatt
 x wachinoup | chinoup
+xelldrenucher | ucher
 xical Joe
 xicon | Cyclexicon
 xpatronologist | derpatronologist
@@ -2666,4 +2672,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1724|off-book", "birds of a fly wicket", "ritivong", ["useggchebisc"], "puckiesel"] ---
+--- Seed: ["1725|redoinder", "umpkincome", "ndilphatated", ["grim", "abarug", "xelldrenucher"], "provirucine"] ---

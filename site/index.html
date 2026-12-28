@@ -311,6 +311,11 @@
     border-color: var(--violet);
     color: var(--on-accent);
   }
+  .mode-btn.english {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
   .mode-btn.pop { animation: modePop 0.4s ease; }
   @keyframes modePop {
     0%   { transform: scale(1); }
@@ -528,7 +533,7 @@
 
     <div class="card">
       <h2 style="display:flex; align-items:center;">Next Predicted Word
-        <span class="tip" tabindex="0">?<span class="tip-text">Made-up guess from the spelling patterns in the entries. The tool counts which letter usually follows each group of letters (for example, what often comes after "tio"), then builds a new word one letter at a time by picking likely next letters. It only keeps words that are not already in the dictionary or the Zoogliography (main list, predicted, nonsense and rejected) or too close to one. If every try with the full letter memory is rejected, it retries with one letter fewer, and if that fails too it says the chains are exhausted. The guess changes only when a new word is added. The definition is built the same way, one word at a time, from which words usually follow each group of words, and it may not copy an existing definition. It learns from the definitions of the entries that supplied the word's letters, and from all definitions if those are too few to avoid copying. Normal looks 4 letters back for the word and 2 words back for the definition. Nonsense looks only 2 letters and 1 word back, so the result is looser and stranger.</span></span>
+        <span class="tip" tabindex="0">?<span class="tip-text">Made-up guess from the spelling patterns in the entries. The tool counts which letter usually follows each group of letters (for example, what often comes after "tio"), then builds a new word one letter at a time by picking likely next letters. It only keeps words that are not already in the dictionary or the Zoogliography (main list, predicted, nonsense, English and rejected) or too close to one. If every try with the full letter memory is rejected, it retries with one letter fewer, and if that fails too it says the chains are exhausted. The guess changes only when a new word is added. The definition is built the same way, one word at a time, from which words usually follow each group of words, and it may not copy an existing definition. It learns from the definitions of the entries that supplied the word's letters, and from all definitions if those are too few to avoid copying. Normal looks 4 letters back for the word and 2 words back for the definition. Nonsense looks only 2 letters and 1 word back, so the result is looser and stranger. English looks 4 letters back like Normal, but learns its spelling from about 178,000 real English words (the Scrabble list) instead of the entries, and skips anything that is a real word or one letter away from one. Its definition is learned from all the dictionary's definitions, 2 words back, because the Scrabble list has none. Its hover panel shows up to 8 real words per piece, not all of them.</span></span>
         <button id="predictModeBtn" class="mode-btn" type="button">Normal</button>
       </h2>
       <div class="hover-src">
@@ -953,18 +958,19 @@ async function main() {
     return parts.length ? parts : [t];
   });
   // Every candidate thrown out for being too close to an existing zoog this
-  // session, and the latest accepted word per mode (keyed by letter memory).
+  // session, and the latest accepted word per mode.
   // Later predictions must stay clear of both.
   const sessionRejected = new Set();
   const sessionPredicted = {};
-  // Finished predictions per letter memory (4 = Normal, 2 = Nonsense). Once a mode is
+  // Finished predictions per mode (normal, nonsense, english). Once a mode is
   // in here, switching to it (or changing theme) shows it at once, never "Loading…".
   const foundWord = {};
   const predictCache = {};
   const dbg = (...a) => console.log('[predict]', ...a);
   let predictRun = 0; // newest prediction number, so late results can be dropped
   async function predictNextWord(opts, silent) {
-    const { limit, order: ORDER, dorder: DORDER } = opts;
+    const { key: KEY, limit, order: ORDER, dorder: DORDER } = opts;
+    const isEnglish = KEY === 'english'; // word made from the Scrabble list by generate_stats.py
     const runId = silent ? predictRun : ++predictRun;
     const t0 = performance.now();
     const useAll = !limit;
@@ -975,10 +981,11 @@ async function main() {
     // "hame tizer" and "hametizer" count as the same word.
     const norm = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
     // Words already listed in the Zoogliography also count as existing.
-    // Every section counts (main list, predicted, nonsense, rejected), not
+    // Every section counts (main list, predicted, nonsense, English, rejected), not
     // just the first. The rejected section is one comma-separated line.
     // This mode's own saved prediction is left out so it doesn't reject itself.
-    const ownSaved = norm((ORDER === 4 ? stats.predicted_word : ORDER === 2 ? stats.predicted_nonsense_word : '') || '');
+    const savedWord = { normal: stats.predicted_word, nonsense: stats.predicted_nonsense_word, english: stats.predicted_english_word }[KEY] || '';
+    const ownSaved = norm(savedWord);
     const zoogParts = (zoogContent || '').split('\n').reduce((acc, raw) => {
       const l = raw.trim();
       if (!l) return acc;
@@ -989,9 +996,9 @@ async function main() {
       return acc;
     }, { words: [], rejected: false }).words;
     const zoogTerms = splitSpellings(zoogParts).filter(t => !ownSaved || norm(t) !== ownSaved);
-    const otherPredicted = Object.entries(sessionPredicted).filter(([k, v]) => k !== String(ORDER) && v).map(([, v]) => v);
+    const otherPredicted = Object.entries(sessionPredicted).filter(([k, v]) => k !== KEY && v).map(([, v]) => v);
     const existingNorm = [...new Set([...allTerms, ...zoogTerms, ...sessionRejected, ...otherPredicted].map(norm).filter(Boolean))];
-    dbg(`run ${runId}${silent ? ' (silent)' : ''}: order=${ORDER}, dictionary words=${allTerms.length}, zoogliography words=${zoogTerms.length}, session rejected=${sessionRejected.size}, avoiding ${existingNorm.length} in total`);
+    dbg(`run ${runId}${silent ? ' (silent)' : ''}: mode=${KEY}, order=${ORDER}, dictionary words=${allTerms.length}, zoogliography words=${zoogTerms.length}, session rejected=${sessionRejected.size}, avoiding ${existingNorm.length} in total`);
     function editDistance(a, b) {
       let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
       for (let i = 1; i <= a.length; i++) {
@@ -1021,7 +1028,8 @@ async function main() {
     const timeline = (stats.added_terms_timeline || [])
       .map((e, i) => ({ date: e.date, term: e.term, i }))
       .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.i - b.i));
-    const terms = useAll || !timeline.length
+    // English uses the real words that supplied the letters (picked by generate_stats.py).
+    const terms = isEnglish ? (stats.predicted_english_sources || []) : useAll || !timeline.length
       ? allTerms
       : splitSpellings(timeline.slice(-limit).map(e => e.term));
     const START = '\u0002', END = '\u0003';
@@ -1074,7 +1082,8 @@ async function main() {
     const tried = new Set();
     // First try with the full letter memory (4). If every try is rejected,
     // try again with one letter fewer (3). After that the chains are used up.
-    for (let ctx = ORDER; ctx >= Math.max(1, ORDER - 1) && !result; ctx--) {
+    // English is never made in the browser (its word list is too big to download).
+    for (let ctx = ORDER; !isEnglish && ctx >= Math.max(1, ORDER - 1) && !result; ctx--) {
       ctxOrder = ctx;
       // Show which chain length is being tried, and give the browser a moment
       // to paint it (and to keep the rest of the page responsive).
@@ -1110,10 +1119,10 @@ async function main() {
     // For "All words", use the one word made by generate_stats.py so the
     // card and Zoogliography.txt always show the same word.
     // The nonsense card likewise uses the word saved in stats.json.
-    if (useAll && ORDER === 4 && stats.predicted_word && !tooSimilar(stats.predicted_word)) { result = stats.predicted_word; ctxOrder = ORDER; }
-    else if (useAll && ORDER === 2 && stats.predicted_nonsense_word && !tooSimilar(stats.predicted_nonsense_word)) { result = stats.predicted_nonsense_word; ctxOrder = ORDER; }
-    sessionPredicted[ORDER] = result;
-    foundWord[ORDER] = result;
+    // The English card always uses its saved word.
+    if (savedWord && (isEnglish || !tooSimilar(savedWord))) { result = savedWord; ctxOrder = ORDER; }
+    sessionPredicted[KEY] = result;
+    foundWord[KEY] = result;
     // Hover panels: show which existing entries each piece came from.
     const PALETTE_BASE = ['#6ee7b7', '#7dd3fc', '#fbbf24', '#f472b6', '#a78bfa', '#fb923c'];
     let PALETTE = PALETTE_BASE.map(T); // rebuilt on every redraw so a theme change recolours it
@@ -1468,7 +1477,8 @@ async function main() {
     let definition = '';
     let definitionTokens = [];
     // Try the source entries' definitions first, then all definitions.
-    const fromSources = sourceDefs(result);
+    // English pieces come from real words, not entries, so it uses all definitions.
+    const fromSources = isEnglish ? [] : sourceDefs(result);
     for (const pool of (fromSources.length ? [fromSources, allDefs] : [allDefs])) {
       defs = pool;
       buildDefTable(pool);
@@ -1491,8 +1501,8 @@ async function main() {
       renderDefinitionSources(definitionTokens);
     };
     // Saved so switching back to this mode (or a theme change) just redraws it.
-    predictCache[ORDER] = { rerender: () => { PALETTE = PALETTE_BASE.map(T); showWord(); showDefinition(); } };
-    dbg(`run ${runId}: prediction for order ${ORDER} saved`);
+    predictCache[KEY] = { rerender: () => { PALETTE = PALETTE_BASE.map(T); showWord(); showDefinition(); } };
+    dbg(`run ${runId}: prediction for mode ${KEY} saved`);
     if (!silent) showDefinition();
     }, 0);
     return result;
@@ -1500,8 +1510,9 @@ async function main() {
   // Normal matches the saved word in stats.json / Zoogliography.txt
   // (4 letters of memory, made by generate_stats.py).
   const PREDICT_MODES = {
-    normal:   { label: 'Normal',   limit: 0, order: 4, dorder: 2 },
-    nonsense: { label: 'Nonsense', limit: 0, order: 2, dorder: 1 },
+    normal:   { key: 'normal',   label: 'Normal',   limit: 0, order: 4, dorder: 2 },
+    nonsense: { key: 'nonsense', label: 'Nonsense', limit: 0, order: 2, dorder: 1 },
+    english:  { key: 'english',  label: 'English',  limit: 0, order: 4, dorder: 2 },
   };
   let predictMode = 'normal';
   const predictModeBtn = document.getElementById('predictModeBtn');
@@ -1514,7 +1525,7 @@ async function main() {
   const firstPrediction = new Promise(r => { resolveFirstPrediction = r; });
   function predictLater() {
     const token = ++predictToken;
-    const saved = predictCache[PREDICT_MODES[predictMode].order];
+    const saved = predictCache[predictMode];
     if (saved) {
       dbg('showing saved prediction for', predictMode, '(no loading)');
       saved.rerender();
@@ -1533,15 +1544,15 @@ async function main() {
         await predictNextWord(PREDICT_MODES[predictMode]);
         resolveFirstPrediction();
         if (token !== predictToken) return;
-        // Work out the other mode quietly too, so switching later never shows Loading.
-        const kN = PREDICT_MODES.normal.order, kS = PREDICT_MODES.nonsense.order;
-        if (!(kN in foundWord)) await predictNextWord(PREDICT_MODES.normal, true);
-        if (token !== predictToken) return;
-        if (!(kS in foundWord)) await predictNextWord(PREDICT_MODES.nonsense, true);
+        // Work out the other modes quietly too, so switching later never shows Loading.
+        for (const mode of Object.values(PREDICT_MODES)) {
+          if (token !== predictToken) return;
+          if (!(mode.key in foundWord)) await predictNextWord(mode, true);
+        }
         if (predictedAllWord === null) {
           // the Zoogliography always uses Normal
-          predictedAllWord = foundWord[kN] || '';
-          predictedNonsenseWord = foundWord[kS] || '';
+          predictedAllWord = foundWord.normal || '';
+          predictedNonsenseWord = foundWord.nonsense || '';
           refreshZoogModal();
         }
       }).catch(err => { resolveFirstPrediction(); console.error('[predict] failed:', err); });
@@ -1549,9 +1560,12 @@ async function main() {
   }
   predictLater();
   predictModeBtn.addEventListener('click', () => {
-    predictMode = predictMode === 'normal' ? 'nonsense' : 'normal';
+    // Normal -> Nonsense -> English -> back to Normal
+    const modes = Object.keys(PREDICT_MODES);
+    predictMode = modes[(modes.indexOf(predictMode) + 1) % modes.length];
     predictModeBtn.textContent = PREDICT_MODES[predictMode].label;
     predictModeBtn.classList.toggle('nonsense', predictMode === 'nonsense');
+    predictModeBtn.classList.toggle('english', predictMode === 'english');
     // little wobble each press
     predictModeBtn.classList.remove('pop');
     void predictModeBtn.offsetWidth;
@@ -1630,7 +1644,7 @@ async function main() {
     return l.split(',').map(w => w.trim()).filter(Boolean).map(w => [w, '']);
   }
   function parseZoog(text) {
-    const out = { title: '', main: [], next: [], nonsense: [], rejected: [], rejectedMatch: {}, latestRejected: [] };
+    const out = { title: '', main: [], next: [], nonsense: [], english: [], rejected: [], rejectedMatch: {}, latestRejected: [] };
     let cur = 'main';
     (text || '').split('\n').forEach(raw => {
       const l = raw.trim();
@@ -1644,6 +1658,7 @@ async function main() {
         }
         if (/^--- Predicted Next Word/i.test(l)) cur = 'next';
         else if (/^--- Predicted Nonsense/i.test(l)) cur = 'nonsense';
+        else if (/^--- Predicted English/i.test(l)) cur = 'english';
         else if (/^--- Rejected/i.test(l)) cur = 'rejected';
         return;
       }
@@ -1658,6 +1673,7 @@ async function main() {
     { key: 'main',     id: 'zoogSec-main',     title: 'Authentic zoogs (anthroopozoogs)', short: 'anthroopozoogs',     cls: '',       chip: '' },
     { key: 'next',     id: 'zoogSec-next',     title: 'Predicted zoogs (autozoogs): normal', short: 'normal autozoogs',   cls: 'violet', chip: 'pred' },
     { key: 'nonsense', id: 'zoogSec-nonsense', title: 'Predicted zoogs (autozoogs): nonsense', short: 'nonsense autozoogs', cls: 'violet', chip: 'pred' },
+    { key: 'english',  id: 'zoogSec-english',  title: 'Predicted zoogs (autozoogs): English', short: 'English autozoogs', cls: 'violet', chip: 'pred' },
     { key: 'rejected', id: 'zoogSec-rejected', title: 'Rejected zoogs (too similar to existing entries or zoogs)',     short: 'rejected',           cls: 'muted',  chip: 'rej' },
   ];
   function refreshZoogModal() {

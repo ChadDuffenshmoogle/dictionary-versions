@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1723 - December 27, 2026 11:48 PM CT
+UNICYCLIST DICTIONARY v1724 - December 27, 2026 11:50 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2577,6 +2577,8 @@ OB/CD (n.) - an AC/DC fan who is rather large
 odenocomize (v.) - to sell the rights for a play to a school temporarily, so that they can perform it
 Etymology: From Greek ᾠδεῖονίκιο (odeionoikio), from ᾠδεῖον (odeion, 'theatre') + ενοίκιο (enoikio, 'rent')
 ---------------------------------------------
+
+off-book (adj.) - incredibly novel or innovative
 
 oh geese (expr.) - like oh geese but NIU version
 

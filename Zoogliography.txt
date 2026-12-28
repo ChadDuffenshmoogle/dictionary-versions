@@ -242,6 +242,7 @@ Beve
 bilitic
 bilitititition page
 bilitudinal boss
+birds of a fly wicket
 bles
 bontalarmsday
 bordovercovering
@@ -1225,6 +1226,7 @@ rgolf
 ricar
 rie-sify
 rievamble
+ritivong
 rl int-fork
 rmead hot
 rmod
@@ -1410,6 +1412,7 @@ perorylate
 playdation
 pogonal
 psalmonomonautozoogloti
+puckiesel
 qwertyuiophilancies
 randisharpogogopopogogo
 respongebobs
@@ -2595,6 +2598,7 @@ urgery | urger
 urgmate | gilburgmate
 urkwee | Murkwee
 ursday | FahThursday
+useggchebisc | seggchebisc
 useggches | seggches
 usized | Circusized
 usquonteur | Raquonteur
@@ -2655,4 +2659,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1723|zoogrim", "ame rough", "Notage lioquiclay", ["nary", "oo spoompa", "or-E-O"], "dipteryx"] ---
+--- Seed: ["1724|off-book", "birds of a fly wicket", "ritivong", ["useggchebisc"], "puckiesel"] ---

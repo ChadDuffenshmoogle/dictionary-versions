@@ -203,6 +203,7 @@ air pansophft
 al Cylindrilism
 ambientes
 ambillionary
+ame rough
 America America Make es
 America Mainer
 an Borgabehered
@@ -1134,6 +1135,7 @@ nnecon fler
 noisce
 nomprect
 Noom
+Notage lioquiclay
 nsing
 nt Patong ther
 nt: stag
@@ -1379,6 +1381,7 @@ cocarppogoningspurrston
 corrosis
 dekalbindworkpiestroken
 dinucleoptill
+dipteryx
 duellete
 evocated
 feuilles
@@ -2105,6 +2108,7 @@ n-ascend | con-ascending
 nacity sogger | vanity sogger
 nal apprecessor
 nappapen out onestic | onest
+nary | onary
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
 ncher | ucher
@@ -2204,6 +2208,7 @@ onot che eyeemuffice | Not Chee!
 onscendor | descendor
 onsign | monsign
 ontraductor | contraductor
+oo spoompa | oompa
 oochie | boochie
 oocy | ooey
 oocy spoocy | spoocy
@@ -2225,6 +2230,7 @@ optoner | Nooptoner
 or a dead horse never | horse never
 or cheeni | cheeni
 or lives
+or-E-O | COreo
 orahmbus | irambus
 ordabesquarehouse | squarehouse
 ordieding theetricegg | trice
@@ -2646,4 +2652,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1722|sauseggchesauseggchecrois", "ille & Tree", "orrcormant", ["-hawfficer", "schlort", "hed dead horse is cast", "key decapote", "olyjamorous", "gize", "d horse", "top of tens"], "midsagies"] ---
+--- Seed: ["1723|zoogrim", "ame rough", "Notage lioquiclay", ["nary", "oo spoompa", "or-E-O"], "dipteryx"] ---

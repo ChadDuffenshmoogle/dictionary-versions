@@ -202,6 +202,7 @@ ambillionary
 America America Make es
 America Mainer
 an Borgabehered
+an Carolinedaught
 an eye for sound
 and breadth crum
 angry birds on hoosten
@@ -1050,6 +1051,7 @@ inglinsm
 ingto ca
 inin
 INKILY
+inlypagochee
 Ins mand knourg
 ioner
 ionicy
@@ -1392,6 +1394,7 @@ ad Cycle | Cycle
 ad horse away | an apple a day keeps the dead horse away
 ad horses | death by 1000 dead horses
 adia | adida
+adian arythmia | dian rythmia
 adig | adia
 ado Oklahoma Massalted | klahoma Massalted
 aerkeley | aerkey
@@ -1572,6 +1575,7 @@ Cycle | subcycle
 Cylindrical Joe | cal Joe
 cyndrica | cyndrica Again
 Cyril | Cybril
+d boompah | aboompa
 d chee | chee
 d cluzzle | cluzzle
 d Cyclexicalism | cyclexicalism
@@ -1699,6 +1703,7 @@ enter | enters
 entia | dumbmentia
 eous | ROUS
 epellanimous | animous
+epper | Elper
 eppered chee | speppered cheeburgmaterpicktchupstardnyunbun
 er & Seishun | eishun
 er cake | comforter cake
@@ -2549,4 +2554,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1718|languistics", "giliption", "exasey ka Newsket", ["bama Norther at a feath", "ecoding", "oursse", "tial", "ed, don't carpent", "ipedontapontaining", "pring", "forcone"]] ---
+--- Seed: ["1719|linguific", "an Carolinedaught", "inlypagochee", ["d boompah", "epper", "adian arythmia"]] ---

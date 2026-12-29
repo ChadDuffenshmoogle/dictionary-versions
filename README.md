@@ -103,6 +103,7 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 | `!stats` | Dictionary statistics |
 | `!streak` | How many days in a row a word has been added |
 | `!getversion` | Sends the current dictionary file |
+| `!getzoogs` | Sends the current Zoogliography file |
 | `!wordcloud`, `!letterheatmap`, `!alphabarchart` | Fun charts |
 
 Every 100th word gets a celebration reply from the bot (a heading "🎉 *word* is the 1,700th Unicyclist Dictionary entry!" plus how long the last hundred took and the next stop), and every 500th word gets a shiny gold celebration image instead. Admins can preview both with `!testmilestone`.

@@ -83,7 +83,7 @@ ZOOG_MARKER = "--- Predicted Next Word ---"
 ZOOG_NONSENSE_MARKER = "--- Predicted Nonsense Word ---"
 ZOOG_ENGLISH_MARKER = "--- Predicted English Word ---"
 # Made by the bot's !autozoog with custom letters or overlap. This script never adds to it, only keeps it.
-ZOOG_CUSTOM_MARKER = "--- Predicted Custom English Word ---"
+ZOOG_CUSTOM_MARKER = "--- Predicted Custom Word ---"
 ZOOG_REJECTED_MARKER = "--- Rejected Predictions (too similar to an existing word) ---"
 # Last line of the file: remembers which dictionary state the saved predictions
 # were made for, so re-running on an unchanged dictionary keeps the same words
@@ -186,7 +186,7 @@ def closest_match(word, originals):
 
 def parse_zoog_text(text):
     """Split Zoogliography.txt into (main-list words, words from every other
-    section: predicted, nonsense, English, custom English and rejected, saved seed info or None)."""
+    section: predicted, nonsense, English, custom and rejected, saved seed info or None)."""
     seed = None
     m = ZOOG_SEED_RE.search(text)
     if m:
@@ -398,7 +398,7 @@ def english_sources(word, real_words, order=4, per_piece=8):
 def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), seed_key="", latest_rejected=(), match_for=None, english_word=""):
     """Add the new words to the three lists at the bottom of Zoogliography.txt
     (each kept A to Z): 'Predicted Next Word', 'Predicted Nonsense Word', then
-    'Predicted English Word'. The bot's 'Predicted Custom English Word' list
+    'Predicted English Word'. The bot's 'Predicted Custom Word' list
     comes next (just above the rejected ones) and is kept as it is.
     Everything above the first marker is left untouched."""
     if not ZOOG_TOKEN or not (word or nonsense_word or english_word):

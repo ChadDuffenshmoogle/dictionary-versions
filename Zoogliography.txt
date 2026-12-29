@@ -180,7 +180,7 @@ zog
 zug
 zummer
 
---- Predicted Next Word ---
+--- Predicted Unicyclist Word ---
 's Estatial
 -down
 -ironicle
@@ -783,7 +783,7 @@ ythm
 zation Joe
 zoogemiclor/kemiklor
 
---- Predicted Nonsense Word ---
+--- Predicted Custom Unicyclist Word ---
 'zzle
 -ity
 . Denskasous
@@ -1408,9 +1408,6 @@ restuarium
 subprolaps
 unrehensiblesslessnesse
 zeptors
-
---- Predicted Custom Unicyclist Word ---
-
 
 --- Predicted Custom English Word ---
 abcdefing

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1726 - December 28, 2026 02:54 PM CT
+UNICYCLIST DICTIONARY v1727 - December 29, 2026 11:06 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2405,6 +2405,8 @@ merito baby (n.) - one who gains success or opportunities through hard work and 
 Mesie (p.n.) - a streaming service where every movie is completely and utterly disorganized, in random genres and categories. Users can sort them back to where they belong, however after a week they will randomly shuffle again.
 
 messenge (v.) - to deliver a message
+
+meta-zoog / metazoog (n.) - a zoog made from pieces of other zoogs
 
 Microsophft (n.) - a fantastical term referring to the ancient, mystical art of micro-philosophy—a discipline where wise sages seek profound truths in the tiniest details of life. Practitioners, known as "microsophists," believe that even the smallest, seemingly insignificant elements hold the keys to the universe's greatest mysteries
 

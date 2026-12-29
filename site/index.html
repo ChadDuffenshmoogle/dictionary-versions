@@ -1644,7 +1644,7 @@ async function main() {
     return l.split(',').map(w => w.trim()).filter(Boolean).map(w => [w, '']);
   }
   function parseZoog(text) {
-    const out = { title: '', main: [], next: [], customUni: [], english: [], custom: [], rejected: [], rejectedMatch: {}, latestRejected: [] };
+    const out = { title: '', main: [], next: [], customUni: [], english: [], custom: [], meta: [], rejected: [], rejectedMatch: {}, latestRejected: [] };
     let cur = 'main';
     (text || '').split('\n').forEach(raw => {
       const l = raw.trim();
@@ -1660,6 +1660,7 @@ async function main() {
         else if (/^--- Predicted English/i.test(l)) cur = 'english';
         else if (/^--- Predicted Custom Unicyclist/i.test(l)) cur = 'customUni';
         else if (/^--- Predicted Custom/i.test(l)) cur = 'custom';
+        else if (/^--- Metazoogs/i.test(l)) cur = 'meta';
         else if (/^--- Rejected/i.test(l)) cur = 'rejected';
         return;
       }
@@ -1676,6 +1677,7 @@ async function main() {
     { key: 'customUni', id: 'zoogSec-customUni', title: 'Predicted zoogs (autozoogs): custom Unicyclist', short: 'custom Unicyclist autozoogs', cls: 'violet', chip: 'pred' },
     { key: 'english',  id: 'zoogSec-english',  title: 'Predicted zoogs (autozoogs): English', short: 'English autozoogs', cls: 'violet', chip: 'pred' },
     { key: 'custom',   id: 'zoogSec-custom',   title: 'Predicted zoogs (autozoogs): custom English', short: 'custom English autozoogs', cls: 'violet', chip: 'pred' },
+    { key: 'meta',     id: 'zoogSec-meta',     title: 'Metazoogs (made from other zoogs)', short: 'metazoogs', cls: 'violet', chip: 'pred' },
     { key: 'rejected', id: 'zoogSec-rejected', title: 'Rejected zoogs (too similar to existing entries or zoogs)',     short: 'rejected',           cls: 'muted',  chip: 'rej' },
   ];
   function refreshZoogModal() {

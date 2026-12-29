@@ -181,6 +181,7 @@ zug
 zummer
 
 --- Predicted Unicyclist Word ---
+& quaresque
 's Estatial
 -down
 -ironicle
@@ -914,6 +915,7 @@ croccivcovenchine
 crost-ple
 crêppas inck
 ctiquipper soccind
+ctu!
 culvste
 cunx
 curer
@@ -1396,6 +1398,7 @@ bullruns
 cocarpy
 corrosis
 crin
+davera
 devotiolect
 dinucleoptill
 dipteryx
@@ -1566,6 +1569,7 @@ annequin | anniquin
 anolineus | anoline
 antum | wuantum
 anuflect | manuflect
+apper | epper
 appraise | g appraiser
 aptoff | laptoff
 aquavacheggle | aquavache
@@ -1588,6 +1592,7 @@ astalgaea | nostalgaea
 at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
+aterpicktchupstard | cheeburgmaterpicktchupstardnyunbun
 atic | aic
 atio | atic
 atle | arle
@@ -1728,6 +1733,7 @@ Dasher | dwasher
 dast | dasty
 dead horse bush | beat around the dead horse bush
 dead horses | ad horses
+debroglary | debroggery
 debrorg | Icebrorg
 decalexapress cake | decalexapression
 deed | dead
@@ -2740,4 +2746,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1728|volume buttons", "ing-of-doors", "xnous istrands", ["thers", "ead horses"], "frequivalric"] ---
+--- Seed: ["1729|oleicat", "& quaresque", "ctu!", ["aterpicktchupstard", "debroglary", "apper"], "davera"] ---

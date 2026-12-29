@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1728 - December 29, 2026 11:16 AM CT
+UNICYCLIST DICTIONARY v1729 - December 29, 2026 11:17 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2583,6 +2583,8 @@ Etymology: From Greek ᾠδεῖονίκιο (odeionoikio), from ᾠδεῖον 
 off-book (adj.) - incredibly novel or innovative
 
 oh geese (expr.) - like oh geese but NIU version
+
+oleicat (n.) - a Scrabble mountweazel, worth 9 points in standard formation
 
 ---------------------------------------------
 olimario (n.) - 1. a hybrid depiction of Mario Mario and Captain Olimar

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1727 - December 29, 2026 11:06 AM CT
+UNICYCLIST DICTIONARY v1728 - December 29, 2026 11:16 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -4007,6 +4007,8 @@ Vivaldessert (n.) - a musical variety of cake
 voce vosta (adj.) - spoken in the accent of Damien DalVosta
 voce vosta (n.) - a word so spoken
 ---------------------------------------------
+
+volume buttons (n.) - buttons on a device like a phone that change the volume, in width, height and depth. The catch is that you have to settle for either a change in overall mass or density. You can change this in Settings.
 
 volunte (v.) - to volunteer
 

@@ -79,12 +79,14 @@ if TOKEN:
 
 # --- Predicted next word, saved into Zoogliography.txt ---------------------
 ZOOG_FILE = "Zoogliography.txt"
-ZOOG_MARKER = "--- Predicted Next Word ---"
-ZOOG_NONSENSE_MARKER = "--- Predicted Nonsense Word ---"
+# Autozoogs come in two kinds, named by where their spelling comes from: Unicyclist (the dictionary)
+# or English (the Scrabble list). Each has a default list and a custom list. The bot's !autozoog adds to
+# all four. Custom = made with custom letters or a letter overlap other than 4, so the nonsense guess
+# (overlap 2) goes in the custom Unicyclist list.
+ZOOG_UNICYCLIST_MARKER = "--- Predicted Unicyclist Word ---"
+ZOOG_CUSTOM_UNICYCLIST_MARKER = "--- Predicted Custom Unicyclist Word ---"
 ZOOG_ENGLISH_MARKER = "--- Predicted English Word ---"
-# Made by the bot's !autozoog with custom letters or overlap. This script never adds to them, only keeps them.
-ZOOG_CUSTOM_UNICYCLIST_MARKER = "--- Predicted Custom Unicyclist Word ---"  # from the dictionary (normal or nonsense)
-ZOOG_CUSTOM_ENGLISH_MARKER = "--- Predicted Custom English Word ---"  # from the Scrabble list
+ZOOG_CUSTOM_ENGLISH_MARKER = "--- Predicted Custom English Word ---"
 ZOOG_REJECTED_MARKER = "--- Rejected Predictions (too similar to an existing word) ---"
 # Last line of the file: remembers which dictionary state the saved predictions
 # were made for, so re-running on an unchanged dictionary keeps the same words
@@ -185,9 +187,24 @@ def closest_match(word, originals):
     return originals.get(best, "")
 
 
+def zoog_sections(text):
+    """Split Zoogliography.txt into {section marker: the text under it}.
+    Everything above the first marker (the main list) is under ""."""
+    markers = {ZOOG_UNICYCLIST_MARKER, ZOOG_CUSTOM_UNICYCLIST_MARKER, ZOOG_ENGLISH_MARKER,
+               ZOOG_CUSTOM_ENGLISH_MARKER, ZOOG_REJECTED_MARKER}
+    lines = {m: [] for m in ["", *markers]}
+    current = ""
+    for line in text.split("\n"):
+        if line.strip() in markers:
+            current = line.strip()
+        else:
+            lines[current].append(line)
+    return {m: "\n".join(l) for m, l in lines.items()}
+
+
 def parse_zoog_text(text):
     """Split Zoogliography.txt into (main-list words, words from every other
-    section: predicted, nonsense, English, custom Unicyclist, custom English and rejected, saved seed info or None)."""
+    section: all four autozoog lists and rejected, saved seed info or None)."""
     seed = None
     m = ZOOG_SEED_RE.search(text)
     if m:
@@ -196,19 +213,16 @@ def parse_zoog_text(text):
         except Exception:
             seed = None
         text = ZOOG_SEED_RE.sub("", text)
-    main_part, _, rest = text.partition(ZOOG_MARKER)
+    sections = zoog_sections(text)
     # The dated "ZOOGLIOGRAPHY - <date>" heading line is a title, not a zoog.
     main = [
-        l.strip() for l in main_part.splitlines()
+        l.strip() for l in sections[""].splitlines()
         if l.strip() and not l.startswith("---") and not re.match(r"\s*zoogliography\s*[-\u2013\u2014]", l, re.I)
     ]
-    old_normal, _, rest = rest.partition(ZOOG_NONSENSE_MARKER)
-    rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
-    rest, _, old_custom_english = rest.partition(ZOOG_CUSTOM_ENGLISH_MARKER)
-    rest, _, old_custom_unicyclist = rest.partition(ZOOG_CUSTOM_UNICYCLIST_MARKER)
-    old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
-    extra = [l.strip() for l in "\n".join([old_normal, old_nonsense, old_english, old_custom_unicyclist, old_custom_english]).splitlines() if l.strip() and not l.startswith("---")]
-    extra += list(parse_rejected(old_rejected))
+    autozoogs = "\n".join(sections[m] for m in (ZOOG_UNICYCLIST_MARKER, ZOOG_CUSTOM_UNICYCLIST_MARKER,
+                                                ZOOG_ENGLISH_MARKER, ZOOG_CUSTOM_ENGLISH_MARKER))
+    extra = [l.strip() for l in autozoogs.splitlines() if l.strip() and not l.startswith("---")]
+    extra += list(parse_rejected(sections[ZOOG_REJECTED_MARKER]))
     return main, extra, seed
 
 
@@ -398,11 +412,10 @@ def english_sources(word, real_words, order=4, per_piece=8):
 
 
 def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), seed_key="", latest_rejected=(), match_for=None, english_word=""):
-    """Add the new words to the three lists at the bottom of Zoogliography.txt
-    (each kept A to Z): 'Predicted Next Word', 'Predicted Nonsense Word', then
-    'Predicted English Word'. The bot's 'Predicted Custom Unicyclist Word'
-    and 'Predicted Custom English Word' lists come next (just above the rejected
-    ones) and are kept as they are.
+    """Add the new words to the autozoog lists at the bottom of Zoogliography.txt
+    (each kept A to Z): the normal guess to Unicyclist, the nonsense guess to
+    Custom Unicyclist, and the English guess to English. Custom English only
+    gets words from the bot, and is kept as it is.
     Everything above the first marker is left untouched."""
     if not ZOOG_TOKEN or not (word or nonsense_word or english_word):
         print("Skipping Zoogliography update (no token or no word).")
@@ -426,22 +439,13 @@ def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), s
         info = resp.json()
         text = base64.b64decode(info["content"]).decode("utf-8")
         body = ZOOG_SEED_RE.sub("", text).rstrip("\n")
-        base, _, old_section = body.partition(ZOOG_MARKER)
-        base = base.rstrip("\n")
-        old_normal, _, rest = old_section.partition(ZOOG_NONSENSE_MARKER)
-        rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
-        rest, _, old_custom_english = rest.partition(ZOOG_CUSTOM_ENGLISH_MARKER)
-        rest, _, old_custom_unicyclist = rest.partition(ZOOG_CUSTOM_UNICYCLIST_MARKER)
-        old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
-        new_text = (
-            f"{base}\n\n{ZOOG_MARKER}\n{merged(old_normal, word)}"
-            f"\n\n{ZOOG_NONSENSE_MARKER}\n{merged(old_nonsense, nonsense_word)}"
-            f"\n\n{ZOOG_ENGLISH_MARKER}\n{merged(old_english, english_word)}"
-            f"\n\n{ZOOG_CUSTOM_UNICYCLIST_MARKER}\n{merged(old_custom_unicyclist, '')}"
-            f"\n\n{ZOOG_CUSTOM_ENGLISH_MARKER}\n{merged(old_custom_english, '')}"
-        )
+        sections = zoog_sections(body)
+        new_text = sections[""].rstrip("\n")
+        for marker, new_word in ((ZOOG_UNICYCLIST_MARKER, word), (ZOOG_CUSTOM_UNICYCLIST_MARKER, nonsense_word),
+                                 (ZOOG_ENGLISH_MARKER, english_word), (ZOOG_CUSTOM_ENGLISH_MARKER, "")):
+            new_text += f"\n\n{marker}\n{merged(sections[marker], new_word)}"
         # Rejected guesses: every earlier one plus new ones, A to Z, one per line as "word | match".
-        rejected_all = parse_rejected(old_rejected)
+        rejected_all = parse_rejected(sections[ZOOG_REJECTED_MARKER])
         have = {r.lower(): r for r in rejected_all}
         for w, m in (rejected or {}).items():
             if w.lower() not in have:
@@ -1518,7 +1522,7 @@ def main():
     spellings = split_spellings(all_terms)
     zoog_main, zoog_extra, saved = fetch_zoog_state()
     zoog_main = split_spellings(zoog_main)
-    # Avoid EVERYTHING in the Zoogliography: main list, predicted, nonsense, English, rejected.
+    # Avoid EVERYTHING in the Zoogliography: main list, all autozoogs, rejected.
     zoog_words = zoog_main + split_spellings(zoog_extra)
     # Rejected guesses are only dropped if identical to a real word or main-list zoog.
     known_norm = {_norm_term(t) for t in [*spellings, *zoog_main] if _norm_term(t)}

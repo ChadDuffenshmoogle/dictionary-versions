@@ -82,8 +82,9 @@ ZOOG_FILE = "Zoogliography.txt"
 ZOOG_MARKER = "--- Predicted Next Word ---"
 ZOOG_NONSENSE_MARKER = "--- Predicted Nonsense Word ---"
 ZOOG_ENGLISH_MARKER = "--- Predicted English Word ---"
-# Made by the bot's !autozoog with custom letters or overlap. This script never adds to it, only keeps it.
-ZOOG_CUSTOM_MARKER = "--- Predicted Custom Word ---"
+# Made by the bot's !autozoog with custom letters or overlap. This script never adds to them, only keeps them.
+ZOOG_CUSTOM_UNICYCLIST_MARKER = "--- Predicted Custom Unicyclist Word ---"  # from the dictionary (normal or nonsense)
+ZOOG_CUSTOM_ENGLISH_MARKER = "--- Predicted Custom English Word ---"  # from the Scrabble list
 ZOOG_REJECTED_MARKER = "--- Rejected Predictions (too similar to an existing word) ---"
 # Last line of the file: remembers which dictionary state the saved predictions
 # were made for, so re-running on an unchanged dictionary keeps the same words
@@ -186,7 +187,7 @@ def closest_match(word, originals):
 
 def parse_zoog_text(text):
     """Split Zoogliography.txt into (main-list words, words from every other
-    section: predicted, nonsense, English, custom and rejected, saved seed info or None)."""
+    section: predicted, nonsense, English, custom Unicyclist, custom English and rejected, saved seed info or None)."""
     seed = None
     m = ZOOG_SEED_RE.search(text)
     if m:
@@ -203,9 +204,10 @@ def parse_zoog_text(text):
     ]
     old_normal, _, rest = rest.partition(ZOOG_NONSENSE_MARKER)
     rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
-    rest, _, old_custom = rest.partition(ZOOG_CUSTOM_MARKER)
+    rest, _, old_custom_english = rest.partition(ZOOG_CUSTOM_ENGLISH_MARKER)
+    rest, _, old_custom_unicyclist = rest.partition(ZOOG_CUSTOM_UNICYCLIST_MARKER)
     old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
-    extra = [l.strip() for l in "\n".join([old_normal, old_nonsense, old_english, old_custom]).splitlines() if l.strip() and not l.startswith("---")]
+    extra = [l.strip() for l in "\n".join([old_normal, old_nonsense, old_english, old_custom_unicyclist, old_custom_english]).splitlines() if l.strip() and not l.startswith("---")]
     extra += list(parse_rejected(old_rejected))
     return main, extra, seed
 
@@ -398,8 +400,9 @@ def english_sources(word, real_words, order=4, per_piece=8):
 def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), seed_key="", latest_rejected=(), match_for=None, english_word=""):
     """Add the new words to the three lists at the bottom of Zoogliography.txt
     (each kept A to Z): 'Predicted Next Word', 'Predicted Nonsense Word', then
-    'Predicted English Word'. The bot's 'Predicted Custom Word' list
-    comes next (just above the rejected ones) and is kept as it is.
+    'Predicted English Word'. The bot's 'Predicted Custom Unicyclist Word'
+    and 'Predicted Custom English Word' lists come next (just above the rejected
+    ones) and are kept as they are.
     Everything above the first marker is left untouched."""
     if not ZOOG_TOKEN or not (word or nonsense_word or english_word):
         print("Skipping Zoogliography update (no token or no word).")
@@ -427,13 +430,15 @@ def update_zoogliography(word, nonsense_word="", rejected=None, known_norm=(), s
         base = base.rstrip("\n")
         old_normal, _, rest = old_section.partition(ZOOG_NONSENSE_MARKER)
         rest, _, old_rejected = rest.partition(ZOOG_REJECTED_MARKER)
-        rest, _, old_custom = rest.partition(ZOOG_CUSTOM_MARKER)
+        rest, _, old_custom_english = rest.partition(ZOOG_CUSTOM_ENGLISH_MARKER)
+        rest, _, old_custom_unicyclist = rest.partition(ZOOG_CUSTOM_UNICYCLIST_MARKER)
         old_nonsense, _, old_english = rest.partition(ZOOG_ENGLISH_MARKER)
         new_text = (
             f"{base}\n\n{ZOOG_MARKER}\n{merged(old_normal, word)}"
             f"\n\n{ZOOG_NONSENSE_MARKER}\n{merged(old_nonsense, nonsense_word)}"
             f"\n\n{ZOOG_ENGLISH_MARKER}\n{merged(old_english, english_word)}"
-            f"\n\n{ZOOG_CUSTOM_MARKER}\n{merged(old_custom, '')}"
+            f"\n\n{ZOOG_CUSTOM_UNICYCLIST_MARKER}\n{merged(old_custom_unicyclist, '')}"
+            f"\n\n{ZOOG_CUSTOM_ENGLISH_MARKER}\n{merged(old_custom_english, '')}"
         )
         # Rejected guesses: every earlier one plus new ones, A to Z, one per line as "word | match".
         rejected_all = parse_rejected(old_rejected)

@@ -338,6 +338,7 @@ e a righting
 e bag
 e bed
 e dead horse build
+e Great America Amerity
 e never criminal boss
 e pot callify
 ead a tooth, and baland
@@ -1199,6 +1200,7 @@ ping che
 pinlimnachette
 pionash
 plaphikmatiom thyton
+pletidebrao ber
 plexplandre bicch
 pogia
 poinchewse
@@ -1390,6 +1392,7 @@ bloaterfillsitestometer
 bomblors
 broadablenessestiestone
 bullruns
+cocarpy
 corrosis
 crin
 devotiolect
@@ -2268,6 +2271,7 @@ onnectarmoon | nectarmoon
 onot che eyeemuffice | Not Chee!
 onscendor | descendor
 onsign | monsign
+ontapontana Indian Joe | a Indian Joe
 ontraductor | contraductor
 oo spoompa | oompa
 oochie | boochie
@@ -2298,6 +2302,7 @@ ordabesquarehouse | squarehouse
 ordieding theetricegg | trice
 ordle! | Clordle
 orgbera | orgberg
+orge | borge
 orick | rick
 oring | ering
 ormula yawn | formula yawn
@@ -2581,6 +2586,7 @@ the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
 the final | final
+the horse | the horse dilemma
 the pound Montalarmsday | d Montalarm
 the pring | the print
 the room | the dead horse in the room
@@ -2605,6 +2611,7 @@ tization | ication
 tlina Louisian Joe | Louisian
 to kill issue
 todeautogooz | autogooz
+todwasher | autodwasher
 tombplacebogus | placebogus
 tone | tobe
 toner | ioner
@@ -2726,4 +2733,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1726|zoogler", "idor", "pres", ["osophypad kid", "ce dead horse is cake", "uadrad", "elf-sustable", "make Inferior", "fiction page", "guist", "rcover civilic", "cacher", "tens of tens of aver", "ot hock pockleSandwich", "Tenness", "air pansophist", "Glibli", "orsity stund", "s cake"], "devotiolect"] ---
+--- Seed: ["1727|meta-zoog / metazoog", "e Great America Amerity", "pletidebrao ber", ["ontapontana Indian Joe", "todwasher", "the horse", "orge"], "cocarpy"] ---

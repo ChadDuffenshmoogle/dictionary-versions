@@ -455,6 +455,7 @@ in of which manoeuvre!
 in the kettle
 in the pot car
 indiction
+ing-of-doors
 ioke
 ions
 iPhone dead horse
@@ -1366,6 +1367,7 @@ worcher
 wraica Boodobonty
 Wyounch dechathe duxing
 Xia Loush
+xnous istrands
 xolien
 xonetes Cal
 Yahorgout-tre
@@ -1401,6 +1403,7 @@ dipteryx
 duellete
 evocated
 feuilles
+frequivalric
 herrilous
 immunal
 incipate
@@ -1771,6 +1774,7 @@ e's more | there's more than one way to bake a horse
 e-pers
 e-side | Pside
 eace | eice
+ead horses | ad horses
 eadia | adia
 eakeep a leg | keep a leg
 ealth detriment | health detriments
@@ -2596,6 +2600,7 @@ the room | the dead horse in the room
 the stack | the stack on a twinkie
 the-cord | ecord
 theory | die on theory
+thers | crothers
 thesian rhythmia | opedian rhythmia
 thiever cake | thiever
 THINMAGAGA | MAGAGA
@@ -2736,4 +2741,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1727|meta-zoog / metazoog", "e Great America Amerity", "pletidebrao ber", ["ontapontana Indian Joe", "todwasher", "the horse", "orge"], "cocarpy"] ---
+--- Seed: ["1728|volume buttons", "ing-of-doors", "xnous istrands", ["thers", "ead horses"], "frequivalric"] ---

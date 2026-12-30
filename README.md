@@ -16,21 +16,21 @@ word (n.) - what the word means
 
 - The part in parentheses is the part of speech:
 
-  | Saved as | Meaning | You can also type |
-  |---|---|---|
-  | `n.` | noun | `noun` |
-  | `p.n.` | proper noun | `proper noun`, `prop. n.` |
-  | `v.` | verb | `verb` |
-  | `adj.` | adjective | `adjective`, `a.` |
-  | `adv.` | adverb | `adverb` |
-  | `expr.` | expression | `expression`, `exp.`, `idiom` |
-  | `inter.` | interjection | `interjection`, `interj.`, `int.` |
-  | `acr.` | acronym | `acronym`, `acro.` |
-  | `abbr.` | abbreviation | `abbreviation` |
-  | `ono.` | onomatopoeia | `onomatopoeia` |
-  | `pron.` | pronoun | `pronoun` |
-  | `prep.` | preposition | `preposition` |
-  | `conjunction` | conjunction | `conj.` |
+  | Meaning | You can type (the **bold** one is what gets saved) |
+  |---|---|
+  | noun | **`n.`**, `noun` |
+  | proper noun | **`p.n.`**, `proper noun`, `prop. n.` |
+  | verb | **`v.`**, `verb` |
+  | adjective | **`adj.`**, `adjective`, `a.` |
+  | adverb | **`adv.`**, `adverb` |
+  | expression | **`expr.`**, `expression`, `exp.`, `idiom` |
+  | interjection | **`inter.`**, `interjection`, `interj.`, `int.` |
+  | acronym | **`acr.`**, `acronym`, `acro.` |
+  | abbreviation | **`abbr.`**, `abbreviation` |
+  | onomatopoeia | **`ono.`**, `onomatopoeia` |
+  | pronoun | **`pron.`**, `pronoun` |
+  | preposition | **`prep.`**, `preposition` |
+  | conjunction | **`conjunction`**, `conj.` |
 
   Capital letters, periods and spaces don't matter (`N`, `n` and `n.` are the same). Anything not in the chart, like `suff.` or `mass n.`, is saved exactly as typed. For more than one, put a comma, slash or plus sign between them: `adv., abbr.`
 - There must be a space before the `(` and a space, dash, space (` - `) after the `)`.
@@ -49,17 +49,17 @@ flarmsday (n.) - the Thursday after a flarm
 - More than one spelling? Separate them with a space, slash, space: `greecoy / greekoy (n.) - ...`
 - Every kind of line you can add, and all the ways to type it:
 
-  | Saved as | You can also type |
+  | To add | You can type (the **bold** one is what gets saved) |
   |---|---|
-  | `- Example:` | `Example:`, `Examples:`, `Ex:`, or just a sentence in quotation marks or *italics* |
-  | `2.` (another meaning) | `+ another meaning` |
-  | `word (v.) -` (another part of speech) | `(v.) - meaning` |
-  | `Etymology:` | `Etymol:`, `Etym:`, `Ety:` |
-  | `Pronunciation:` | `Pron:`, `Pr:` |
-  | `Synonyms:` | `Synonym:`, `Synon:`, `Syn:`, `Syns:`, `Same as:`, `Same:`, `AKA:` |
-  | `Antonyms:` | `Antonym:`, `Anton:`, `Ant:`, `Ants:`, `Opp:`, `Opps:`, `Opposite:`, `Opposites:`, `Opposite of:` |
-  | `Derived Terms:` | `Derived Term:`, `Derived Words:`, `Derived Forms:`, `Derived:`, `Derivatives:`, `Deriv:`, `Der:`, `Der. terms:`, `DT:` |
-  | `See Also:` | `See:`, `SA:`, `Cf:`, `Cross-reference:`, `Cross-ref:`, `Xref:`, `Compare:`, `Related:`, `Related to:`, `Related terms:` |
+  | An example | **`- Example:`**, `Example:`, `Examples:`, `Ex:`, or just a sentence in quotation marks or *italics* |
+  | Another meaning | **`2.`**, `+ another meaning` |
+  | Another part of speech | **`word (v.) -`**, `(v.) - meaning` |
+  | An etymology | **`Etymology:`**, `Etymol:`, `Etym:`, `Ety:` |
+  | A pronunciation | **`Pronunciation:`**, `Pron:`, `Pr:` |
+  | Synonyms | **`Synonyms:`**, `Synonym:`, `Synon:`, `Syn:`, `Syns:`, `Same as:`, `Same:`, `AKA:` |
+  | Antonyms | **`Antonyms:`**, `Antonym:`, `Anton:`, `Ant:`, `Ants:`, `Opp:`, `Opps:`, `Opposite:`, `Opposites:`, `Opposite of:` |
+  | Derived terms | **`Derived Terms:`**, `Derived Term:`, `Derived Words:`, `Derived Forms:`, `Derived:`, `Derivatives:`, `Deriv:`, `Der:`, `Der. terms:`, `DT:` |
+  | Related words | **`See Also:`**, `See:`, `SA:`, `Cf:`, `Cross-reference:`, `Cross-ref:`, `Xref:`, `Compare:`, `Related:`, `Related to:`, `Related terms:` |
 
   Capital letters don't matter. Etymology and most of the related-word names also work with a period instead of the colon (`Syn. flarm`).
 

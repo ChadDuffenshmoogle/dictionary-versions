@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1735 - December 30, 2026 09:48 AM CT
+UNICYCLIST DICTIONARY v1735 - December 30, 2026 09:50 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -947,6 +947,7 @@ cretific (adj.) - pompously confident
 
 ---------------------------------------------
 cribbler (n.) - 1. one who totally owns you in cribbage
+- Example: "Get rekt!" said the cribbler, after he totally triple skunked me in cribbage.
 2. resider in a crib (usually... baby?)
 ---------------------------------------------
 

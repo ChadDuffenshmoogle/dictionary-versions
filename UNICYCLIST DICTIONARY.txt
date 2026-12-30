@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1732 - December 29, 2026 08:36 PM CT
+UNICYCLIST DICTIONARY v1733 - December 29, 2026 08:46 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1192,6 +1192,11 @@ diaphotothanize (v.) - to kill using light, e.g. a laser
 didia / diaduo / dudia / diaretes (n.) - the condition of having both diabetes and diarrhea, such as after consuming a cinnamunch-wrap supreme
 
 the die-cast is cast (expr.) - phrase used by toy car manufacturers to indicate the toy is molded and there is NO undoing it
+
+---------------------------------------------
+DiGiorno Paradox (n.) - the axiom that all commercially exchanged pizza must be delivered in some capacity, such as from the factory to the store or from the store to one's home.
+- Example: In 1996, DiGiorno faced legal trouble from disgruntled 'zza philosophers with their blatantly inaccurate slogan, defending themselves by saying, "We didn't say you couldn't cook it at our factory. It was your choice to buy it at the store!" After a $70 million settlement, they have now pivoted to 'zza-assembling vending machines to attempt to circumvent the DiGiorno Paradox, potentially replacing Neptune Dining according to an NIU Dining rumor.
+---------------------------------------------
 
 digital parsimony (n.) - the philosophy that one should produce less digital data and focus more on real experiences
 

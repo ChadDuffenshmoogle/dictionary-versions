@@ -296,6 +296,7 @@ Cylindnesday
 cyndrica Again
 Cyriling
 d horse always lanea
+d press cast
 ddle
 dead
 dead horse in your Patc
@@ -1014,6 +1015,7 @@ Geped
 gerepogothe isienst
 gerinkrse
 gertneussage
+getics
 git Amenoism
 glanoncerka deeggch
 glingo whorke
@@ -1396,6 +1398,7 @@ złotautent
 alefisk
 anneadies
 artituencies
+barefutatic
 bloaterfillsitestometer
 bomblors
 broadablenessestiestone
@@ -1890,6 +1893,7 @@ exicon | xicon
 expatrian | ex-expatriangus burg
 explosion | lexplosion
 f laughte | daughte
+f mode | in off mode
 f on | fo
 f tens of nones | tens of ones
 f the certainty | er the certainty
@@ -2720,6 +2724,7 @@ well | twell
 wen Botlina Coneball | neball
 which manoeuvre! | in of which manoeuvre!
 which marks | of which marks
+wiff | swiff
 wing apple jeopardy | pardy
 wirdplay | bwirdplay
 with one | to kill two birds with one dead horse
@@ -2755,4 +2760,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1731|re-giorno", "hical occurrence", "erainimkucoose", [], "thalicizes"] ---
+--- Seed: ["1732|anti-Giorno", "d press cast", "getics", ["wiff", "f mode"], "barefutatic"] ---

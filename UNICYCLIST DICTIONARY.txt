@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1734 - December 29, 2026 09:19 PM CT
+UNICYCLIST DICTIONARY v1735 - December 30, 2026 09:48 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -944,6 +944,11 @@ cretible (adj.) - (of a statement) seeming superficially correct, but lacking su
 cretid (adj.) - impregnated with salts of lime
 
 cretific (adj.) - pompously confident
+
+---------------------------------------------
+cribbler (n.) - 1. one who totally owns you in cribbage
+2. resider in a crib (usually... baby?)
+---------------------------------------------
 
 crisbordovering (n.) - when Cristian travels internationally
 

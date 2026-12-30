@@ -79,7 +79,7 @@ flarmsday (n.) - the Thursday after a flarm
 | `Syn:` `Ant:` `Derived:` `See also:` | Related words |
 | `Etym:` or `Pron:` | An etymology or pronunciation, only if it has none yet |
 
-✅ means it was added. A reply never changes or deletes what's already there. If the message coined more than one word, put the word you mean on the first line. Editing or deleting your reply later doesn't change the entry, so fix mistakes on the wiki.
+✅ means it was added. A reply never changes or deletes what's already there. If the message coined more than one word, put the word you mean on the first line. Edit your reply to change what it added, or delete it to undo it. Replies from before December 30, 2026 have to be fixed on the wiki.
 
 ## 3. Zoogs: words without a meaning yet
 

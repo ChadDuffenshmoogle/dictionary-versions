@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1731 - December 29, 2026 08:30 PM CT
+UNICYCLIST DICTIONARY v1732 - December 29, 2026 08:33 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -185,6 +185,8 @@ antifound (adj.) - trivial or shallow
 anti-front-form word (n.) - a word that is based off an existing word but just with a prefix or suffix removed from it
 Etymology: front-form of front-form word
 ---------------------------------------------
+
+anti-Giorno (adj.) - (of a pizza) delivered to someone else on your behalf *Hey Craig, are you coming to the potluck tonight? Yeah, I'll pizza anti-Giorno at your place in half an hour, and I'll plan to get there at 7:00.*
 
 anti-ironing board (n.) - another word for an oven mitt
 

@@ -106,7 +106,7 @@ When someone coins a word that's in the Zoogliography, the bot adds it to the **
 | `!getzoogs` or `!zoogliography` | Sends the current Zoogliography file |
 | `!wordcloud`, `!letterheatmap`, `!alphabarchart` | Fun charts |
 
-Every 100th word gets a celebration reply from the bot (a heading "🎉 *word* is the 1,700th Unicyclist Dictionary entry!" plus how long the last hundred took and the next stop), and every 500th word gets a shiny gold celebration image instead. Admins can preview both with `!testmilestone`.
+Every 100th word gets a celebration reply from the bot (a heading "🎉 *word* is the 1,700th Unicyclist Dictionary entry!" plus how long the last hundred took and the next stop), and every 500th word gets a shiny gold celebration image instead. Every 25 days in a row with a new word gets a reply too, with the streak's stats. Admins can preview all three with `!testmilestone`.
 
 The bot also celebrates the dictionary's birthday every **April 17 at 9:09 AM CT**, the moment the first word, *forbonk*, was coined in 2024. It replies to the original forbonk message with "Happy 3rd birthday unicyclist dictionary!!!!!!" (the number goes up each year).
 

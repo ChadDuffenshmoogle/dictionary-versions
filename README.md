@@ -51,7 +51,7 @@ flarmsday (n.) - the Thursday after a flarm
 
   | Saved as | You can also type |
   |---|---|
-  | `- Example:` | `Example:`, `Examples:`, `Ex:`, or just a sentence in quotation marks |
+  | `- Example:` | `Example:`, `Examples:`, `Ex:`, or just a sentence in quotation marks or *italics* |
   | `2.` (another meaning) | `+ another meaning` |
   | `word (v.) -` (another part of speech) | `(v.) - meaning` |
   | `Etymology:` | `Etymol:`, `Etym:`, `Ety:` |

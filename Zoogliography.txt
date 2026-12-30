@@ -642,6 +642,7 @@ rink, or liver
 rkegches
 rm word-blindnesday
 rned
+rock pot
 rorcadian a dead horse
 Rorctangentiality bias
 Rorctanglez
@@ -1063,6 +1064,7 @@ I whom to chog
 I'mpronetrillanompreade
 iarth Capernelyjepeppas
 icainiere-perm
+icasego Congsty
 icersh
 icounta
 ierigitio
@@ -1405,6 +1407,7 @@ broadablenessestiestone
 bullruns
 cocarpy
 corrosis
+cribblier
 crin
 davera
 devotiolect
@@ -1620,6 +1623,7 @@ baceggchesoul but your | baceggchesoul
 bacontuer | racontuer
 bama Northe | labama Northy
 bama Norther at a feath | bama Northe
+barug | abarug
 bble | able
 bbler | gibbler
 beard knife | ard knife
@@ -1736,6 +1740,7 @@ d procrastinating | procrast-inator
 D'Poba'Denucks | C. D'Poba'Denucks
 d-sounding | sound-sounding
 D. Pough | C. D. Pough
+dachi | tamagodachi
 Dakota Kentultimate | Kentultimate
 Dakota New Jersey Flori | jerse
 dale | ddle
@@ -1747,6 +1752,7 @@ dead horses | ad horses
 debroglary | debroggery
 debrorg | Icebrorg
 decalexapress cake | decalexapression
+decessor | ecessor
 deed | dead
 del major | duel major
 Demonopoly | opoly
@@ -1869,6 +1875,7 @@ erbous | nerbous
 ericalient | merica Americalient
 ering | duffering
 erior | serior
+erity | rity
 erkey | aerkey
 ertangeroo | angeroo
 erthe | werthe
@@ -1981,6 +1988,7 @@ hingle | chchingles
 hingo | methingo
 hlaponta | pershlapontaverbous
 hmetic Meanhook | Meanhook
+ho didn't Believer | Believer
 hode Island teef | and teef
 hoo-out | shoo-out
 hoodel | choodel
@@ -2576,6 +2584,7 @@ statial | 's Estatial
 stdecessor | postdecessor
 stein | to be Frankenstein
 stic | stice
+stin | stein
 stinator | crastinator
 stradamus | Postradamus
 strigram | equestrigram
@@ -2607,6 +2616,7 @@ Tenness | enness
 tens of tens of aver | tens of tens of tens
 ter & quarter | r & quarter
 ter at Fredder
+than off mode | loan off mode
 the bridge | water over the bridge
 the dead | the dead horse in the room
 the dead horses | straight from the dead horse's mouth
@@ -2760,4 +2770,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1732|anti-Giorno", "d press cast", "getics", ["wiff", "f mode"], "barefutatic"] ---
+--- Seed: ["1733|DiGiorno Paradox", "rock pot", "icasego Congsty", ["erity", "dachi", "barug", "stin", "ho didn't Believer", "than off mode", "decessor"], "cribblier"] ---

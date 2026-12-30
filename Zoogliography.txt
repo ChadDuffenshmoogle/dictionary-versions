@@ -479,6 +479,7 @@ lage
 Lake Great Again
 Lake Great Americated
 ld's in the bed
+lect
 lexicolantea
 lexicontraverbous
 lgia
@@ -1171,6 +1172,7 @@ Ohiniesm
 oied te
 okPT
 olayliverborsc
+om funt
 om Millnes
 omensaitund
 oncivill
@@ -1435,6 +1437,7 @@ restuarium
 subprolaps
 thalicizes
 unrehensiblesslessnesse
+vertrate
 zeptors
 
 --- Predicted Custom English Word ---
@@ -1609,6 +1612,7 @@ astalgaea | nostalgaea
 at around | beat around the dead horse bush
 atblatt | tblatt
 atched | stched
+ater | ator
 aterpicktchupstard | cheeburgmaterpicktchupstardnyunbun
 atic | aic
 atio | atic
@@ -2697,6 +2701,7 @@ unchartmonger | chartmonger
 und fooboo | Fooboo
 under criminal boss | e never criminal boss
 under the traprano | erthe
+unfor ite | unforcine
 unforcine | forcine
 unge
 uniculary | cuniculary
@@ -2778,4 +2783,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1734|FOBI", "ng Graverage bus", "poiever", ["roosan", "wing the horsese", "aravian", "ast-inator", "the horse away", "utodefinicial", "pperizer"], "diphonaries"] ---
+--- Seed: ["1735|cribbler", "lect", "om funt", ["ater", "unfor ite"], "vertrate"] ---

@@ -456,6 +456,7 @@ in the kettle
 in the pot car
 indiction
 ing-of-doors
+inglingmart
 ioke
 ions
 iPhone dead horse
@@ -788,6 +789,7 @@ zation Joe
 zoogemiclor/kemiklor
 
 --- Predicted Custom Unicyclist Word ---
+'hat Scet
 'zzle
 -ity
 . Denskasous
@@ -1417,6 +1419,7 @@ overbosh
 panthoscopydes
 papulters
 pekept
+pisifying
 playdation
 provirucine
 puckiesel
@@ -1771,6 +1774,7 @@ e 'thsma | the 'thsma
 e Alaskewnce | askewnce
 e certangle Conner
 e chase | the chase
+e chee | chee
 e early angry bush | ry bush
 e final | final
 e horse never civcop | horse never
@@ -2747,4 +2751,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1729|oleicat", "& quaresque", "ctu!", ["aterpicktchupstard", "debroglary", "apper"], "davera"] ---
+--- Seed: ["1730|de-giorno", "inglingmart", "'hat Scet", ["e chee"], "pisifying"] ---

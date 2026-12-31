@@ -445,6 +445,7 @@ I'mpreside
 I'mpress cast is cake
 I'mpressert
 iacrebechee
+ial L
 icer
 iche
 icon the table
@@ -1287,6 +1288,7 @@ setrany pric
 shic
 Shoosididely
 shosop
+Sisthee
 skaspogdeaw
 ske inkred biram
 sketrothin ey
@@ -1456,6 +1458,7 @@ restuarium
 sidentages
 sourcinogeny
 subprolaps
+tabolizations
 thalicizes
 unrehensiblesslessnesse
 vertrate
@@ -1779,6 +1782,7 @@ d chee | chee
 d cluzzle | cluzzle
 d Cyclexicalism | cyclexicalism
 d horse | ad horses
+d horse away | ad horse away
 d horse dead horse
 d knife | anti beard knife
 d Montalarm | rbontalarm
@@ -2515,6 +2519,7 @@ reakfast-for-dinner | breakfast-for-dinner
 ree-ender | chee-ender
 renroc | egnuol renroc
 repear | disrepear
+repella | sog repellant
 retid | cretid
 rexologist | aeologist
 rgborg | orgborg
@@ -2835,4 +2840,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1739|Curd Nerd: Into the culiverse", "Nevada Utah Wyoming and", "terightic", ["rtriate", "xty-sevenacity", "quirk", "y penappage"], "nonfabuls"] ---
+--- Seed: ["1740|krillitary", "ial L", "Sisthee", ["d horse away", "repella"], "tabolizations"] ---

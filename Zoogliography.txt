@@ -1428,6 +1428,7 @@ diphonaries
 dipteryx
 duellete
 evocated
+exstronic
 feuilles
 frequivalric
 herrilous

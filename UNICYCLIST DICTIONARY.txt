@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1738 - December 30, 2026 06:22 PM CT
+UNICYCLIST DICTIONARY v1738 - December 30, 2026 06:25 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1010,7 +1010,10 @@ crêpper (n.) - a Minecraft enemy known for exploding near the player, covering 
 
 cubices (n.) - arms and/or hands
 
+---------------------------------------------
 culiverse (n.) - universe in which every restaurant is Culver's and every state is Wisconsin
+- Example: "If you wish to make a CurderBurger from scratch, you must first invent the culiverse." - Carl Sagan
+---------------------------------------------
 
 ---------------------------------------------
 cullinow cawyatt (expr.) - an expression of complaint or frustration

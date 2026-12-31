@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1741 - December 31, 2026 12:30 AM CT
+UNICYCLIST DICTIONARY v1742 - December 31, 2026 09:42 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2254,6 +2254,8 @@ legable (adj.) - capable of being affixed to Legos or of having Legos affixed to
 legsterity (n.) - skill and control of one's legs, crucial in activities such as soccer, hacky sack, and taekwondo
 
 Let's pop the stack on that one (expr.) - (when discussing coding) to return to the main subject after going on a tangent
+
+letterally (adv.) - regarding spelling
 
 lexiamateur (n.) - a person who is just naturally kind of zen without needing drugs
 

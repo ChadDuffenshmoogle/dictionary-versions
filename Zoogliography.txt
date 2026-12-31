@@ -269,6 +269,7 @@ cide
 cinnabeat Again
 cinnamunchable
 cinnamunchin'
+ckly
 Clabberg
 claudecay
 cling and Liste
@@ -948,6 +949,7 @@ e-eyeada
 ead ho candery
 eanche
 eeficcebuser
+eemick
 egabler
 egarrompravcanal
 egne
@@ -1427,6 +1429,7 @@ loquini
 midsagies
 monogestituted
 overbosh
+overform
 panthoscopydes
 papulters
 pekept
@@ -1675,6 +1678,7 @@ calism | cyclexicalism
 callify | wallify
 Can't know way | ain't know way
 carpe | carper
+cars | ears
 case cake | pillowcase cake
 caseism | lowercaseism
 cawyatt | wyatt
@@ -1891,6 +1895,7 @@ ertangeroo | angeroo
 erthe | werthe
 es ce | eice
 esaurus-mongeroo | onger
+esch | es ce
 eses | eyes
 esn't brealism | breal
 esog | desog
@@ -1999,6 +2004,7 @@ hingo | methingo
 hlaponta | pershlapontaverbous
 hmetic Meanhook | Meanhook
 ho didn't Believer | Believer
+hock | shock
 hode Island teef | and teef
 hoo-out | shoo-out
 hoodel | choodel
@@ -2220,6 +2226,7 @@ nauschecroismore | croismore
 nces at Fredder | ter at Fredder
 ncher | ucher
 nchine | achine
+nching and Seeing board | ching
 nd teef | seef and teef
 ndeed | endeed
 ndercover employee | undercover employee
@@ -2368,6 +2375,7 @@ otten World | en World
 ounce | hunce
 ounge | ounce
 ouphemiclor | hemiclor
+ourses | yourses
 oursse | Moursse
 ourtfolm | pourtfolm
 ousin | cousousin
@@ -2422,6 +2430,7 @@ pourtfolm | Shourtfolm
 pperizer | despepperizer
 pressenge | messenge
 pring | ering
+proing-of-age | going-of-age
 proink | sproinks
 protozooglio | protozoog
 pshake | hipshake
@@ -2520,6 +2529,7 @@ rthright | berthright
 rtile | artile
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
+rupal | stunt quadrupal
 rus Banet | Torus Banet
 rview | naperview
 rxiscyz | bidvefowghijaklimnaptioquerxiscyz
@@ -2609,6 +2619,7 @@ sure | sue
 Sweem Machi | Spweem Machine
 syphus | Declisyphus
 t grillswitch | krillswitch
+t Katter parry bias | Katter
 t to compah | s to compah
 t's Quotin' up | tin' up
 tabon | mastabon
@@ -2730,6 +2741,7 @@ utodefinicial | autodefinicial
 utodezooger | autodezooger
 utter | atter
 utter ther | erthe
+vator | ator
 ve twixt | netive twixt
 venie | conveniency
 venor | grosvenor
@@ -2786,4 +2798,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1736|cribling", "ppilility", "ingrade!", [], "sourcinogeny"] ---
+--- Seed: ["1737|carchuterie board", "ckly", "eemick", ["ourses", "esch", "nching and Seeing board", "t Katter parry bias", "vator", "proing-of-age", "rupal", "hock", "cars"], "overform"] ---

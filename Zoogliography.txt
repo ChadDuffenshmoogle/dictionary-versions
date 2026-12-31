@@ -580,6 +580,7 @@ ones of the light
 onions
 oomph one Quall
 oonmances
+ooud
 ople
 ord-blington
 ore though
@@ -1244,6 +1245,7 @@ pres
 prescalient jclabarbera
 prion
 proistuph of try wa Com
+ptificebeaslob
 ptijader
 pumkid
 Qdoogy
@@ -1468,6 +1470,7 @@ sidentages
 sourcinogeny
 subprolaps
 tabolizations
+telettes
 thalicizes
 unrehensiblesslessnesse
 vertrate
@@ -1850,6 +1853,7 @@ e chee | chee
 e early angry bush | ry bush
 e final | final
 e horse never civcop | horse never
+e of laughte | f laughte
 e Qually penappapppen | penappapppen
 e Spweemster | Spweemster
 e's more | there's more than one way to bake a horse
@@ -2159,6 +2163,7 @@ kles | bles
 kleSandwich | eckleSandwich
 kota Kentured chee | d chee
 kota New Jersey Florida | Dakota New Jersey Flori
+kyr skier | skyr skier
 l cunnelism | cunnelism
 l ma! | LMAO
 labama Northy
@@ -2196,6 +2201,7 @@ lives | a watched dead horse never lives
 lize | rlize
 ll & Quincy | Dell & Quincy
 ll issue | kill issue
+ll-dayer | all-dayer
 llify | llity
 llioneric | ioner
 lmaxxing | axxing
@@ -2263,6 +2269,7 @@ n Joe | an Joe
 n one | zone
 n twixt | chicken twixt
 n'dip | r dip
+n't breadche | breadche
 n-ascend | con-ascending
 nacity sogger | vanity sogger
 nal apprecessor
@@ -2389,6 +2396,7 @@ oozles | anywhoozles
 opcivcopcivcop | over civcopcivcop
 opedia | clopediacre
 opedian rhythmia | opedia
+opium | pium
 opoly | zeldopoly
 optoner | Nooptoner
 or a dead horse never | horse never
@@ -2734,6 +2742,7 @@ train | contraindict
 treache | treach
 trigmania | questrigmania
 trish | thrish
+tterkey | butterkey
 tude | ture
 tund
 tupidity | argument from stupidity
@@ -2768,6 +2777,7 @@ und fooboo | Fooboo
 under criminal boss | e never criminal boss
 under the traprano | erthe
 unfor ite | unforcine
+unforchesoul | unforch
 unforcine | forcine
 unge
 uniculary | cuniculary
@@ -2852,4 +2862,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1743|culverse", "d kid", "broiste", [], "cheetence"] ---
+--- Seed: ["1744|cul-averse", "ooud", "ptificebeaslob", ["tterkey", "kyr skier", "n't breadche", "opium", "unforchesoul", "e of laughte", "ll-dayer"], "telettes"] ---

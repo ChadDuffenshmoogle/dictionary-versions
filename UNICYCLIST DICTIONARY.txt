@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1742 - December 31, 2026 09:42 AM CT
+UNICYCLIST DICTIONARY v1743 - December 31, 2026 01:18 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1021,6 +1021,8 @@ culiverse (n.) - universe in which every restaurant is Culver's and every state 
 cullinow cawyatt (expr.) - an expression of complaint or frustration
 Etymology: https://discord.com/channels/1050191625508364339/1179267943297712198/1426755575890444319
 ---------------------------------------------
+
+culverse (adj.) - across the street from Culver's
 
 Culvert's (p.n.) - an American regional fast-casual restaurant chain with its locations integrated into those large tunnel-like pipes you see under roads sometimes
 

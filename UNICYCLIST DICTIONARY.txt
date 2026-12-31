@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1737 - December 30, 2026 06:07 PM CT
+UNICYCLIST DICTIONARY v1738 - December 30, 2026 06:22 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1009,6 +1009,8 @@ Crystian Borgabeheres / CrysBorgo (p.n.) - Robo Cristian
 crêpper (n.) - a Minecraft enemy known for exploding near the player, covering them in fruit spreads and/or creams
 
 cubices (n.) - arms and/or hands
+
+culiverse (n.) - universe in which every restaurant is Culver's and every state is Wisconsin
 
 ---------------------------------------------
 cullinow cawyatt (expr.) - an expression of complaint or frustration

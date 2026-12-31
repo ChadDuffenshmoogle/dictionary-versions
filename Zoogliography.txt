@@ -406,6 +406,7 @@ fugerate
 g appraiser
 g togetherology
 garignature
+gets thesiana Ohio Geor
 ggeggchebun
 Gilbert care Washington
 gilburgequent Day
@@ -948,6 +949,7 @@ e Expater
 e-eyeada
 ead ho candery
 eanche
+eds theemacalse"
 eeficcebuser
 eemick
 egabler
@@ -1401,6 +1403,7 @@ zoostrainio
 złotautent
 
 --- Predicted English Word ---
+agnostigophilatial
 alefisk
 anneadies
 artituencies
@@ -2062,6 +2065,7 @@ ip'n'dip | prescrip'n'dip
 ipedontapontaining | aining
 ippingles | isingles
 irambus | enirambus
+iraoke | chairaoke
 ircusized | Circusized
 irds with detriments | friends with detriments
 is bad procrasty | crasty
@@ -2798,4 +2802,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1737|carchuterie board", "ckly", "eemick", ["ourses", "esch", "nching and Seeing board", "t Katter parry bias", "vator", "proing-of-age", "rupal", "hock", "cars"], "overform"] ---
+--- Seed: ["1738|culiverse", "gets thesiana Ohio Geor", "eds theemacalse\"", ["iraoke"], "agnostigophilatial"] ---

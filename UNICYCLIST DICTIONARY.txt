@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1744 - December 31, 2026 01:19 PM CT
+UNICYCLIST DICTIONARY v1745 - December 31, 2026 01:20 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2850,6 +2850,8 @@ Porta-Pianto (n.) - a porta-potty with a piano inside it
 portchânteau (n.) - physically combining two really big fancy houses to make one really, really big fancy house
 
 Portillionaire (n.) - one who spends at least 80% of their income on Portillo's
+
+post hoc ergo copter hoc (expr.) - informal fallacy of unjustly attributing problems to helicopters
 
 postdecessor (n.) - synonym of successor, someone who comes after
 

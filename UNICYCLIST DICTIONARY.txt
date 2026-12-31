@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1739 - December 30, 2026 08:16 PM CT
+UNICYCLIST DICTIONARY v1740 - December 31, 2026 12:28 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2212,6 +2212,8 @@ krill issue (n.) - 1. an inability to swim backwards
 2. poor technique in the game Krillion
 krill issue (expr.) - used to poke fun at a seafood allergy
 ---------------------------------------------
+
+krillitary (n.) - guardians of the sea
 
 krillswitch (n.) - a lever or button that can be activated to drop oodles of shrimp into a room in case of emergency
 

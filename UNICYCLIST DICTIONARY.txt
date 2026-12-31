@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1745 - December 31, 2026 01:20 PM CT
+UNICYCLIST DICTIONARY v1745 - December 31, 2026 01:21 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -2851,7 +2851,7 @@ portchânteau (n.) - physically combining two really big fancy houses to make on
 
 Portillionaire (n.) - one who spends at least 80% of their income on Portillo's
 
-post hoc ergo copter hoc (expr.) - informal fallacy of unjustly attributing problems to helicopters
+post hoc ergo copter hoc (expr.) - informal fallacy of unjustly attributing problems to helicopters; literally "after this, therefore, because a helicopter did it."
 
 postdecessor (n.) - synonym of successor, someone who comes after
 

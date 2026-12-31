@@ -545,6 +545,7 @@ nerbontaverbous
 nes of gab
 nes of theory
 netive twixt
+Nevada Utah Wyoming and
 ng Graverage bus
 nicychroning Wedness
 nicychrowing Gravenge
@@ -1332,6 +1333,7 @@ tarpluzzle
 tato of torserig
 ted haira
 temorn thee
+terightic
 th Dakirdn't Agacent
 th th maxic
 theer
@@ -1433,6 +1435,7 @@ incipate
 loquini
 midsagies
 monogestituted
+nonfabuls
 overbosh
 overform
 panthoscopydes
@@ -2455,6 +2458,7 @@ quill a funeral | I will a funeral
 quine | aquine
 quipedonta | tricontapontasesquipedontaverbonta
 quiri | fdakquiri
+quirk | quiri
 r & quarter | quarter
 r cheeburber | cheeburber
 r guitarian | fruitarian
@@ -2533,6 +2537,7 @@ rth Dakotaki | ma North Dakotaki
 rthe | erthe
 rthright | berthright
 rtile | artile
+rtriate | Mozartriate
 rudence | jurimprudence
 ruit baceggchebag | baceggchebag
 rupal | stunt quadrupal
@@ -2783,9 +2788,11 @@ xical Joe
 xicon | Cyclexicon
 xpatronologist | derpatronologist
 xplose | explose
+xty-sevenacity | acity
 y bush | ry bush
 y howdy hearsy | hearsy
 y mattress | Northern Illinois University mattress cake
+y penappage | freasonably penappage
 y-opoly | dopoly
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
@@ -2804,4 +2811,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1738|culiverse", "gets thesiana Ohio Geor", "eds theemacalse\"", ["iraoke"], "agnostigophilatial"] ---
+--- Seed: ["1739|Curd Nerd: Into the culiverse", "Nevada Utah Wyoming and", "terightic", ["rtriate", "xty-sevenacity", "quirk", "y penappage"], "nonfabuls"] ---

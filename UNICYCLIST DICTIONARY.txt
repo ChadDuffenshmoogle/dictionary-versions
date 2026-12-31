@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1740 - December 31, 2026 12:28 AM CT
+UNICYCLIST DICTIONARY v1741 - December 31, 2026 12:30 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -226,6 +226,8 @@ arche (v.) - to shoot an arrow
 arentgument (n.) - an argument that all parties disclaim is happening
 
 argument from stupidity (expr.) - a logical fallacy in which the speaker is big dumb
+
+arkrillery (n.) - weapons fired by the krillitary, though they have never needed to be drawn as the mere presence of the krillitary inspires an aquatic nation to peace
 
 arle (n.) - a dictionary word that is primarily created for its aesthetic value rather than for its semantic utility
 

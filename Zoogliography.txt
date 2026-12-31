@@ -257,6 +257,7 @@ C. D'Poba'Denuckles
 cambient restra
 Can't look a leg
 canoeuvre!
+ceggchequalate
 ch billnessenge
 chatlight from theory
 chchington South
@@ -1032,6 +1033,7 @@ gerepogothe isienst
 gerinkrse
 gertneussage
 getics
+ggchemontack
 git Amenoism
 glanoncerka deeggch
 glingo whorke
@@ -1461,6 +1463,7 @@ papulters
 pekept
 pisifying
 playdation
+prometax
 provirucine
 puckiesel
 recretergue
@@ -1874,6 +1877,7 @@ ecessor | ocessor
 echatblatt | Googlechatblatt
 echeese | "The mouse who chooses the trap has no right to complain of the cheese"
 echerplyrizzler | izzle
+eckedeuterize | deuter
 eckleSandwich | dwich
 ecoding | dysvibecoding
 ecorous | Indecorous
@@ -2021,6 +2025,7 @@ guist | gist
 gunckly | chunckly
 h on | xon
 h yaccish | yakish yaccish
+habroth | phabrothe
 hanize | diaphotothanize
 hardcore | hardcore Frisbee
 he dead | the dead
@@ -2131,6 +2136,7 @@ itic
 itortision | tortision
 itos | ito
 itudinal apprecessor | the final apprecessor
+ivebolt | livebolt
 ives | lives
 ivieve | Genievivieve
 ivilicoveringles | ingles
@@ -2243,6 +2249,7 @@ mbillness | cambillness
 mbplacebox | bplace
 mbre | more
 mcrois | carnamcrois
+media | edia
 megot | smegot
 Mesies | Mesie
 messagespific | smessagespified
@@ -2267,6 +2274,7 @@ n beat America Again | Again
 n Borgort | forgort
 n Joe | an Joe
 n one | zone
+n one dead horse | iPhone dead horse
 n twixt | chicken twixt
 n'dip | r dip
 n't breadche | breadche
@@ -2426,6 +2434,7 @@ ostwards | utwards
 ot hock | crot hocket
 ot hock pockleSandwich | kleSandwich
 ota New Mexicon | exicon
+otagon | protagon
 otissert | rotisser
 otten World | en World
 ounce | hunce
@@ -2714,6 +2723,7 @@ theory | die on theory
 thers | crothers
 thesian rhythmia | opedian rhythmia
 thiever cake | thiever
+thing | ching
 THINMAGAGA | MAGAGA
 thlon | claudecathlon
 Threego Threego and bal | Threego
@@ -2862,4 +2872,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1744|cul-averse", "ooud", "ptificebeaslob", ["tterkey", "kyr skier", "n't breadche", "opium", "unforchesoul", "e of laughte", "ll-dayer"], "telettes"] ---
+--- Seed: ["1745|post hoc ergo copter hoc", "ceggchequalate", "ggchemontack", ["ivebolt", "n one dead horse", "eckedeuterize", "habroth", "otagon", "thing", "media"], "prometax"] ---

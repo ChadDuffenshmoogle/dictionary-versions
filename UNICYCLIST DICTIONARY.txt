@@ -379,7 +379,7 @@ banazana (n.) - banana pizza
 
 bang (n.) - an expletive censored by writing the first letter followed by an asterisk (e.g. f*, s\*, h\*, etc.)
 
-bani==bingo (?) - a false equivalence, a logically unsound proposition
+bani==bingo (expr.) - a false equivalence, a logically unsound proposition
 
 barbosity (n.) - the degree to which a mustache or beard can be twirled
 

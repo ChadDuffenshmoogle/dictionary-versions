@@ -184,6 +184,7 @@ zummer
 's Estatial
 -down
 -ironicle
+.C. La Borgort
 /gifs/grief-geomething
 a dead horse in the cer
 a fly with detriment
@@ -816,6 +817,7 @@ zoogemiclor/kemiklor
 'zzle
 -ity
 . Denskasous
+.crainagruck peción
 a Coniuannicle
 a deater
 a der thee trifiendyste
@@ -1486,6 +1488,7 @@ pisifying
 playdation
 prometax
 provirucine
+ptyalities
 puckiesel
 recretergue
 rematousnessessionedica
@@ -1738,6 +1741,7 @@ bow dash | ainbow dash
 bplace | tombplace
 break a leg | don't break a leg
 break it | If it ain't fixed, don't break it
+breakeeps the horse | the horse
 breale | breal
 brentgue | Brent
 brogger | brogler
@@ -1771,6 +1775,7 @@ ch of sand
 chebi | seggchebisc
 checrois | eggchecrois
 ched | chee
+chee-eyes | imchee-eyes
 cheeburger | cheeburber
 cheem | chee
 cheeni | cheesi
@@ -1781,6 +1786,7 @@ china | deus ex wachina
 ching | china
 chlortem | post-perschlortem
 choost of the royal Wii | the royal Wii
+choup | brochoup
 Chrishting | inchrishting
 chrowing taco | throwing taco
 chun | shun
@@ -1982,6 +1988,7 @@ esch | es ce
 eses | eyes
 esn't brealism | breal
 esog | desog
+essential | unessential
 essis | any press is bad press
 essuous | distressuous
 etime | zonetime
@@ -2329,12 +2336,14 @@ ncher | ucher
 nchine | achine
 nching and Seeing board | ching
 nd teef | seef and teef
+ndecorous | Indecorous
 ndeed | endeed
 ndercover employee | undercover employee
 ndormify | endormify
 neball | Rorctangle Coneball
 nehead | phonehead
 nepping tacoyaki | tacoyaki
+nesday | Cylindnesday
 New Mexicontuer
 nforch | forch
 ng the | nt Patong ther
@@ -2368,6 +2377,7 @@ ntuer | racontuer
 nuend | innuend
 nuinely | inely
 o Hong Shoo! | Xiao Hong Shoo!
+o put the bag | hebag
 oach | coach
 oard | tard
 oash | oach
@@ -2404,6 +2414,7 @@ omatosomatiche | osomatosomatiche
 omba | bomba
 ombus | dian Borbrhombus
 ombyo | Combyo
+ombé(e) | catacombé(e)
 omedioke | medioke
 ommander | JCmander
 omparine | boomparine
@@ -2519,6 +2530,7 @@ Perpoundem fordle
 perschen | porschen
 perschlort | post-perschlortem
 phabrothe | brothe
+phenment | enment
 phist | phisticated
 phoria | disphoria
 pista | pistands
@@ -2790,6 +2802,7 @@ titodezoog | de-zoog
 tization | ication
 tlina Louisian Joe | Louisian
 to kill issue
+Toast | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 todeautogooz | autogooz
 todwasher | autodwasher
 tombplacebogus | placebogus
@@ -2926,4 +2939,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1752|gaspin", "breaking with on the to", "usens", ["illery", "rg Bots", "agonista", "ficate", "in't break peace"], "moveator"] ---
+--- Seed: ["1753|calude", ".C. La Borgort", ".crainagruck peción", ["ombé(e)", "breakeeps the horse", "ndecorous", "choup", "essential", "nesday", "o put the bag", "Toast", "chee-eyes", "phenment"], "ptyalities"] ---

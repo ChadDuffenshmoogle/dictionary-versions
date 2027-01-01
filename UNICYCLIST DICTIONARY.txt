@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1753 - January 01, 2027 04:45 PM CT
+UNICYCLIST DICTIONARY v1754 - January 01, 2027 05:00 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -831,6 +831,11 @@ cloist (v.) - to seclude oneself from the outside world or from distractions
 ---------------------------------------------
 cloist the sails (expr.) - 1. to lower a ship's sails or tie them to the mast
 2. (figuratively) to end or turn back from a journey
+---------------------------------------------
+
+---------------------------------------------
+Cloode (p.n.) - nickname for Claude when it says something dumb
+- Example: "🦄 Wait, that's a unicorn! Let me give you the correct one: 🦭 Hmm, that's a seal. I apologize ... The seahorse emoii does exist in Unicode (🦄 is definitely not it!)" said Cloode, suffering from smarmaquinimania.
 ---------------------------------------------
 
 Clordle (p.n.) - Unicyclist Dictionary Wordle

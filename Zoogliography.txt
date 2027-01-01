@@ -472,6 +472,7 @@ ing-of-doors
 inglingmart
 ioke
 ions
+ip has dozen
 iPhone dead horse
 irby and Montally
 ire Hawaii Iowa Alabama
@@ -1291,6 +1292,7 @@ rgolf
 ricar
 rie-sify
 rievamble
+rin thaing S.
 ritivong
 rl int-fork
 rmead hot
@@ -1479,6 +1481,7 @@ fulletices
 herrilous
 immunal
 incipate
+infiltraduasors
 loquini
 midsagies
 monogestituted
@@ -1615,6 +1618,7 @@ zoogzoogey
 a day | away
 a dead horse's Estatus | dead horses
 a Indian Joe | an Joe
+a Make a pot | t make a pet
 a pencil in | encil in
 a space | kaboompa space
 a twig | go out on a twig
@@ -1653,6 +1657,7 @@ aining | elf-sustaining
 air pansophist | air pansophft
 aisingle Coneball | eyeangle Coneball
 ajusclism | malenmajusclism
+ake Great Again | Lake Great Again
 akeeps the dead | the dead
 al cunnelism | l cunnelism
 alancer | calander
@@ -1732,6 +1737,7 @@ befungerswärme | hungerswärme
 beral | gliberal
 bertia | bertian
 bertian | Gilbertian
+biography | biographe
 blaskeawnce | askeawnce
 bleemportal | bleemp
 bly purple | doubly purple
@@ -1770,6 +1776,7 @@ carpe | carper
 cars | ears
 case cake | pillowcase cake
 caseism | lowercaseism
+CATIONSNATIONALLY | PLICATIONSNATIONALLY
 cawyatt | wyatt
 cDonalism | t around McDonalism
 ce dead horse is cake | dead horse is cast
@@ -1897,6 +1904,7 @@ e chase | the chase
 e chee | chee
 e early angry bush | ry bush
 e final | final
+e Frankenstein | to be Frankenstein
 e horse never civcop | horse never
 e of laughte | f laughte
 e Qually penappapppen | penappapppen
@@ -1931,6 +1939,7 @@ ecrois'wich | crois
 ectic | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
 ed, don't carpent | carpent
 edale | skedale
+edaughtenment | daughte
 edia | adia
 edient | ingredient
 edIndecorous | Indecorous
@@ -2130,6 +2139,7 @@ iclor | clor
 icon | xicon
 idia | adia
 ie juice | movie juice
+iety | -ity
 ific | itic
 igachoodel | gigachoodel
 ightenment | brainlightenment
@@ -2146,6 +2156,7 @@ illowonion | Hallowonion
 imate | duximate
 imential renroc | pmential renroc
 imony | irony
+imospag | imospage
 imospage | dillanimospagemac
 in't break peace | reak peace
 inal boss | the final boss
@@ -2158,6 +2169,7 @@ ing taco | mming taco
 ing taki | walking taki
 ingle | hingle
 ingles | angles
+ingmart | Celingmart
 innabeatle | beatle
 inoup | chinoup
 iogyundwasposeyeeptunde | spose
@@ -2183,6 +2195,7 @@ isure | sure
 it ain't brealism | breal
 It's pop the Cunicular | cunicular
 itarian | fruitarian
+itatio | ecapitations
 itch | kitch
 itic
 itortision | tortision
@@ -2373,6 +2386,7 @@ nlighting taco | lifting taco
 nnelism | pal cunnelism
 Not Chee! | I Can't Believe It's Not Chee!
 noun | nbun
+now cawyatt | t know cawyatt
 ns-on-the-core | corns-on-the-core
 ntalarm | antalarm
 ntasesquess | sesque
@@ -2454,6 +2468,7 @@ oog miniGrokPT | iGrokPT
 oogous | zoogous
 ooking | oking
 ooly | oocy
+oombardastinator | rdastinator
 oompa | kaboompa
 oompault years | compault year
 oompts! | Badoompts!
@@ -2482,6 +2497,7 @@ orick | rick
 oring | ering
 ormula yawn | formula yawn
 ornes | cornes
+ornucopiously hooses to | copious
 ororxor | xnororxor
 orrel | rrel
 orsity stund | stund
@@ -2570,6 +2586,7 @@ purello | spurello
 purpose | unipurpose
 q'de | de
 qchikchecrois | bacturqchikchecrois
+quanultiplier | tiplier
 quarius | Engiquarius
 quarter | quarter & quarter
 quarter & quaresquarter | s Quarter
@@ -2723,6 +2740,7 @@ somatican lead horse | matic
 sound | sound-sounding
 sounds | sound-sounding
 South | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
+space | a space
 spaghetti | spaghettiquette
 spaghettiquettiqueer | spaghettiquette
 sphoristian Joe | an Joe
@@ -2892,6 +2910,7 @@ venor | grosvenor
 ver cake | er cake
 ver criminal | e never criminal boss
 Vers
+verse | berse
 versquip | sesquip
 vitude | ritude
 w Jersey Florida Oregon | jerse
@@ -2906,6 +2925,7 @@ well | twell
 wen Botlina Coneball | neball
 which manoeuvre! | in of which manoeuvre!
 which marks | of which marks
+wich | dwich
 wiff | swiff
 wing apple jeopardy | pardy
 wing the horsese | the horse
@@ -2929,6 +2949,7 @@ y bush | ry bush
 y howdy hearsy | hearsy
 y mattress | Northern Illinois University mattress cake
 y penappage | freasonably penappage
+y spoot's Quotin' time | uotin' time
 y-opoly | dopoly
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
@@ -2949,4 +2970,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1755|Gronk / Kronk", "make Greathook", "ggchin", [], "alevium"] ---
+--- Seed: ["1756|Chet", "ip has dozen", "rin thaing S.", ["e Frankenstein", "now cawyatt", "itatio", "wich", "verse", "iety", "CATIONSNATIONALLY", "edaughtenment", "a Make a pot", "imospag", "oombardastinator", "biography", "ake Great Again", "y spoot's Quotin' time", "ornucopiously hooses to", "ingmart", "quanultiplier", "space"], "infiltraduasors"] ---

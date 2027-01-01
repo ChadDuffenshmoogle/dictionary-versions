@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1746 - January 01, 2027 09:52 AM CT
+UNICYCLIST DICTIONARY v1747 - January 01, 2027 12:28 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3367,6 +3367,8 @@ Skewska (p.n.) - movies are played at a customizable angle, anywhere between 15 
 skibi (adj.) - alt of "drunk"
 
 skilliterate (adj.) - having a literacy skill issue
+
+Sklyrk (p.n.) - hip and rad new brand of earbuds inspired by fish, generating sound through vibrating water
 
 skog (v.) - to rain in excess (sky sog)
 

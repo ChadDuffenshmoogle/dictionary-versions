@@ -784,6 +784,7 @@ Unicychronome
 Unicycle
 unlike a gun
 unreasonably penappapen
+unternating
 unum
 urus-montal
 use who didn't know way
@@ -943,6 +944,7 @@ conoey
 cords
 cras of the is
 cratediespalpped
+crece
 croccivcovenchine
 crost-ple
 crêppas inck
@@ -1462,6 +1464,7 @@ bullruns
 catapulous
 cheetence
 cocarpy
+concilmable
 corrosis
 cribblier
 crin
@@ -1967,6 +1970,7 @@ elf-sustable | stable
 Elpharice | alpharice
 elpp | yelpp
 emiklor | kemiklor
+emis | emism
 emism | mism
 emonopoly-opoly | Monopoly-opoly
 employee | undercover employee
@@ -1997,6 +2001,7 @@ ering | duffering
 erior | serior
 erity | rity
 erkey | aerkey
+ermacturqchikchecrois | bacturqchikchecrois
 ertangeroo | angeroo
 erthe | werthe
 es ce | eice
@@ -2778,6 +2783,7 @@ t Katter parry bias | Katter
 t to compah | s to compah
 t's Quotin' up | tin' up
 tabon | mastabon
+tack covering | ering
 tamagodacher | tamagodachi
 tapontaverage bus | forbontaverage bus
 taponymous | ponymous
@@ -2854,6 +2860,7 @@ uarter | quarter
 uarter & quarter | quarter & quarter
 uavamole | guavamole
 uavwa | guavwa
+ubfluousquousquonch | squonch
 ubius | Ukkubius
 ubrizzle | izzle
 ucher | brucher
@@ -2970,4 +2977,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1756|Chet", "ip has dozen", "rin thaing S.", ["e Frankenstein", "now cawyatt", "itatio", "wich", "verse", "iety", "CATIONSNATIONALLY", "edaughtenment", "a Make a pot", "imospag", "oombardastinator", "biography", "ake Great Again", "y spoot's Quotin' time", "ornucopiously hooses to", "ingmart", "quanultiplier", "space"], "infiltraduasors"] ---
+--- Seed: ["1757|roadste", "unternating", "crece", ["tack covering", "ubfluousquousquonch", "ermacturqchikchecrois", "emis"], "concilmable"] ---

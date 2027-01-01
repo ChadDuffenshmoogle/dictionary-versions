@@ -589,6 +589,7 @@ ooud
 ople
 ord-blington
 ore though
+orld
 orner sore shoes
 orus Banorg
 out of a kaboosific
@@ -1328,6 +1329,7 @@ sprodegabine
 Spweeh-cronwatozoostase
 Spwen D'Pornese
 Spwensaush
+Spwerk
 sque wensactib
 squism
 squoutonnechee
@@ -1480,6 +1482,7 @@ recretergue
 rematousnessessionedica
 rerevivial
 restuarium
+secuttie
 sidentages
 sourcinogeny
 subprolaps
@@ -2068,6 +2071,7 @@ hesauseggchebisc | sauseggchebisc
 hesis | esthesis
 hhhhh | fdakjhfjdkashfkjdahfjkahfjakhfkjadhfjkafhjkdahfjkahfkjdhfkjdhfjkdfhkjdhfjdkhfkjdhsajfkahjkfdhajkfhdjakhfjdkahfjdkahfjkdfhjkahjkhjkhjkhjkhjhjkhkjhjkhjkhjkhjkhjkhkjhjkhkjhjkhjkhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
 hhhhhhhhhhhhhhh | hhhhh
+hicken | chicken twixt
 hing | aing
 hingle | chchingles
 hingo | methingo
@@ -2240,6 +2244,7 @@ lopedianchor | medianchor
 lorne | forlorner lounge
 losh | glosh
 loyee | employee
+lphafied | alphafied
 lth detrimental | detrimental
 ltimate | heptultimate
 ltra-mod | ultramod
@@ -2465,6 +2470,7 @@ ouphemiclor | hemiclor
 ourses | yourses
 oursse | Moursse
 ourtfolm | pourtfolm
+ourtnoilale | courtnoilale
 ousin | cousousin
 out-down | shout-down
 over civcop | overcover undercover civcopcivcop
@@ -2490,6 +2496,7 @@ pe cat out on thesis | hesis
 peace | wreak peace
 peety | Jeepeety
 pen out onestic | nappapen out onestic
+penappagebait | pagebait
 penappapppen | penpinappapppen
 pensatio | pensio
 Perpoundem fordle
@@ -2501,6 +2508,7 @@ phoria | disphoria
 pista | pistands
 pistandary alcolade | alcolade
 pizzlerow | izzle
+PLICATIONSNATIONALLY | ication
 ployee | loyee
 pmeanik | supmeanik
 pocket | pocket choc
@@ -2851,6 +2859,7 @@ wagianto | wagiant
 wallington | walling
 warr | twarr
 water, butterkey | butterkey
+weatheres | weath
 weathern Illing | weath
 weemy | Spweemy
 well | twell
@@ -2897,4 +2906,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1747|Sklyrk", "ncrast-ination-figuring", "edIndobatiourpog", ["from stupified", "tcheddar", "mail"], "unfiltralizes"] ---
+--- Seed: ["1748|thrival", "orld", "Spwerk", ["penappagebait", "hicken", "ourtnoilale", "lphafied", "PLICATIONSNATIONALLY", "weatheres"], "secuttie"] ---

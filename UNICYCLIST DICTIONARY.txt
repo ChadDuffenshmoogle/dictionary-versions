@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1755 - January 01, 2027 05:03 PM CT
+UNICYCLIST DICTIONARY v1756 - January 01, 2027 05:07 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -720,6 +720,8 @@ Pronunciation: /tʃɚ'ɹiʃ/
 ---------------------------------------------
 
 ches (n.) - (Dianism) alt. of yes
+
+Chet (p.n.) - nickname for ChatGPT when it says something dumb
 
 chex and balances (expr.) - fundamental system of trail mix, ensuring a proper mixture so as not to be overpowered by any one component. Even the M&Ms must have their place.
 

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1748 - January 01, 2027 04:33 PM CT
+UNICYCLIST DICTIONARY v1749 - January 01, 2027 04:34 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1866,6 +1866,8 @@ guavamole (n.) - a dip made of mashed guava, salt, and citrus juice (sorry, guav
 guavwa (n.) - alt. of "guava"
 
 gubble (n.) - goop mixed with rocks
+
+guglielmous / guglialmous (adj.) - having googly eyes
 
 ---------------------------------------------
 Gwad (n.) - a large pile of money in the offering basket at church; God's wad (of cash)

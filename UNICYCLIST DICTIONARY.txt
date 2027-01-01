@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1754 - January 01, 2027 05:00 PM CT
+UNICYCLIST DICTIONARY v1755 - January 01, 2027 05:03 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1851,6 +1851,8 @@ griece (n.) - grand niece
 grilled chee (n.) - a grilled with a chee
 
 groce (v.) - to buy or sell groceries
+
+Gronk / Kronk (p.n.) - nickname for Grok when it says something dumb
 
 grork (n.) - ground pork
 

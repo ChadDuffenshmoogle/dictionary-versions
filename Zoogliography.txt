@@ -395,6 +395,7 @@ f gab
 f my hears
 f occurench billness
 f tens of tennissippi
+f the bird gets
 f-geomethings
 falacticut that
 fiction Joe
@@ -1287,6 +1288,7 @@ rl int-fork
 rmead hot
 rmod
 rof grish
+roints
 rotterima Greebrus
 rros
 rsety
@@ -1436,6 +1438,7 @@ złotautent
 --- Predicted English Word ---
 agnostigophilatial
 alefisk
+analyzates
 anneadies
 artituencies
 barefutatic
@@ -1725,6 +1728,7 @@ bomba | Boomba
 boomparine | oompa
 bordovergize | bordovering
 borge | worge
+boss | B.O.S.
 bow dash | ainbow dash
 bplace | tombplace
 break a leg | don't break a leg
@@ -2897,6 +2901,7 @@ y-opoly | dopoly
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
 ybril | Cybril
+year | pear
 yfooted | pussyfooted
 yligh | Daylight Spending Time
 ylvania | New York Texas Mississippi North Carolina Connecticut Tennessee New Mexico Minnesota New Hampshire Hawaii Iowa Alaska Kansas South Carolina Louisiana Ohio Georgia Nevada Utah Wyoming Colorado Oklahoma Maine Alabama North Dakota Kentucky Illinois Vermont Michigan Wisconsin Delaware Washington South Dakota Pennsylvania Massachusetts Maryland Rhode Island Montana Indiana Missouri West Virginia Virginia New Jersey Florida Oregon Idaho Arizona Arkansas California Nebraska Toast
@@ -2912,4 +2917,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1749|guglielmous / guglialmous", "hmetizer", "raltre", ["-crowave", "rowave", "seggchement", "peelinator"], "nonstrusions"] ---
+--- Seed: ["1750|monstropolous", "f the bird gets", "roints", ["year", "boss"], "analyzates"] ---

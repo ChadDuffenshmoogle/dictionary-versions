@@ -783,6 +783,7 @@ Unicycle
 unlike a gun
 unreasonably penappapen
 unum
+urus-montal
 use who didn't know way
 useggchecroingby
 ut of gab
@@ -1225,6 +1226,7 @@ orty
 osiamediplanchemev Joe
 ostullipste
 oteinger
+ourth mataguarcemil
 oushies
 oussouterad fowl
 p'pmpt
@@ -1452,6 +1454,7 @@ bloaterfillsitestometer
 bomblors
 broadablenessestiestone
 bullruns
+catapulous
 cheetence
 cocarpy
 corrosis
@@ -1797,6 +1800,7 @@ cilk | calk
 claudecapote | laudecapote
 clexical Joe | xical Joe
 clexicon the land | exicon
+clinguistian | linguist
 clock | cloce
 clopedian Borgabehered | an Borgabehered
 clopedian Joe | glopedian Joe
@@ -1902,6 +1906,7 @@ ead horses | ad horses
 eadia | adia
 eakeep a leg | keep a leg
 ealth detriment | health detriments
+eased | iceased
 easonablesquirk | squirk
 eat Americal | Great Americal
 eball | Rorctangle Coneball
@@ -2906,6 +2911,8 @@ with one | to kill two birds with one dead horse
 wn sogger | lawn sogger
 wordle | ordle!
 worg | forg
+working | soft-working
+World | orld
 worm | worg
 wyatt | t know cawyatt
 x wachinoup | chinoup
@@ -2939,4 +2946,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1753|calude", ".C. La Borgort", ".crainagruck peción", ["ombé(e)", "breakeeps the horse", "ndecorous", "choup", "essential", "nesday", "o put the bag", "Toast", "chee-eyes", "phenment"], "ptyalities"] ---
+--- Seed: ["1754|Cloode", "urus-montal", "ourth mataguarcemil", ["World", "clinguistian", "eased", "working"], "catapulous"] ---

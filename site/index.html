@@ -217,6 +217,14 @@
     font-weight: 400;
     font-size: 0.95rem;
   }
+  .additions-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0 12px; }
+  .zoom-control { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 0.8rem; color: var(--muted); }
+  .zoom-control strong { min-width: 2.2em; text-align: center; color: var(--accent); }
+  .zoom-control button {
+    background: var(--panel); color: var(--accent); border: 1px solid var(--line);
+    border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; font-weight: 700; line-height: 1;
+  }
+  .zoom-control button:disabled { opacity: 0.35; cursor: default; }
   .additions-footer {
     display: flex;
     justify-content: space-between;
@@ -594,8 +602,22 @@
     </div>
 
     <div class="card wide">
-      <h2>New Words Added Over Time</h2>
-      <canvas id="additionsChart"></canvas>
+      <div class="additions-head">
+        <h2>New Words Added Over Time</h2>
+        <div class="zoom-control">
+          Zoom
+          <button type="button" id="additionsZoomOut" title="Zoom out" aria-label="Zoom out" disabled>&minus;</button>
+          <strong id="additionsZoomValue">1×</strong>
+          <button type="button" id="additionsZoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+      <div id="additionsScroll" style="overflow-x:auto;">
+        <div id="additionsWide">
+          <div id="additionsView" style="position:sticky; left:0;">
+            <canvas id="additionsChart"></canvas>
+          </div>
+        </div>
+      </div>
       <div class="additions-footer">
         <span>Click a bar to see all words added that day.</span>
         <span id="longestStreak"></span>
@@ -2351,7 +2373,7 @@ async function main() {
     streakEl.textContent = `Longest streak of at least one word added: ${streak.len} day${streak.len === 1 ? '' : 's'} (${formatDateNice(streak.start)} – ${formatDateNice(streak.end)})`;
   }
 
-  new Chart(document.getElementById('additionsChart'), {
+  const additionsChart = new Chart(document.getElementById('additionsChart'), {
     type: 'bar',
     data: {
       labels: additionsFilled.map(p => p.date),
@@ -2389,20 +2411,74 @@ async function main() {
             minRotation: 0,
             callback: function (value) {
               const label = this.getLabelForValue(value); // 'YYYY-MM-DD'
-              if (!label || label.slice(8, 10) !== '01') return '';
-              const [y, m] = label.split('-');
-              const d = new Date(Date.UTC(+y, +m - 1, 1));
+              if (!label) return '';
+              const [y, m, day] = label.split('-').map(Number);
+              const dayWidth = (this.width || 600) / (this.max - this.min + 1);
+              if (day !== 1) {
+                // Zoomed in far enough, the days get numbers too: every 7th one, or all of them
+                const show = dayWidth >= 36 || (dayWidth >= 6 && [8, 15, 22].includes(day));
+                return show ? String(day) : '';
+              }
+              // Skip some months when there is no room for every name
+              const step = [1, 2, 3, 6].find(k => k * 30 * dayWidth >= 62) || 12;
+              if ((m - 1) % step !== 0) return '';
+              const d = new Date(Date.UTC(y, m - 1, 1));
               const month = d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' });
               return `${month}. ${y}`;
             },
           },
           grid: { color: C.line },
         },
-        y: { ticks: { color: C.muted, precision: 0 }, grid: { color: C.line } },
+        // Same height scale wherever the chart is scrolled to
+        y: { suggestedMax: Math.max(...additionsFilled.map(p => p.count)), ticks: { color: C.muted, precision: 0 }, grid: { color: C.line } },
       },
       plugins: { legend: { labels: { color: C.text } } },
     },
   });
+
+  // Zoom: the chart itself stays as wide as the card and only draws the days that are scrolled to.
+  // The wide, empty box around it is what makes the scroll bar appear.
+  const addScroll = document.getElementById('additionsScroll');
+  const addWide = document.getElementById('additionsWide');
+  const addView = document.getElementById('additionsView');
+  const zoomIn = document.getElementById('additionsZoomIn');
+  const zoomOut = document.getElementById('additionsZoomOut');
+  const MAX_ZOOM = 32;
+  let additionsZoom = 1;
+
+  function showScrolledDays() {
+    const total = additionsFilled.length;
+    if (!total) return;
+    const visible = Math.ceil(total / additionsZoom);
+    const room = addScroll.scrollWidth - addScroll.clientWidth;
+    const part = room > 0 ? Math.min(1, Math.max(0, addScroll.scrollLeft / room)) : 0;
+    const first = Math.round(part * (total - visible));
+    const x = additionsChart.options.scales.x;
+    x.min = additionsFilled[first].date;
+    x.max = additionsFilled[first + visible - 1].date;
+    additionsChart.update('none');
+  }
+
+  function setAdditionsZoom(zoom) {
+    // Keep the middle of the view in place; the first zoom goes to the newest days
+    const middle = additionsZoom === 1 ? 1 : (addScroll.scrollLeft + addScroll.clientWidth / 2) / addScroll.scrollWidth;
+    additionsZoom = Math.min(MAX_ZOOM, Math.max(1, zoom));
+    addWide.style.width = additionsZoom * 100 + '%';
+    addScroll.scrollLeft = middle * addScroll.scrollWidth - addScroll.clientWidth / 2;
+    document.getElementById('additionsZoomValue').textContent = additionsZoom + '×';
+    zoomIn.disabled = additionsZoom === MAX_ZOOM;
+    zoomOut.disabled = additionsZoom === 1;
+    showScrolledDays();
+  }
+  zoomIn.addEventListener('click', () => setAdditionsZoom(additionsZoom * 2));
+  zoomOut.addEventListener('click', () => setAdditionsZoom(additionsZoom / 2));
+
+  let additionsScrollFrame = 0;
+  addScroll.addEventListener('scroll', () => {
+    cancelAnimationFrame(additionsScrollFrame);
+    additionsScrollFrame = requestAnimationFrame(showScrolledDays);
+  });
+  new ResizeObserver(() => { addView.style.width = addScroll.clientWidth + 'px'; }).observe(addScroll);
 
   // Letter breakdown -- either by first letter (exact, server-computed
   // counts) or by first two letters (grouped client-side from the full

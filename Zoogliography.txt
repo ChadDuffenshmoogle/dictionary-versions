@@ -309,6 +309,7 @@ dead horse is cast
 Declism
 Delaware mouse whom of
 Delaware mouth Carolifi
+Delaware mouth Dakota K
 deliveringitos
 delives
 depozontasesque
@@ -1031,6 +1032,7 @@ gchouy
 Gente
 Geoupheen a yousuen
 Geped
+ger ga-monzzat
 gerepogothe isienst
 gerinkrse
 gertneussage
@@ -1474,6 +1476,7 @@ provirucine
 puckiesel
 recretergue
 rematousnessessionedica
+rerevivial
 restuarium
 sidentages
 sourcinogeny
@@ -1585,6 +1588,7 @@ zoogzoogey
 .A B.A.R.B.E.R.A | C. L.A B.A.R.B.E.R.A
 .O.T | B.O.T
 a day | away
+a dead horse's Estatus | dead horses
 a Indian Joe | an Joe
 a pencil in | encil in
 a space | kaboompa space
@@ -1704,6 +1708,7 @@ bertia | bertian
 bertian | Gilbertian
 blaskeawnce | askeawnce
 bleemportal | bleemp
+bly purple | doubly purple
 body Explosenge | explose
 Boing | Boingby
 bolt | B.O.T
@@ -1877,6 +1882,7 @@ easonablesquirk | squirk
 eat Americal | Great Americal
 eball | Rorctangle Coneball
 eband | mebander
+eber | e bed
 ecapitates | ecapitated
 ecapitations | ecapitates
 ecessor | ocessor
@@ -2103,6 +2109,7 @@ illowonion | Hallowonion
 imate | duximate
 imential renroc | pmential renroc
 imony | irony
+imospage | dillanimospagemac
 inal boss | the final boss
 inator | stinator
 incorn | u candypumpkincorn
@@ -2127,6 +2134,7 @@ ircusized | Circusized
 irds with detriments | friends with detriments
 is bad procrasty | crasty
 is Banorg | Louis Banorg
+is Unicyclopedia | The Unicyclopedia
 iscyz | bidvefowghijaklimnaptioquerxiscyz
 isease | stative diseased
 isingles | singles
@@ -2347,6 +2355,7 @@ ode Island | Island
 of a kettle Joe | he kettle Joe
 of averbous | erbous
 of nones | f tens of nones
+of one Quarter | quarter
 of tens | tens of tens
 of that shippi Northern | shippi
 of the chee | "The mouse who chooses the trap has no right to complain of the cheese"
@@ -2407,6 +2416,7 @@ oompts! | Badoompts!
 oonmancer | oonmances
 oop juice | froop juice
 oople | Goople
+oosted | hoosted
 oozles | anywhoozles
 opcivcopcivcop | over civcopcivcop
 opedia | clopediacre
@@ -2758,6 +2768,7 @@ tradamus | Postradamus
 train | contraindict
 treache | treach
 trigmania | questrigmania
+triment of the dead | the dead
 trish | thrish
 tterkey | butterkey
 tude | ture
@@ -2874,9 +2885,10 @@ yphus | phus
 yrizzito | drizzito
 ys track | dys track
 yunbun | culvstardnyunbun
+zation | tization
 zeldopolyplug | zeldopoly
 zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1745|targangent", "odel", "superser", [], "beflowie"] ---
+--- Seed: ["1746|exbox console", "Delaware mouth Dakota K", "ger ga-monzzat", ["triment of the dead", "of one Quarter", "oosted", "bly purple", "eber", "zation", "imospage", "a dead horse's Estatus", "is Unicyclopedia"], "rerevivial"] ---

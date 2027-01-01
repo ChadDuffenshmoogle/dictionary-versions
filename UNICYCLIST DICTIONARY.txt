@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1747 - January 01, 2027 12:28 PM CT
+UNICYCLIST DICTIONARY v1748 - January 01, 2027 04:33 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3772,6 +3772,8 @@ threerd (adj.) - third 🥉
 thrish (v.) - to reduce by two-thirds; to make something one-third of its original value
 - Example: "The rate needed to get 1000 Unicyclist Dictionary words by May suddenly thrished on Sep. 27th, 2026."
 ---------------------------------------------
+
+thrival (n.) - the act of thriving; a state of thriving (akin to 'survival' for 'surviving')
 
 thropen (adj.) - with mouth agape
 

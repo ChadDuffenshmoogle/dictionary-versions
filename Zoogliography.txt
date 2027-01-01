@@ -435,6 +435,7 @@ henistates
 heptultimississience
 here's mous
 hical occurrence
+hmetizer
 honkrollingmart
 hoost of gab
 hot cast
@@ -1269,6 +1270,7 @@ r liog th yous
 Rad upic
 radia gus
 Raing temunitupingunx
+raltre
 ranueuetreakeggerchmwa
 rarsie-sisreconabluzzle
 raver th th kah
@@ -1468,6 +1470,7 @@ loquini
 midsagies
 monogestituted
 nonfabuls
+nonstrusions
 overbosh
 overform
 panthoscopydes
@@ -1584,6 +1587,7 @@ zoogzoogey
 , but la | butle
 -chine | wachine
 -coupon | anti-coupon
+-crowave | owave
 -crowave-distreakeeper | streakeeper
 -dayer | Daker
 -doba | dobia
@@ -2494,6 +2498,7 @@ patic | patiche
 pcivcop | undercop civcop
 pe cat out on thesis | hesis
 peace | wreak peace
+peelinator | inator
 peety | Jeepeety
 pen out onestic | nappapen out onestic
 penappagebait | pagebait
@@ -2608,6 +2613,7 @@ roosan | aroosan
 rorg | forg
 rothe | brothe
 rots | crots
+rowave | owave
 rpicktchupstarkitch | Starkitch
 rpourt | hyperpourtnoilale
 rrible | torrible
@@ -2657,6 +2663,7 @@ sease | isease
 seggchebisc | baceggchebisc
 seggchecrois | eggchecrois
 seggchee-eyes | eggchee'e
+seggchement | chemen
 seggches | croiseggchesaus
 seggchevated | eggchesauseggchevated
 sh teeth | foolish teeth
@@ -2906,4 +2913,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1748|thrival", "orld", "Spwerk", ["penappagebait", "hicken", "ourtnoilale", "lphafied", "PLICATIONSNATIONALLY", "weatheres"], "secuttie"] ---
+--- Seed: ["1749|guglielmous / guglialmous", "hmetizer", "raltre", ["-crowave", "rowave", "seggchement", "peelinator"], "nonstrusions"] ---

@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1745 - December 31, 2026 08:57 PM CT
+UNICYCLIST DICTIONARY v1746 - December 31, 2026 10:34 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -3714,6 +3714,8 @@ tangential recursion (n.) - the phenomenon of going on a tangent within a tangen
 tapiocampensation (n.) - an employer's payment with tapioca pudding or boba tea instead of money -- known to be very tempting, but technically a form of tax evasion 
 
 taradiddle (n.) - a small lie
+
+targangent (n.) - when you deviate from your shopping plan and end up going down additional isles and/or buying additional products
 
 taupiary (n.) - shaped hedges and shrubs of a dark-gray/brown color. It's... probably dead.
 

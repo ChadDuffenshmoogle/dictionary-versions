@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1752 - January 01, 2027 04:36 PM CT
+UNICYCLIST DICTIONARY v1753 - January 01, 2027 04:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -614,6 +614,8 @@ caic (n.) - alt. of "cake"
 Cake-Pop Demon Hunters (p.n.) - a popular film about a group of trendy bakers who protect the world from demons with their culinary prowess
 
 calander (n.) - a mythical bowl with holes in it, used to separate time into units (such as minutes, days, etc.) Not to be confused with "calendar." 
+
+calude (v.) - to be in cahoots with Claude
 
 cambillness (n.) - a disease that just keeps coming back again and again
 

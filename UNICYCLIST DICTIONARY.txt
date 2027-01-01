@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1745 - December 31, 2026 10:57 PM CT
+UNICYCLIST DICTIONARY v1746 - January 01, 2027 12:59 AM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1473,6 +1473,8 @@ every crook and nanny (expr.) - every person
 ---------------------------------------------
 
 exaxely (adv.) - (Wisconsinism, Zinnianism) alt. of 'exactly' 
+
+exbox console (n.) - a baler
 
 ex-expatriate (n.) - someone who renounced their native country but changed their mind and decided to come back
 

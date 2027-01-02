@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1762 - January 01, 2027 06:45 PM CT
+UNICYCLIST DICTIONARY v1762 - January 01, 2027 06:47 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -4097,7 +4097,10 @@ violable (adj.) - reasonably able to be accompanied by a viola
 
 Vivaldessert (n.) - a musical variety of cake
 
-vivivivivi (n.) - a group of 25 objects
+---------------------------------------------
+vivivivivi (n.) - 1. a group of 25 objects
+2. name for the number 7776 (6^5)
+---------------------------------------------
 
 ---------------------------------------------
 voce vosta (adj.) - spoken in the accent of Damien DalVosta

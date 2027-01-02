@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1757 - January 01, 2027 05:20 PM CT
+UNICYCLIST DICTIONARY v1758 - January 01, 2027 06:34 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -1576,6 +1576,8 @@ flort (n.) - slang for floret, like a broccoli floret
 flounce (n.) - fluid ounce
 
 Flour Patch Kids (p.n.) - candy brand that uses seasoned bread crumbs instead of sour crystals. Umami, sweet, gone!
+
+fluffiction (n.) - low quality fictional literature
 
 flumpinet (n.) - flute top, trumpet middle, clarinet bottom
 

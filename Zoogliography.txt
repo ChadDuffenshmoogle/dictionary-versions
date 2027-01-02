@@ -477,6 +477,7 @@ in the pot car
 indiction
 ing-of-doors
 inglingmart
+inimania Mainer
 ioke
 ions
 ip has dozen
@@ -1294,6 +1295,7 @@ rarsie-sisreconabluzzle
 raver th th kah
 rbreak thsmanda hord
 rchakintaver
+rd hor & Timairke
 readefrof
 reevorg
 remerketis
@@ -1483,6 +1485,7 @@ diphonaries
 dipteryx
 doupials
 duellete
+ecoteldom
 evocated
 exstronic
 feuilles
@@ -1612,6 +1615,7 @@ zoogzoogey
 's mous | mous
 't know way | ain't know way
 't look a dead horse | Don't look a dead horse in the mouth
+, and thanize | hanize
 , but la | butle
 -chine | wachine
 -coupon | anti-coupon
@@ -2267,6 +2271,7 @@ leering | spleering
 leeringle Conner
 legster | legsterity
 levening | beevening
+lexapress is cast | essis
 lexply | exply
 ley's Law | udley's Law
 libernum | hibernum
@@ -2572,6 +2577,7 @@ phoria | disphoria
 pista | pistands
 pistandary alcolade | alcolade
 pizzlerow | izzle
+plastorizations | zation
 PLICATIONSNATIONALLY | ication
 ployee | loyee
 pmeanik | supmeanik
@@ -2783,6 +2789,7 @@ stund | stchewstund
 stunt double | publicity stunt double
 sturgequere | burgequere
 sure | sue
+swamblwing tacoyakish | swamblwing
 Sweem Machi | Spweem Machine
 syphus | Declisyphus
 t grillswitch | krillswitch
@@ -2984,4 +2991,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1757|roadste", "unternating", "crece", ["tack covering", "ubfluousquousquonch", "ermacturqchikchecrois", "emis"], "concilmable"] ---
+--- Seed: ["1760|jujujitsu", "inimania Mainer", "rd hor & Timairke", [", and thanize", "swamblwing tacoyakish", "lexapress is cast", "plastorizations"], "ecoteldom"] ---

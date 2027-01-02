@@ -488,6 +488,7 @@ irge
 is bad press cake
 Island balangerswärme
 It's pop the bed
+iuppered
 J. C. D. Poughball
 Jeeper
 K. K. Psided quor
@@ -1408,6 +1409,7 @@ uipp
 uire a Bay
 ukwuadezoob
 ul C.Y.O.S. Pensagnubcy
+ul-ackothe jokler
 ultheefrig
 uncer
 und horgillimet
@@ -1501,6 +1503,7 @@ monogestituted
 moveator
 nonfabuls
 nonstrusions
+ophiliations
 overbosh
 overform
 panthoscopydes
@@ -1708,6 +1711,7 @@ are of the bridged | the bridge
 arget | Walmeijarget
 arignak | garignak
 arly joe | early joe
+armsday | Flarmsday
 arodote | prodote
 aroosan | Paroosan Caroost of Noop juice
 aroosted | hoosted
@@ -1843,6 +1847,7 @@ cover civcop | over civcop
 cranger | crangent
 crois | crots
 croiseggchecrois | croiseggchesaus
+crous | crois
 ctarmoon | nectarmoon
 cular | cunicular
 culture | auraculture
@@ -1875,6 +1880,7 @@ dale | ddle
 dard knife | ard knife
 Dasher | dwasher
 dast | dasty
+ddie's mous | 's mous
 dead horse bush | beat around the dead horse bush
 dead horses | ad horses
 debroglary | debroggery
@@ -1923,6 +1929,7 @@ e horse never civcop | horse never
 e of laughte | f laughte
 e Qually penappapppen | penappapppen
 e Spweemster | Spweemster
+e Threego bundle | ego bundle
 e's more | there's more than one way to bake a horse
 e-pers
 e-side | Pside
@@ -2065,6 +2072,7 @@ g Botlina | Trevorg Botlina
 g Bots | Trevorg Bots
 g mineshreddy's | hreddy's
 g Shoo! | o Hong Shoo!
+gaard | Skyrkegaard
 GAGA | gada
 gain | Again
 gaji | Gabi
@@ -2138,6 +2146,7 @@ hoodel | choodel
 hoot | hoott
 horse never | a watched dead horse never lives
 hough | 'Dough
+houghter | hough
 hreego bunder cake | er cake
 hrim | hris
 hris | tris
@@ -2619,6 +2628,7 @@ quirk | quiri
 r & quarter | quarter
 r cheeburber | cheeburber
 r guitarian | fruitarian
+r sound that | sound
 r the La Borbrhombus | J. C. La Borbrhombus
 r wer | er wer
 r-dinner | reakfast-for-dinner
@@ -2626,6 +2636,7 @@ ra effect | dra effect
 ra's shippi | shippi
 racultured servitudinal | culture
 rahmbus Qually | bus Quall
+raindirect | indirect
 raint | subsequent restraint
 rating | choperating
 raven | gaven
@@ -2710,15 +2721,18 @@ s cake | mattress cake
 s inter | fifth-round McDonald's interview
 s ous | ROUS
 s Quarter | quarter
+s the annequin | annequin
 s the dead a twig | the dead
 s Univer | Northern Illinois University mattress cake
 saspiración | esaspiración
 sault year | sault years
 sBorgborg | orgborg
+Scaracus gilburg | Scaracus gilbertia
 scfila | tsscfila
 schlort | schlorg
 sconsignifia | signifia
 Scorches | scorchee
+scoun't | boy/girl scoun't
 scravenge | scravenger
 Scrooglechatlighte | Scroogle
 scussian | 'scussin'
@@ -2749,6 +2763,7 @@ sion | hion
 sionaire | onaire
 sity | -ity
 skeawnce | askeawnce
+skier | kyr skier
 skill issue | quill issue
 small | desmall
 smarmaquin | smarmaquinimania
@@ -2763,6 +2778,7 @@ spaghetti | spaghettiquette
 spaghettiquettiqueer | spaghettiquette
 sphoristian Joe | an Joe
 spleering away | spleering
+spoompa space | kaboompa space
 spose-it-tion | dispose-it-tion
 sproingby | sproing
 sproinks | croinks
@@ -2798,6 +2814,7 @@ t to compah | s to compah
 t's Quotin' up | tin' up
 tabon | mastabon
 tack covering | ering
+tah Wyoming threerd | threerd
 tamagodacher | tamagodachi
 tapontaverage bus | forbontaverage bus
 taponymous | ponymous
@@ -2842,6 +2859,8 @@ Thup | thop
 ti bear | anti beard knife
 tial | cial
 tificutle fignes | cutle
+timate | imate
+timississitude | ssissississitude
 tion
 tiplier | multiplier
 titodezoog | de-zoog
@@ -2863,6 +2882,7 @@ trigmania | questrigmania
 triment of the dead | the dead
 trish | thrish
 tterkey | butterkey
+tterzooge | terzoog
 tude | ture
 tund
 tupidity | argument from stupidity
@@ -2991,4 +3011,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1760|jujujitsu", "inimania Mainer", "rd hor & Timairke", [", and thanize", "swamblwing tacoyakish", "lexapress is cast", "plastorizations"], "ecoteldom"] ---
+--- Seed: ["1761|hiphopopotamus", "iuppered", "ul-ackothe jokler", ["gaard", "Scaracus gilburg", "armsday", "timississitude", "skier", "crous", "houghter", "raindirect", "tah Wyoming threerd", "spoompa space", "r sound that", "ddie's mous", "e Threego bundle", "timate", "tterzooge", "s the annequin", "scoun't"], "ophiliations"] ---

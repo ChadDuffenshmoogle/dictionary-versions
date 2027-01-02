@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1762 - January 01, 2027 06:47 PM CT
+UNICYCLIST DICTIONARY v1763 - January 01, 2027 10:41 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -637,6 +637,8 @@ caprish (v.) - to accidentally puncture the back of a Capri-Sun when putting in 
 Carbodebehydres (p.n.) - Cristian that is a bread
 
 carchuterie board (n.) - a platter filled with assortments of small sections of different car parts in bite sized form
+
+cardable (adj.) - appearing under 21 in age
 
 carkhasia (n.) - delirium pronounced by or while driving
 

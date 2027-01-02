@@ -718,6 +718,7 @@ squarius
 squipedanticling
 sser
 ssissississitude
+ssticate
 standache
 stative diseased
 stched
@@ -1297,6 +1298,7 @@ rbreak thsmanda hord
 rchakintaver
 rd hor & Timairke
 readefrof
+reall
 reevorg
 remerketis
 rgolf
@@ -1496,6 +1498,7 @@ herrilous
 immunal
 incipate
 infiltraduasors
+instannied
 loquini
 midsagies
 monogestituted
@@ -1890,6 +1893,7 @@ deed | dead
 del major | duel major
 Demonopoly | opoly
 derpatronomy | derpatronic
+derstate | state
 despepperer | despepperizer
 detriments | detrimental
 dged | deed
@@ -1981,11 +1985,13 @@ ehumouse | humous
 eigne | egne
 eine | egne
 eishun | Comp & Seishun
+eKalbitative twixt | ve twixt
 el heno | golpear el heno
 elevenievivieve | ivieve
 elf-sustable | stable
 Elpharice | alpharice
 elpp | yelpp
+ementally | ental
 emiklor | kemiklor
 emis | emism
 emism | mism
@@ -2152,6 +2158,7 @@ hris | tris
 hrowdee | throwdee
 hsque | Bethsque
 hThursday | FahThursday
+huania Nebraskaeonce | askaeonce
 ia-center | enter
 ian rythmia | dian rythmia
 ible | able
@@ -2237,6 +2244,7 @@ jable | able
 JCmander | mander
 juice | quice
 k in | king
+k pot callinguistian | linguist
 k, or live | rink, or liver
 kaboomparty cart before | kaboompa
 kaboompault year | kaboompa
@@ -2245,6 +2253,7 @@ Kalbitates | DeKalbitated
 kaspoocy spooge n' smoo | spoocy
 kaspoot | spoot
 Katter | Kit Katter
+keeps the La Borgberal | orgbera
 Kens | tens
 kettle | he kettle Joe
 key decapote | my decapote
@@ -2376,6 +2385,7 @@ nacity sogger | vanity sogger
 nal apprecessor
 nappapen out onestic | onest
 nary | onary
+nasynesthesis | anasynesthesia
 nauschecroismore | croismore
 nces at Fredder | ter at Fredder
 ncher | ucher
@@ -2591,6 +2601,7 @@ ployee | loyee
 pmeanik | supmeanik
 pocket | pocket choc
 pocket cetter | et cetter
+pockles | ot hock pockleSandwich
 pong | ong
 ponymous | pershlaponymous
 poochingo | counterpoint: spoochingo
@@ -2937,6 +2948,7 @@ useggchebisc | seggchebisc
 useggches | seggches
 usized | Circusized
 usquonteur | Raquonteur
+usual | sual
 utle | butle
 utobiographe | autobiographe
 utodefinicial | autodefinicial
@@ -2967,6 +2979,7 @@ which manoeuvre! | in of which manoeuvre!
 which marks | of which marks
 wich | dwich
 wiff | swiff
+wight | ight
 wing apple jeopardy | pardy
 wing the horsese | the horse
 wirdplay | bwirdplay
@@ -2991,6 +3004,7 @@ y mattress | Northern Illinois University mattress cake
 y penappage | freasonably penappage
 y spoot's Quotin' time | uotin' time
 y-opoly | dopoly
+y-opoly-opoly-opoly | y-opoly
 Y.O.S. | C.Y.O.S.
 yal Wii | the royal Wii
 ybril | Cybril
@@ -3010,4 +3024,4 @@ zono | bono
 zooger | autozooger
 zzbert caféte | Gilbert caféte
 
---- Seed: ["1761|hiphopopotamus", "iuppered", "ul-ackothe jokler", ["gaard", "Scaracus gilburg", "armsday", "timississitude", "skier", "crous", "houghter", "raindirect", "tah Wyoming threerd", "spoompa space", "r sound that", "ddie's mous", "e Threego bundle", "timate", "tterzooge", "s the annequin", "scoun't"], "ophiliations"] ---
+--- Seed: ["1762|vivivivivi", "ssticate", "reall", ["ementally", "usual", "y-opoly-opoly-opoly", "huania Nebraskaeonce", "nasynesthesis", "derstate", "eKalbitative twixt", "pockles", "k pot callinguistian", "keeps the La Borgberal", "wight"], "instannied"] ---

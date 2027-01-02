@@ -1,4 +1,4 @@
-UNICYCLIST DICTIONARY v1761 - January 01, 2027 06:44 PM CT
+UNICYCLIST DICTIONARY v1762 - January 01, 2027 06:45 PM CT
 
 -----DICTIONARY PROPER-----
 
@@ -4096,6 +4096,8 @@ vint condition (n.) - 1. state of an object when it becomes considered vintage
 violable (adj.) - reasonably able to be accompanied by a viola
 
 Vivaldessert (n.) - a musical variety of cake
+
+vivivivivi (n.) - a group of 5 objects
 
 ---------------------------------------------
 voce vosta (adj.) - spoken in the accent of Damien DalVosta
